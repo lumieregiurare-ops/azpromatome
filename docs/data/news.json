@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:30:21.027Z",
+  "updatedAt": "2026-11-28T23:00:32.547Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -408,56 +408,26 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "8d22e8459c9f",
-      "key": "442eec9d3a3a",
-      "firstAt": "2026-11-26T12:20:20.000Z",
-      "charas": [],
-      "members": [
-        {
-          "title": "総勢100名以上のVTuberが『アズールプロミリア』を遊びつくす！「『アズールプロミリア』リリース記念！目指せ！キボ",
-          "url": "https://www.jiji.com/jc/article?k=000000060.000058021&g=prt",
-          "source": "ニコニコニュース",
-          "publishedAt": "2026-11-26T21:00:12.000Z",
-          "image": "https://prcdn.freetls.fastly.net/release_image/58021/60/58021-60-400b068e79e99d568366cc731d564b89-1200x675.png"
-        },
-        {
-          "title": "102名のVTuberが『アズールプロミリア』を遊びつくす！ リリース記念チャレンジが11月26日から開催",
-          "url": "https://www.appbank.net/2026/11/26/game/3178733.php",
-          "source": "AppBank",
-          "publishedAt": "2026-11-26T12:20:20.000Z",
-          "image": "https://www.appbank.net/wp-content/uploads/2026/11/20261126_163500_479_01.webp"
-        }
-      ],
-      "title": "総勢100名以上のVTuberが『アズールプロミリア』を遊びつくす！「『アズールプロミリア』リリース記念！目指せ！キボ",
-      "summary": "",
-      "url": "https://www.jiji.com/jc/article?k=000000060.000058021&g=prt",
-      "image": "https://prcdn.freetls.fastly.net/release_image/58021/60/58021-60-400b068e79e99d568366cc731d564b89-1200x675.png",
-      "leadSource": "ニコニコニュース",
-      "publishedAt": "2026-11-26T21:00:12.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "campaign"
-      ],
-      "keywords": [
-        "リリース",
-        "vtuber",
-        "記念"
-      ],
-      "articles": [
-        {
-          "title": "102名のVTuberが『アズールプロミリア』を遊びつくす！ リリース記念チャレンジが11月26日から開催",
-          "url": "https://www.appbank.net/2026/11/26/game/3178733.php",
-          "source": "AppBank",
-          "publishedAt": "2026-11-26T12:20:20.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "items": [
+    {
+      "id": "567cecee2efe",
+      "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80587363",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-28T22:48:38.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "bd205c2768a4",
       "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
@@ -667,21 +637,21 @@
       "isNew": false
     },
     {
-      "id": "567cecee2efe",
-      "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587363",
+      "id": "3743fa185f5d",
+      "title": "アズールプロミリア攻略｜アズプロ",
+      "url": "https://appmedia.jp/azurpromilia",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-11-28T19:37:45.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
+      "publishedAt": "2026-11-28T19:27:46.000Z",
+      "image": "https://appmedia.jp/wp-content/themes/appmedia/images/header/bg_azurpromilia_sp.webp",
       "scope": "main",
       "categories": [
         "guide"
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "81f0a7d8146a",
@@ -1080,23 +1050,6 @@
       "isNew": false
     },
     {
-      "id": "8d22e8459c9f",
-      "title": "総勢100名以上のVTuberが『アズールプロミリア』を遊びつくす！「『アズールプロミリア』リリース記念！目指せ！キボ",
-      "url": "https://www.jiji.com/jc/article?k=000000060.000058021&g=prt",
-      "host": "jiji.com",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-11-26T21:00:12.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/58021/60/58021-60-400b068e79e99d568366cc731d564b89-1200x675.png",
-      "scope": "main",
-      "categories": [
-        "campaign"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "442eec9d3a3a",
       "title": "102名のVTuberが『アズールプロミリア』を遊びつくす！ リリース記念チャレンジが11月26日から開催",
       "url": "https://www.appbank.net/2026/11/26/game/3178733.php",
@@ -1287,23 +1240,6 @@
       "isNew": false
     },
     {
-      "id": "17307dc45248",
-      "title": "叡山電鉄 アズールレーン びそくぜんしんっ コラボフェスタ",
-      "url": "https://www.tetsudo.com/event/62629/",
-      "host": "tetsudo.com",
-      "source": "ｄメニューニュース",
-      "summary": "",
-      "publishedAt": "2026-11-26T05:43:26.000Z",
-      "image": "",
-      "scope": "series",
-      "categories": [
-        "event"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "f4e0f199c1d8",
       "title": "叡山電鉄 アズールレーン びそくぜんしんっ ラッピング車両 運転",
       "url": "https://www.tetsudo.com/event/62627/",
@@ -1322,13 +1258,30 @@
     },
     {
       "id": "ab40ec7ccd27",
-      "title": "叡山電鉄 アズールレーン びそくぜんしんっ コラボきっぷなど 発売（2026年12月20日～）",
+      "title": "叡山電鉄 アズールレーン びそくぜんしんっ コラボきっぷなど 発売",
       "url": "https://www.tetsudo.com/event/62628/",
+      "host": "tetsudo.com",
+      "source": "ｄメニューニュース",
+      "summary": "",
+      "publishedAt": "2026-11-26T05:04:00.000Z",
+      "image": "https://images.tetsudo.com/news/20261126/site-1345682-1-a-016.jpg",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "17307dc45248",
+      "title": "叡山電鉄 アズールレーン びそくぜんしんっ コラボフェスタ（2026年12月20日）",
+      "url": "https://www.tetsudo.com/event/62629/",
       "host": "tetsudo.com",
       "source": "Tetsudo.com（鉄道コム）",
       "summary": "",
       "publishedAt": "2026-11-26T05:04:00.000Z",
-      "image": "https://images.tetsudo.com/news/20261126/site-1345682-1-a-016.jpg",
+      "image": "",
       "scope": "series",
       "categories": [
         "event"
