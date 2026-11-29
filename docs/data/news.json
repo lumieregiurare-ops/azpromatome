@@ -1,87 +1,19 @@
 {
-  "updatedAt": "2026-11-29T11:00:21.051Z",
+  "updatedAt": "2026-11-29T11:30:20.025Z",
   "updateGapMin": 30,
   "topics": [
     {
-      "id": "617d500c4b03",
-      "key": "9402828e514e",
-      "firstAt": "2026-11-26T11:30:12.000Z",
+      "id": "a9f65550716c",
+      "key": "1141a415d502",
+      "firstAt": "2026-11-29T07:00:00.000Z",
       "charas": [],
       "members": [
         {
-          "title": "ネクソン、新作RPG『アズールプロミリア』を韓国で配信開始",
-          "url": "https://voix.jp/biz/news-analysis/182810/",
-          "source": "Dellows News",
-          "publishedAt": "2026-11-27T18:10:22.000Z",
-          "image": "https://voix.jp/biz/wp-content/uploads/sites/3/2026/11/thumb_20261126131141.png"
-        },
-        {
-          "title": "『アズールプロミリア』、韓国で本日より配信開始",
-          "url": "https://gamehack.jp/387892/",
-          "source": "ニコニコニュース",
-          "publishedAt": "2026-11-26T16:30:19.000Z",
-          "image": "https://prtimes.jp/common/pc_v4/og.png"
-        },
-        {
-          "title": "『アズールプロミリア』韓国で配信開始！ Manjuu Games開発のファンタジーワールドRPG",
-          "url": "https://www.appbank.net/2026/11/26/game/3178561.php",
-          "source": "AppBank",
-          "publishedAt": "2026-11-26T11:30:12.000Z",
-          "image": "https://www.appbank.net/wp-content/uploads/2026/11/20261126_135813_728_01.webp"
-        }
-      ],
-      "title": "ネクソン、新作RPG『アズールプロミリア』を韓国で配信開始",
-      "summary": "",
-      "url": "https://voix.jp/biz/news-analysis/182810/",
-      "image": "https://voix.jp/biz/wp-content/uploads/sites/3/2026/11/thumb_20261126131141.png",
-      "leadSource": "Dellows News",
-      "publishedAt": "2026-11-27T18:10:22.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
-      "categories": [
-        "release"
-      ],
-      "keywords": [
-        "韓国",
-        "配信開始",
-        "rpg"
-      ],
-      "articles": [
-        {
-          "title": "『アズールプロミリア』、韓国で本日より配信開始",
-          "url": "https://gamehack.jp/387892/",
-          "source": "ニコニコニュース",
-          "publishedAt": "2026-11-26T16:30:19.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『アズールプロミリア』韓国で配信開始！ Manjuu Games開発のファンタジーワールドRPG",
-          "url": "https://www.appbank.net/2026/11/26/game/3178561.php",
-          "source": "AppBank",
-          "publishedAt": "2026-11-26T11:30:12.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "bd205c2768a4",
-      "key": "9d8c53b05c33",
-      "firstAt": "2026-11-29T05:26:19.000Z",
-      "charas": [],
-      "members": [
-        {
-          "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80553628",
+          "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80549752",
           "source": "AppMedia",
-          "publishedAt": "2026-11-29T10:33:04.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp"
-        },
-        {
-          "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80596903",
-          "source": "AppMedia",
-          "publishedAt": "2026-11-29T09:12:50.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp"
+          "publishedAt": "2026-11-29T11:15:06.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp"
         },
         {
           "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
@@ -89,51 +21,30 @@
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T07:00:00.000Z",
           "image": "https://cimg.kgl-systems.io/camion/files/94932/ogp_fvBG.jpg?x=1280"
-        },
-        {
-          "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80588560",
-          "source": "AppMedia",
-          "publishedAt": "2026-11-29T05:26:19.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp"
         }
       ],
-      "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
       "summary": "",
-      "url": "https://appmedia.jp/azurpromilia/80553628",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
       "leadSource": "AppMedia",
-      "publishedAt": "2026-11-29T10:33:04.000Z",
+      "publishedAt": "2026-11-29T11:15:06.000Z",
       "sourceCount": 2,
-      "articleCount": 4,
+      "articleCount": 2,
       "categories": [
         "guide",
         "gacha"
       ],
       "keywords": [
-        "リセマラ",
+        "最強",
         "キャラ"
       ],
       "articles": [
-        {
-          "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80596903",
-          "source": "AppMedia",
-          "publishedAt": "2026-11-29T09:12:50.000Z",
-          "isPR": false
-        },
         {
           "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
           "url": "https://dengekionline.com/article/202611/94932",
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T07:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80588560",
-          "source": "AppMedia",
-          "publishedAt": "2026-11-29T05:26:19.000Z",
           "isPR": false
         }
       ]
@@ -185,6 +96,52 @@
       ]
     },
     {
+      "id": "617d500c4b03",
+      "key": "f834c69c8efc",
+      "firstAt": "2026-11-26T16:30:19.000Z",
+      "charas": [],
+      "members": [
+        {
+          "title": "ネクソン、新作RPG『アズールプロミリア』を韓国で配信開始",
+          "url": "https://voix.jp/biz/news-analysis/182810/",
+          "source": "Dellows News",
+          "publishedAt": "2026-11-27T18:10:22.000Z",
+          "image": "https://voix.jp/biz/wp-content/uploads/sites/3/2026/11/thumb_20261126131141.png"
+        },
+        {
+          "title": "『アズールプロミリア』、韓国で本日より配信開始",
+          "url": "https://gamehack.jp/387892/",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-11-26T16:30:19.000Z",
+          "image": "https://prtimes.jp/common/pc_v4/og.png"
+        }
+      ],
+      "title": "ネクソン、新作RPG『アズールプロミリア』を韓国で配信開始",
+      "summary": "",
+      "url": "https://voix.jp/biz/news-analysis/182810/",
+      "image": "https://voix.jp/biz/wp-content/uploads/sites/3/2026/11/thumb_20261126131141.png",
+      "leadSource": "Dellows News",
+      "publishedAt": "2026-11-27T18:10:22.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "release"
+      ],
+      "keywords": [
+        "韓国",
+        "配信開始"
+      ],
+      "articles": [
+        {
+          "title": "『アズールプロミリア』、韓国で本日より配信開始",
+          "url": "https://gamehack.jp/387892/",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-11-26T16:30:19.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "d13481f64243",
       "key": "64a60d5f0360",
       "firstAt": "2026-11-27T02:23:23.000Z",
@@ -229,9 +186,90 @@
           "isPR": false
         }
       ]
+    },
+    {
+      "id": "8d22e8459c9f",
+      "key": "442eec9d3a3a",
+      "firstAt": "2026-11-26T12:20:20.000Z",
+      "charas": [],
+      "members": [
+        {
+          "title": "総勢100名以上のVTuberが『アズールプロミリア』を遊びつくす！「『アズールプロミリア』リリース記念！目指せ！キボ",
+          "url": "https://www.jiji.com/jc/article?k=000000060.000058021&g=prt",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-11-26T21:00:12.000Z",
+          "image": "https://prcdn.freetls.fastly.net/release_image/58021/60/58021-60-400b068e79e99d568366cc731d564b89-1200x675.png"
+        },
+        {
+          "title": "102名のVTuberが『アズールプロミリア』を遊びつくす！ リリース記念チャレンジが11月26日から開催",
+          "url": "https://www.appbank.net/2026/11/26/game/3178733.php",
+          "source": "AppBank",
+          "publishedAt": "2026-11-26T12:20:20.000Z",
+          "image": "https://www.appbank.net/wp-content/uploads/2026/11/20261126_163500_479_01.webp"
+        }
+      ],
+      "title": "総勢100名以上のVTuberが『アズールプロミリア』を遊びつくす！「『アズールプロミリア』リリース記念！目指せ！キボ",
+      "summary": "",
+      "url": "https://www.jiji.com/jc/article?k=000000060.000058021&g=prt",
+      "image": "https://prcdn.freetls.fastly.net/release_image/58021/60/58021-60-400b068e79e99d568366cc731d564b89-1200x675.png",
+      "leadSource": "ニコニコニュース",
+      "publishedAt": "2026-11-26T21:00:12.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "campaign"
+      ],
+      "keywords": [
+        "リリース",
+        "vtuber",
+        "記念"
+      ],
+      "articles": [
+        {
+          "title": "102名のVTuberが『アズールプロミリア』を遊びつくす！ リリース記念チャレンジが11月26日から開催",
+          "url": "https://www.appbank.net/2026/11/26/game/3178733.php",
+          "source": "AppBank",
+          "publishedAt": "2026-11-26T12:20:20.000Z",
+          "isPR": false
+        }
+      ]
     }
   ],
   "items": [
+    {
+      "id": "a063596a7c43",
+      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588704",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T11:23:07.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "a9f65550716c",
+      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T11:15:06.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "567cecee2efe",
       "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
@@ -241,6 +279,23 @@
       "summary": "",
       "publishedAt": "2026-11-29T10:53:07.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "f2d764c7ef69",
+      "title": "【アズールプロミリア】毎日やるべきことと週ごとの更新まとめ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588653",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T10:42:59.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/164440_oun8q.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -369,7 +424,7 @@
         "pei-pei"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ad48573e5ee2",
@@ -530,23 +585,6 @@
       "isNew": false
     },
     {
-      "id": "a063596a7c43",
-      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588704",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T08:16:48.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "291463c72ed5",
       "title": "【アズールプロミリア】寒悠悠の評価とおすすめ編成・装備【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593489",
@@ -562,40 +600,6 @@
       "charas": [
         "lan-xiangzi"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a9f65550716c",
-      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80549752",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T07:46:07.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "f2d764c7ef69",
-      "title": "【アズールプロミリア】毎日やるべきことと週ごとの更新まとめ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588653",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T07:38:32.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/164440_oun8q.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -929,6 +933,23 @@
       "isNew": false
     },
     {
+      "id": "9adb02290463",
+      "title": "NEXONパブリッシング2連発ホームラン、『템파르 ～アイテムの力～』とアズールプロミリアが順調なすべり出し",
+      "url": "https://www.gamemeca.com/ja/mv.php?gid=1784342",
+      "host": "gamemeca.com",
+      "source": "게임메카",
+      "summary": "",
+      "publishedAt": "2026-11-27T07:46:44.000Z",
+      "image": "https://cdn.gamemeca.com/gmdata/0001/784/342/gm349080_261127-risell-tt3.webp",
+      "scope": "main",
+      "categories": [
+        "news"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "d13481f64243",
       "title": "【アズールプロミリア】評価レビュー！万人向けを捨てた美少女オープンワールドが最高すぎる",
       "url": "https://apps-island.com/azurpromilia",
@@ -1082,21 +1103,21 @@
       "isNew": false
     },
     {
-      "id": "9402828e514e",
-      "title": "『アズールプロミリア』韓国で配信開始！ Manjuu Games開発のファンタジーワールドRPG",
-      "url": "https://www.appbank.net/2026/11/26/game/3178561.php",
+      "id": "442eec9d3a3a",
+      "title": "102名のVTuberが『アズールプロミリア』を遊びつくす！ リリース記念チャレンジが11月26日から開催",
+      "url": "https://www.appbank.net/2026/11/26/game/3178733.php",
       "host": "appbank.net",
       "source": "AppBank",
       "summary": "",
-      "publishedAt": "2026-11-26T11:30:12.000Z",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/11/20261126_135813_728_01.webp",
+      "publishedAt": "2026-11-26T12:20:20.000Z",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/11/20261126_163500_479_01.webp",
       "scope": "main",
       "categories": [
-        "release"
+        "campaign"
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": false
+      "isNew": true
     }
   ]
 }
