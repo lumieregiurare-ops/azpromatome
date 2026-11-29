@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T06:30:20.926Z",
+  "updatedAt": "2026-11-29T07:00:20.919Z",
   "updateGapMin": 30,
   "topics": [
     {
       "id": "617d500c4b03",
-      "key": "9bb05599705d",
-      "firstAt": "2026-11-26T09:40:00.000Z",
+      "key": "cd3a241776ea",
+      "firstAt": "2026-11-26T08:19:57.000Z",
       "charas": [],
       "members": [
         {
@@ -42,6 +42,13 @@
           "source": "ファミ通",
           "publishedAt": "2026-11-26T09:40:00.000Z",
           "image": "https://cimg.kgl-systems.io/camion/files/95185/thumbnail_odiS.jpeg?x=1280"
+        },
+        {
+          "title": "『アズールプロミリア』のゲーム概要や公式発表の情報まとめ！Manjuu Gamesが新たに手掛ける星霊同伴ファンタジーワールドRPG！",
+          "url": "https://gamewith.jp/gamedb/10871/articles/33110",
+          "source": "GameWith",
+          "publishedAt": "2026-11-26T08:19:57.000Z",
+          "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/10871/rectangle/33110.png?t=1795086258"
         }
       ],
       "title": "ネクソン、新作RPG『アズールプロミリア』を韓国で配信開始",
@@ -50,14 +57,15 @@
       "image": "https://voix.jp/biz/wp-content/uploads/sites/3/2026/11/thumb_20261126131141.png",
       "leadSource": "Dellows News",
       "publishedAt": "2026-11-27T18:10:22.000Z",
-      "sourceCount": 5,
-      "articleCount": 5,
+      "sourceCount": 6,
+      "articleCount": 6,
       "categories": [
-        "release"
+        "release",
+        "guide"
       ],
       "keywords": [
-        "配信開始",
         "rpg",
+        "配信開始",
         "韓国"
       ],
       "articles": [
@@ -88,14 +96,23 @@
           "source": "ファミ通",
           "publishedAt": "2026-11-26T09:40:00.000Z",
           "isPR": false
+        },
+        {
+          "title": "『アズールプロミリア』のゲーム概要や公式発表の情報まとめ！Manjuu Gamesが新たに手掛ける星霊同伴ファンタジーワールドRPG！",
+          "url": "https://gamewith.jp/gamedb/10871/articles/33110",
+          "source": "GameWith",
+          "publishedAt": "2026-11-26T08:19:57.000Z",
+          "isPR": false
         }
       ]
     },
     {
       "id": "dae90c38439a",
-      "key": "c623c1f3c18b",
-      "firstAt": "2026-11-26T09:39:04.000Z",
-      "charas": [],
+      "key": "e77ef8b69a7c",
+      "firstAt": "2026-11-26T07:11:27.000Z",
+      "charas": [
+        "tushan-xiaoyu"
+      ],
       "members": [
         {
           "title": "【アズールプロミリア】リリースはいつ？【アズプロ】",
@@ -117,6 +134,13 @@
           "source": "게임메카",
           "publishedAt": "2026-11-26T09:39:04.000Z",
           "image": "https://cdn.gamemeca.com/gmdata/0001/784/280/gm131976_thumb____.webp"
+        },
+        {
+          "title": "新作RPG『アズールプロミリア』11月26日より正式サービス開始！限定PU「塗山小玉」も登場、専用着せ替えスキンはバニー衣装",
+          "url": "https://s.inside-games.jp/article/2026/11/26/191579.html",
+          "source": "ｄメニューニュース",
+          "publishedAt": "2026-11-26T07:11:27.000Z",
+          "image": "https://www.inside-games.jp/imgs/ogp_f/1811771.png"
         }
       ],
       "title": "【アズールプロミリア】リリースはいつ？【アズプロ】",
@@ -125,15 +149,16 @@
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/123626_5vzqn.webp",
       "leadSource": "AppMedia",
       "publishedAt": "2026-11-28T21:52:57.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
+      "sourceCount": 4,
+      "articleCount": 4,
       "categories": [
         "guide",
         "release"
       ],
       "keywords": [
         "リリース",
-        "正式"
+        "正式",
+        "サービス"
       ],
       "articles": [
         {
@@ -148,6 +173,13 @@
           "url": "https://www.gamemeca.com/ja/mv.php?gid=1784280",
           "source": "게임메카",
           "publishedAt": "2026-11-26T09:39:04.000Z",
+          "isPR": false
+        },
+        {
+          "title": "新作RPG『アズールプロミリア』11月26日より正式サービス開始！限定PU「塗山小玉」も登場、専用着せ替えスキンはバニー衣装",
+          "url": "https://s.inside-games.jp/article/2026/11/26/191579.html",
+          "source": "ｄメニューニュース",
+          "publishedAt": "2026-11-26T07:11:27.000Z",
           "isPR": false
         }
       ]
@@ -243,57 +275,98 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "8eca3de0bb22",
-      "key": "8d22e8459c9f",
-      "firstAt": "2026-11-26T07:00:02.000Z",
-      "charas": [],
-      "members": [
-        {
-          "title": "総勢100名以上のVTuberが参加する「アズールプロミリア」の配信イベントが11/26より開催",
-          "url": "https://panora.tokyo/archives/164768",
-          "source": "PANORA",
-          "publishedAt": "2026-11-26T08:53:28.000Z",
-          "image": "https://asset.panora.tokyo/wp-content/uploads/2026/11/26175302/58021-60-400b068e79e99d568366cc731d564b89-1200x675-1.webp"
-        },
-        {
-          "title": "総勢100名以上のVTuberが『アズールプロミリア』を遊びつくす！「『アズールプロミリア』リリース記念！目指せ！キボと皆のアズプロチャレンジ」を11月26日より開催！",
-          "url": "https://www.jiji.com/jc/article?k=000000060.000058021&g=prt",
-          "source": "PR TIMES",
-          "publishedAt": "2026-11-26T07:00:02.000Z",
-          "image": "https://prcdn.freetls.fastly.net/release_image/58021/60/58021-60-400b068e79e99d568366cc731d564b89-1200x675.png"
-        }
-      ],
-      "title": "総勢100名以上のVTuberが参加する「アズールプロミリア」の配信イベントが11/26より開催",
-      "summary": "",
-      "url": "https://panora.tokyo/archives/164768",
-      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/11/26175302/58021-60-400b068e79e99d568366cc731d564b89-1200x675-1.webp",
-      "leadSource": "PANORA",
-      "publishedAt": "2026-11-26T08:53:28.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "event",
-        "campaign"
-      ],
-      "keywords": [
-        "vtuber",
-        "総勢",
-        "名以上"
-      ],
-      "articles": [
-        {
-          "title": "総勢100名以上のVTuberが『アズールプロミリア』を遊びつくす！「『アズールプロミリア』リリース記念！目指せ！キボと皆のアズプロチャレンジ」を11月26日より開催！",
-          "url": "https://www.jiji.com/jc/article?k=000000060.000058021&g=prt",
-          "source": "PR TIMES",
-          "publishedAt": "2026-11-26T07:00:02.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "items": [
+    {
+      "id": "4b5a5a62eaf5",
+      "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80597518",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T06:58:34.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "ad48573e5ee2",
+      "title": "【アズールプロミリア】塗山小玉の評価とおすすめ編成・装備【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593519",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T06:48:24.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "tushan-xiaoyu"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "83237b14b178",
+      "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600566",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T06:45:41.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "fd7251ae161a",
+      "title": "【アズールプロミリア】モーレンの評価とおすすめ編成・装備【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593462",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T06:32:26.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "b7e80f49c8f4",
+      "title": "【アズールプロミリア】メイプルの評価とおすすめ編成・装備【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593516",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T06:32:26.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "maple"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "600657251a2f",
       "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
@@ -415,6 +488,23 @@
       "isNew": false
     },
     {
+      "id": "4d7a20886f34",
+      "title": "【アズールプロミリア】星灯り交換所のおすすめ交換と入り方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80606485",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T04:54:04.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/133917_xdjag.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "567cecee2efe",
       "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80587363",
@@ -520,23 +610,6 @@
       "isNew": false
     },
     {
-      "id": "7747b2d15860",
-      "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587429",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T04:13:19.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/132203_btlzn.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "03289dac406a",
       "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80576362",
@@ -572,42 +645,6 @@
       "isNew": false
     },
     {
-      "id": "4b5a5a62eaf5",
-      "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80597518",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T03:57:20.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "ad48573e5ee2",
-      "title": "【アズールプロミリア】塗山小玉の評価とおすすめ編成・装備【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593519",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T03:49:53.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "tushan-xiaoyu"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "01e7e9d6e2c2",
       "title": "【アズールプロミリア】輝くコインの効率的な稼ぎ方とおすすめ交換先【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80588623",
@@ -621,25 +658,6 @@
         "guide"
       ],
       "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "b7e80f49c8f4",
-      "title": "【アズールプロミリア】メイプルの評価とおすすめ編成・装備【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593516",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T02:53:52.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "maple"
-      ],
       "viaGoogle": false,
       "isNew": false
     },
@@ -721,23 +739,6 @@
       "summary": "",
       "publishedAt": "2026-11-28T16:10:20.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "83237b14b178",
-      "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600566",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-28T15:13:09.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -920,6 +921,23 @@
       "isNew": false
     },
     {
+      "id": "9adb02290463",
+      "title": "NEXONパブリッシング2連発ホームラン、『템파르 ～アイテムの力～』とアズールプロミリアが順調なすべり出し",
+      "url": "https://www.gamemeca.com/ja/mv.php?gid=1784342",
+      "host": "gamemeca.com",
+      "source": "게임메카",
+      "summary": "",
+      "publishedAt": "2026-11-27T07:46:44.000Z",
+      "image": "https://cdn.gamemeca.com/gmdata/0001/784/342/gm349080_261127-risell-tt3.webp",
+      "scope": "main",
+      "categories": [
+        "news"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "d13481f64243",
       "title": "【アズールプロミリア】評価レビュー！万人向けを捨てた美少女オープンワールドが最高すぎる",
       "url": "https://apps-island.com/azurpromilia",
@@ -971,23 +989,6 @@
       "isNew": false
     },
     {
-      "id": "32cbf5c80f4a",
-      "title": "【アズールプロミリア】農園の心得のおすすめと解放優先度【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600875",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-27T02:24:45.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
       "id": "b17d778a8710",
       "title": "[Fun or Boring?] Thoughts After Playing Azur Promilia for 10 Hours on Day One [Evaluation & Review]",
       "url": "https://note.com/hosino_6289/n/n6b845061e8ad?hl=en",
@@ -1037,6 +1038,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "61f6c5a33def",
+      "title": "『アズールプロミリア』先行プレイで感じた“理想の異世界生活”。好きな女の子と冒険して、かわいい動物を相棒にして、華麗にバトルして。もうここに住みます",
+      "url": "https://www.famitsu.com/article/202611/93015",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-11-26T15:11:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/93015/thumbnail_AtHE.jpg?x=1280",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "9402828e514e",
@@ -1124,6 +1142,23 @@
       "isNew": false
     },
     {
+      "id": "cd3a241776ea",
+      "title": "『アズールプロミリア』のゲーム概要や公式発表の情報まとめ！Manjuu Gamesが新たに手掛ける星霊同伴ファンタジーワールドRPG！",
+      "url": "https://gamewith.jp/gamedb/10871/articles/33110",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:19:57.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/10871/rectangle/33110.png?t=1795086258",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "eeffadee8a50",
       "title": "アズールプロミリアの評価とアプリ情報",
       "url": "https://gamewith.jp/gamedb/10871",
@@ -1176,19 +1211,21 @@
       "isNew": false
     },
     {
-      "id": "8d22e8459c9f",
-      "title": "総勢100名以上のVTuberが『アズールプロミリア』を遊びつくす！「『アズールプロミリア』リリース記念！目指せ！キボと皆のアズプロチャレンジ」を11月26日より開催！",
-      "url": "https://www.jiji.com/jc/article?k=000000060.000058021&g=prt",
-      "host": "jiji.com",
-      "source": "PR TIMES",
+      "id": "e77ef8b69a7c",
+      "title": "新作RPG『アズールプロミリア』11月26日より正式サービス開始！限定PU「塗山小玉」も登場、専用着せ替えスキンはバニー衣装",
+      "url": "https://s.inside-games.jp/article/2026/11/26/191579.html",
+      "host": "s.inside-games.jp",
+      "source": "ｄメニューニュース",
       "summary": "",
-      "publishedAt": "2026-11-26T07:00:02.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/58021/60/58021-60-400b068e79e99d568366cc731d564b89-1200x675.png",
+      "publishedAt": "2026-11-26T07:11:27.000Z",
+      "image": "https://www.inside-games.jp/imgs/ogp_f/1811771.png",
       "scope": "main",
       "categories": [
-        "campaign"
+        "release"
       ],
-      "charas": [],
+      "charas": [
+        "tushan-xiaoyu"
+      ],
       "viaGoogle": false,
       "isNew": true
     }
