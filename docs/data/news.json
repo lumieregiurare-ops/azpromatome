@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:00:22.906Z",
+  "updatedAt": "2026-11-29T09:30:18.125Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -153,6 +153,124 @@
       ]
     },
     {
+      "id": "600657251a2f",
+      "key": "60230435e42e",
+      "firstAt": "2026-11-28T04:38:13.000Z",
+      "charas": [],
+      "members": [
+        {
+          "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80596903",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-29T09:12:50.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp"
+        },
+        {
+          "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80553628",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-29T07:30:49.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp"
+        },
+        {
+          "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/202611/94932",
+          "source": "電撃オンライン",
+          "publishedAt": "2026-11-29T07:00:00.000Z",
+          "image": "https://cimg.kgl-systems.io/camion/files/94932/ogp_fvBG.jpg?x=1280"
+        },
+        {
+          "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80597518",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-29T06:58:34.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp"
+        },
+        {
+          "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80588560",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-29T05:26:19.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp"
+        },
+        {
+          "title": "【アズールプロミリア】星灯り交換所のおすすめ交換と入り方【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80606485",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-29T04:54:04.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/133917_xdjag.webp"
+        },
+        {
+          "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80604199",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-28T04:38:13.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp"
+        }
+      ],
+      "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+      "summary": "",
+      "url": "https://appmedia.jp/azurpromilia/80596903",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+      "leadSource": "AppMedia",
+      "publishedAt": "2026-11-29T09:12:50.000Z",
+      "sourceCount": 2,
+      "articleCount": 7,
+      "categories": [
+        "guide",
+        "gacha"
+      ],
+      "keywords": [
+        "リセマラ",
+        "キャラ",
+        "交換"
+      ],
+      "articles": [
+        {
+          "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80553628",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-29T07:30:49.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/202611/94932",
+          "source": "電撃オンライン",
+          "publishedAt": "2026-11-29T07:00:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80597518",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-29T06:58:34.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80588560",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-29T05:26:19.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】星灯り交換所のおすすめ交換と入り方【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80606485",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-29T04:54:04.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80604199",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-28T04:38:13.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "d13481f64243",
       "key": "64a60d5f0360",
       "firstAt": "2026-11-27T02:23:23.000Z",
@@ -200,6 +318,75 @@
     }
   ],
   "items": [
+    {
+      "id": "600657251a2f",
+      "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80596903",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T09:12:50.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+      "scope": "main",
+      "categories": [
+        "guide",
+        "gacha"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "120368d91d7e",
+      "title": "【アズールプロミリア】主人公の評価とおすすめ編成・装備【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593456",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T09:07:03.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "5e6acfb019c6",
+      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80587471",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T09:00:13.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "12afdd0eb6f5",
+      "title": "【アズールプロミリア】蘭香子の評価とおすすめ編成・装備【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593480",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T08:20:53.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "e5cf229ea58b",
       "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
@@ -357,23 +544,6 @@
       "isNew": false
     },
     {
-      "id": "7747b2d15860",
-      "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587429",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T07:14:29.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/132203_btlzn.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "03289dac406a",
       "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80576362",
@@ -389,6 +559,24 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "1141a415d502",
+      "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+      "url": "https://dengekionline.com/article/202611/94932",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
+      "summary": "",
+      "publishedAt": "2026-11-29T07:00:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/94932/ogp_fvBG.jpg?x=1280",
+      "scope": "main",
+      "categories": [
+        "gacha",
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "4b5a5a62eaf5",
@@ -480,58 +668,6 @@
       "isNew": false
     },
     {
-      "id": "600657251a2f",
-      "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80596903",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T06:12:17.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "gacha"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "120368d91d7e",
-      "title": "【アズールプロミリア】主人公の評価とおすすめ編成・装備【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593456",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T06:04:16.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "5e6acfb019c6",
-      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587471",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T05:56:47.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "7975d8bc0c6c",
       "title": "【アズールプロミリア】PS5版やPC版はある？対応機種まとめ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80565607",
@@ -557,23 +693,6 @@
       "summary": "",
       "publishedAt": "2026-11-29T05:26:19.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "12afdd0eb6f5",
-      "title": "【アズールプロミリア】蘭香子の評価とおすすめ編成・装備【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593480",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T05:18:16.000Z",
-      "image": "",
       "scope": "main",
       "categories": [
         "guide"
@@ -860,23 +979,6 @@
       "isNew": false
     },
     {
-      "id": "9adb02290463",
-      "title": "NEXONパブリッシング2連発ホームラン、『템파르 ～アイテムの力～』とアズールプロミリアが順調なすべり出し",
-      "url": "https://www.gamemeca.com/ja/mv.php?gid=1784342",
-      "host": "gamemeca.com",
-      "source": "게임메카",
-      "summary": "",
-      "publishedAt": "2026-11-27T07:46:44.000Z",
-      "image": "https://cdn.gamemeca.com/gmdata/0001/784/342/gm349080_261127-risell-tt3.webp",
-      "scope": "main",
-      "categories": [
-        "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "d13481f64243",
       "title": "【アズールプロミリア】評価レビュー！万人向けを捨てた美少女オープンワールドが最高すぎる",
       "url": "https://apps-island.com/azurpromilia",
@@ -919,23 +1021,6 @@
       "summary": "",
       "publishedAt": "2026-11-27T03:43:11.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/163045_4b6ue.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "32cbf5c80f4a",
-      "title": "【アズールプロミリア】農園の心得のおすすめと解放優先度【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600875",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-27T02:24:45.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -1010,7 +1095,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f834c69c8efc",
