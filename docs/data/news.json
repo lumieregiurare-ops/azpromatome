@@ -1,19 +1,33 @@
 {
-  "updatedAt": "2026-11-29T11:30:20.025Z",
+  "updatedAt": "2026-11-29T12:00:21.795Z",
   "updateGapMin": 30,
   "topics": [
     {
-      "id": "a9f65550716c",
+      "id": "bd205c2768a4",
       "key": "1141a415d502",
       "firstAt": "2026-11-29T07:00:00.000Z",
       "charas": [],
       "members": [
         {
-          "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80549752",
+          "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80553628",
           "source": "AppMedia",
-          "publishedAt": "2026-11-29T11:15:06.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp"
+          "publishedAt": "2026-11-29T10:33:04.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp"
+        },
+        {
+          "title": "画像180/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945222",
+          "source": "電撃オンライン",
+          "publishedAt": "2026-11-29T09:30:00.000Z",
+          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/a636c77310391bb60d9fac1bb39f27cc3.jpg?x=1280"
+        },
+        {
+          "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80596903",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-29T09:12:50.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp"
         },
         {
           "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
@@ -23,23 +37,38 @@
           "image": "https://cimg.kgl-systems.io/camion/files/94932/ogp_fvBG.jpg?x=1280"
         }
       ],
-      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+      "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
       "summary": "",
-      "url": "https://appmedia.jp/azurpromilia/80549752",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+      "url": "https://appmedia.jp/azurpromilia/80553628",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
       "leadSource": "AppMedia",
-      "publishedAt": "2026-11-29T11:15:06.000Z",
+      "publishedAt": "2026-11-29T10:33:04.000Z",
       "sourceCount": 2,
-      "articleCount": 2,
+      "articleCount": 4,
       "categories": [
         "guide",
         "gacha"
       ],
       "keywords": [
-        "最強",
-        "キャラ"
+        "リセマラ",
+        "キャラ",
+        "攻略"
       ],
       "articles": [
+        {
+          "title": "画像180/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945222",
+          "source": "電撃オンライン",
+          "publishedAt": "2026-11-29T09:30:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80596903",
+          "source": "AppMedia",
+          "publishedAt": "2026-11-29T09:12:50.000Z",
+          "isPR": false
+        },
         {
           "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
           "url": "https://dengekionline.com/article/202611/94932",
@@ -237,6 +266,40 @@
   ],
   "items": [
     {
+      "id": "9d8c53b05c33",
+      "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588560",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T11:29:11.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "e5cf229ea58b",
+      "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80592241",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T11:27:55.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "a063596a7c43",
       "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80588704",
@@ -279,6 +342,23 @@
       "summary": "",
       "publishedAt": "2026-11-29T10:53:07.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "ec34c7ad8d83",
+      "title": "【アズールプロミリア】星祝レベルの上げ方と素材の入手方法【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588494",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T10:49:17.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/135304_vg93r.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -482,6 +562,24 @@
       "isNew": false
     },
     {
+      "id": "e089e81356e1",
+      "title": "画像180/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+      "url": "https://dengekionline.com/article/images/202611/94932/945222",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
+      "summary": "",
+      "publishedAt": "2026-11-29T09:30:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/a636c77310391bb60d9fac1bb39f27cc3.jpg?x=1280",
+      "scope": "main",
+      "categories": [
+        "gacha",
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "600657251a2f",
       "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80596903",
@@ -568,23 +666,6 @@
       "isNew": false
     },
     {
-      "id": "e5cf229ea58b",
-      "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80592241",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T08:16:55.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "291463c72ed5",
       "title": "【アズールプロミリア】寒悠悠の評価とおすすめ編成・装備【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593489",
@@ -630,23 +711,6 @@
       "summary": "",
       "publishedAt": "2026-11-29T05:41:10.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "9d8c53b05c33",
-      "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588560",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T05:26:19.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -777,6 +841,23 @@
       "isNew": false
     },
     {
+      "id": "7700160aad03",
+      "title": "【アズールプロミリア】畑仕事の時間の評価とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80605495",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-28T05:41:49.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "ed2ad3ba9e3a",
       "title": "【アズールプロミリア】一進一退の攻防！の評価とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80605501",
@@ -881,23 +962,6 @@
       "isNew": false
     },
     {
-      "id": "ec34c7ad8d83",
-      "title": "【アズールプロミリア】星祝レベルの上げ方と素材の入手方法【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588494",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-27T17:22:22.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/135304_vg93r.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "9d4af42174e2",
       "title": "『アズールプロミリア』正式サービス開始！ 限定ガチャやリリース記念報酬が登場、11月26日配信開始",
       "url": "https://www.appbank.net/2026/11/27/game/3180645.php",
@@ -910,23 +974,6 @@
       "categories": [
         "release",
         "gacha"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "46e45d088980",
-      "title": "アズールプロミリア｜セルラン売上と評価、アプリ情報まとめ",
-      "url": "https://appmedia.jp/app_review/80602912",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-27T08:47:16.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2025/12/114039_zko28.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -947,7 +994,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d13481f64243",
@@ -1117,7 +1164,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     }
   ]
 }
