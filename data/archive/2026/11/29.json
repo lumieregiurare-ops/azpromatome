@@ -1,5 +1,66 @@
 [
  {
+  "id": "f2d764c7ef69",
+  "title": "【アズールプロミリア】毎日やるべきことと週ごとの更新まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588653",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T13:43:28.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/164440_oun8q.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "7747b2d15860",
+  "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587429",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T13:37:25.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/132203_btlzn.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "bd205c2768a4",
+  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80553628",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T13:35:29.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
+  "id": "b13c583cbe4b",
+  "title": "【アズールプロミリア】星識レベルの効率的な上げ方とコツ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80561548",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T13:29:25.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "03289dac406a",
   "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80576362",
@@ -93,6 +154,21 @@
   "charas": [
    "maple"
   ]
+ },
+ {
+  "id": "fd7251ae161a",
+  "title": "【アズールプロミリア】モーレンの評価とおすすめ編成・装備【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593462",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T12:39:19.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
  },
  {
   "id": "32cbf5c80f4a",
@@ -295,52 +371,6 @@
   "charas": []
  },
  {
-  "id": "f2d764c7ef69",
-  "title": "【アズールプロミリア】毎日やるべきことと週ごとの更新まとめ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588653",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-29T10:42:59.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/164440_oun8q.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "bd205c2768a4",
-  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80553628",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-29T10:33:04.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
-  ],
-  "charas": []
- },
- {
-  "id": "b13c583cbe4b",
-  "title": "【アズールプロミリア】星識レベルの効率的な上げ方とコツ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80561548",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-29T10:29:01.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "ea90897c1f8f",
   "title": "【アズールプロミリア】御三家キボはどれがおすすめ？｜最初の3匹【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587528",
@@ -349,21 +379,6 @@
   "summary": "",
   "publishedAt": "2026-11-29T10:27:20.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/103508_671fi.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "7747b2d15860",
-  "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587429",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-29T10:20:52.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/132203_btlzn.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -386,21 +401,6 @@
   "charas": [
    "pei-pei"
   ]
- },
- {
-  "id": "fd7251ae161a",
-  "title": "【アズールプロミリア】モーレンの評価とおすすめ編成・装備【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593462",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-29T09:35:29.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "e089e81356e1",
@@ -443,6 +443,22 @@
   "summary": "",
   "publishedAt": "2026-11-29T09:30:00.000Z",
   "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/a2c1a68aae94dbfd7109f5f38cddcd230.jpg?x=1280",
+  "scope": "main",
+  "categories": [
+   "gacha",
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "830f8a84bd4d",
+  "title": "画像154/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+  "url": "https://dengekionline.com/article/images/202611/94932/945196",
+  "host": "dengekionline.com",
+  "source": "電撃オンライン",
+  "summary": "",
+  "publishedAt": "2026-11-29T09:30:00.000Z",
+  "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/adf05edc3173a86b7b31fff92c53a8750.jpg?x=1280",
   "scope": "main",
   "categories": [
    "gacha",
