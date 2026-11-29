@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T08:00:19.128Z",
+  "updatedAt": "2026-11-29T08:30:18.807Z",
   "updateGapMin": 30,
   "topics": [
     {
       "id": "617d500c4b03",
-      "key": "cd3a241776ea",
-      "firstAt": "2026-11-26T08:19:57.000Z",
+      "key": "9bb05599705d",
+      "firstAt": "2026-11-26T09:40:00.000Z",
       "charas": [],
       "members": [
         {
@@ -42,13 +42,6 @@
           "source": "ファミ通",
           "publishedAt": "2026-11-26T09:40:00.000Z",
           "image": "https://cimg.kgl-systems.io/camion/files/95185/thumbnail_odiS.jpeg?x=1280"
-        },
-        {
-          "title": "『アズールプロミリア』のゲーム概要や公式発表の情報まとめ！Manjuu Gamesが新たに手掛ける星霊同伴ファンタジーワールドRPG！",
-          "url": "https://gamewith.jp/gamedb/10871/articles/33110",
-          "source": "GameWith",
-          "publishedAt": "2026-11-26T08:19:57.000Z",
-          "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/10871/rectangle/33110.png?t=1795086258"
         }
       ],
       "title": "ネクソン、新作RPG『アズールプロミリア』を韓国で配信開始",
@@ -57,15 +50,14 @@
       "image": "https://voix.jp/biz/wp-content/uploads/sites/3/2026/11/thumb_20261126131141.png",
       "leadSource": "Dellows News",
       "publishedAt": "2026-11-27T18:10:22.000Z",
-      "sourceCount": 6,
-      "articleCount": 6,
+      "sourceCount": 5,
+      "articleCount": 5,
       "categories": [
-        "release",
-        "guide"
+        "release"
       ],
       "keywords": [
-        "rpg",
         "配信開始",
+        "rpg",
         "韓国"
       ],
       "articles": [
@@ -95,13 +87,6 @@
           "url": "https://www.famitsu.com/article/202611/95185",
           "source": "ファミ通",
           "publishedAt": "2026-11-26T09:40:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『アズールプロミリア』のゲーム概要や公式発表の情報まとめ！Manjuu Gamesが新たに手掛ける星霊同伴ファンタジーワールドRPG！",
-          "url": "https://gamewith.jp/gamedb/10871/articles/33110",
-          "source": "GameWith",
-          "publishedAt": "2026-11-26T08:19:57.000Z",
           "isPR": false
         }
       ]
@@ -168,52 +153,6 @@
       ]
     },
     {
-      "id": "46e45d088980",
-      "key": "eeffadee8a50",
-      "firstAt": "2026-11-26T08:18:40.000Z",
-      "charas": [],
-      "members": [
-        {
-          "title": "アズールプロミリア｜セルラン売上と評価、アプリ情報まとめ",
-          "url": "https://appmedia.jp/app_review/80602912",
-          "source": "AppMedia",
-          "publishedAt": "2026-11-27T08:47:16.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2025/12/114039_zko28.webp"
-        },
-        {
-          "title": "アズールプロミリアの評価とアプリ情報",
-          "url": "https://gamewith.jp/gamedb/10871",
-          "source": "GameWith",
-          "publishedAt": "2026-11-26T08:18:40.000Z",
-          "image": "https://img.gamewith.jp/gamedb/games/eyecatches/1c9e02ab967ae7cfd69c8f047bc7b48d.jpg"
-        }
-      ],
-      "title": "アズールプロミリア｜セルラン売上と評価、アプリ情報まとめ",
-      "summary": "",
-      "url": "https://appmedia.jp/app_review/80602912",
-      "image": "https://appmedia.jp/wp-content/uploads/2025/12/114039_zko28.webp",
-      "leadSource": "AppMedia",
-      "publishedAt": "2026-11-27T08:47:16.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "guide"
-      ],
-      "keywords": [
-        "アプリ",
-        "評価"
-      ],
-      "articles": [
-        {
-          "title": "アズールプロミリアの評価とアプリ情報",
-          "url": "https://gamewith.jp/gamedb/10871",
-          "source": "GameWith",
-          "publishedAt": "2026-11-26T08:18:40.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
       "id": "d13481f64243",
       "key": "64a60d5f0360",
       "firstAt": "2026-11-27T02:23:23.000Z",
@@ -262,6 +201,23 @@
   ],
   "items": [
     {
+      "id": "a063596a7c43",
+      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588704",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T08:16:48.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "291463c72ed5",
       "title": "【アズールプロミリア】寒悠悠の評価とおすすめ編成・装備【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593489",
@@ -289,6 +245,23 @@
       "summary": "",
       "publishedAt": "2026-11-29T07:46:31.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "a9f65550716c",
+      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T07:46:07.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -332,25 +305,6 @@
       "isNew": false
     },
     {
-      "id": "18b417f3ea5e",
-      "title": "【アズールプロミリア】キャスベルの評価とおすすめ編成・装備【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593483",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T07:34:30.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "cathbelle"
-      ],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
       "id": "bd205c2768a4",
       "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80553628",
@@ -363,6 +317,23 @@
       "categories": [
         "guide",
         "gacha"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "b13c583cbe4b",
+      "title": "【アズールプロミリア】星識レベルの効率的な上げ方とコツ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80561548",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T07:28:31.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -456,23 +427,6 @@
       "isNew": false
     },
     {
-      "id": "fd7251ae161a",
-      "title": "【アズールプロミリア】モーレンの評価とおすすめ編成・装備【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593462",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T06:32:26.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "b7e80f49c8f4",
       "title": "【アズールプロミリア】メイプルの評価とおすすめ編成・装備【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593516",
@@ -488,6 +442,23 @@
       "charas": [
         "maple"
       ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "fd7251ae161a",
+      "title": "【アズールプロミリア】モーレンの評価とおすすめ編成・装備【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593462",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T06:32:26.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -578,23 +549,6 @@
       "isNew": false
     },
     {
-      "id": "a063596a7c43",
-      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588704",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T05:22:10.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "12afdd0eb6f5",
       "title": "【アズールプロミリア】蘭香子の評価とおすすめ編成・装備【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593480",
@@ -612,23 +566,6 @@
       "isNew": false
     },
     {
-      "id": "a9f65550716c",
-      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80549752",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T05:06:09.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "4d7a20886f34",
       "title": "【アズールプロミリア】星灯り交換所のおすすめ交換と入り方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80606485",
@@ -637,23 +574,6 @@
       "summary": "",
       "publishedAt": "2026-11-29T04:54:04.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/133917_xdjag.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "b13c583cbe4b",
-      "title": "【アズールプロミリア】星識レベルの効率的な上げ方とコツ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80561548",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T04:27:59.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -1008,6 +928,23 @@
       "isNew": false
     },
     {
+      "id": "32cbf5c80f4a",
+      "title": "【アズールプロミリア】農園の心得のおすすめと解放優先度【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600875",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-27T02:24:45.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "b17d778a8710",
       "title": "[Fun or Boring?] Thoughts After Playing Azur Promilia for 10 Hours on Day One [Evaluation & Review]",
       "url": "https://note.com/hosino_6289/n/n6b845061e8ad?hl=en",
@@ -1172,40 +1109,6 @@
       "scope": "main",
       "categories": [
         "event"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "cd3a241776ea",
-      "title": "『アズールプロミリア』のゲーム概要や公式発表の情報まとめ！Manjuu Gamesが新たに手掛ける星霊同伴ファンタジーワールドRPG！",
-      "url": "https://gamewith.jp/gamedb/10871/articles/33110",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-26T08:19:57.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/10871/rectangle/33110.png?t=1795086258",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "eeffadee8a50",
-      "title": "アズールプロミリアの評価とアプリ情報",
-      "url": "https://gamewith.jp/gamedb/10871",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-26T08:18:40.000Z",
-      "image": "https://img.gamewith.jp/gamedb/games/eyecatches/1c9e02ab967ae7cfd69c8f047bc7b48d.jpg",
-      "scope": "main",
-      "categories": [
-        "guide"
       ],
       "charas": [],
       "viaGoogle": false,
