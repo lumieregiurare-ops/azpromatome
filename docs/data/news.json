@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:30:21.558Z",
+  "updatedAt": "2026-11-29T13:00:20.158Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -23,11 +23,11 @@
           "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp"
         },
         {
-          "title": "画像146/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945188",
+          "title": "画像180/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945222",
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T09:30:00.000Z",
-          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/a99147c9245a01f98ad123dcdca829ffd.jpg?x=1280"
+          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/a636c77310391bb60d9fac1bb39f27cc3.jpg?x=1280"
         },
         {
           "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
@@ -63,8 +63,8 @@
           "isPR": false
         },
         {
-          "title": "画像146/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945188",
+          "title": "画像180/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945222",
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T09:30:00.000Z",
           "isPR": false
@@ -79,17 +79,17 @@
       ]
     },
     {
-      "id": "a2765cb4baa6",
+      "id": "dae90c38439a",
       "key": "9d4af42174e2",
       "firstAt": "2026-11-27T12:01:57.000Z",
       "charas": [],
       "members": [
         {
-          "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80576284",
+          "title": "【アズールプロミリア】リリースはいつ？【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80549977",
           "source": "AppMedia",
-          "publishedAt": "2026-11-29T04:05:19.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp"
+          "publishedAt": "2026-11-28T21:52:57.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/123626_5vzqn.webp"
         },
         {
           "title": "『アズールプロミリア』正式サービス開始！ 限定ガチャやリリース記念報酬が登場、11月26日配信開始",
@@ -99,20 +99,20 @@
           "image": "https://www.appbank.net/wp-content/uploads/2026/11/press-1a2159fdee58-img003-image-long_014d0c3d76e63f64854df327d3d206b6-f6ca5520e2.webp"
         }
       ],
-      "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
+      "title": "【アズールプロミリア】リリースはいつ？【アズプロ】",
       "summary": "",
-      "url": "https://appmedia.jp/azurpromilia/80576284",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
+      "url": "https://appmedia.jp/azurpromilia/80549977",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123626_5vzqn.webp",
       "leadSource": "AppMedia",
-      "publishedAt": "2026-11-29T04:05:19.000Z",
+      "publishedAt": "2026-11-28T21:52:57.000Z",
       "sourceCount": 2,
       "articleCount": 2,
       "categories": [
         "guide",
-        "gacha"
+        "release"
       ],
       "keywords": [
-        "ガチャ"
+        "リリース"
       ],
       "articles": [
         {
@@ -219,6 +219,25 @@
   ],
   "items": [
     {
+      "id": "b7e80f49c8f4",
+      "title": "【アズールプロミリア】メイプルの評価とおすすめ編成・装備【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593516",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T12:41:18.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "maple"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "32cbf5c80f4a",
       "title": "【アズールプロミリア】農園の心得のおすすめと解放優先度【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80600875",
@@ -233,7 +252,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "60230435e42e",
@@ -268,6 +287,25 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "dcb56c552e95",
+      "title": "【アズールプロミリア】シャルの評価とおすすめ編成・装備【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593471",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T12:01:12.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "shalle"
+      ],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "120368d91d7e",
@@ -567,25 +605,6 @@
       "isNew": false
     },
     {
-      "id": "b7e80f49c8f4",
-      "title": "【アズールプロミリア】メイプルの評価とおすすめ編成・装備【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593516",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T09:36:51.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "maple"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "fd7251ae161a",
       "title": "【アズールプロミリア】モーレンの評価とおすすめ編成・装備【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593462",
@@ -603,14 +622,14 @@
       "isNew": false
     },
     {
-      "id": "275002b16669",
-      "title": "画像146/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-      "url": "https://dengekionline.com/article/images/202611/94932/945188",
+      "id": "e089e81356e1",
+      "title": "画像180/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+      "url": "https://dengekionline.com/article/images/202611/94932/945222",
       "host": "dengekionline.com",
       "source": "電撃オンライン",
       "summary": "",
       "publishedAt": "2026-11-29T09:30:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/a99147c9245a01f98ad123dcdca829ffd.jpg?x=1280",
+      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/a636c77310391bb60d9fac1bb39f27cc3.jpg?x=1280",
       "scope": "main",
       "categories": [
         "gacha",
@@ -690,6 +709,23 @@
       "isNew": false
     },
     {
+      "id": "4d7a20886f34",
+      "title": "【アズールプロミリア】星灯り交換所のおすすめ交換と入り方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80606485",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-29T04:54:04.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/133917_xdjag.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "a2765cb4baa6",
       "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80576284",
@@ -723,6 +759,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "dae90c38439a",
+      "title": "【アズールプロミリア】リリースはいつ？【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80549977",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-28T21:52:57.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123626_5vzqn.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "81f0a7d8146a",
@@ -777,6 +830,23 @@
       "isNew": false
     },
     {
+      "id": "7700160aad03",
+      "title": "【アズールプロミリア】畑仕事の時間の評価とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80605495",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-28T05:41:49.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "ed2ad3ba9e3a",
       "title": "【アズールプロミリア】一進一退の攻防！の評価とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80605501",
@@ -800,7 +870,7 @@
       "host": "gamer.ne.jp",
       "source": "Gamer",
       "summary": "",
-      "publishedAt": "2026-11-28T05:07:15.000Z",
+      "publishedAt": "2026-11-28T04:58:00.000Z",
       "image": "",
       "scope": "series",
       "categories": [
@@ -882,23 +952,6 @@
       "isNew": false
     },
     {
-      "id": "46e45d088980",
-      "title": "アズールプロミリア｜セルラン売上と評価、アプリ情報まとめ",
-      "url": "https://appmedia.jp/app_review/80602912",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-27T08:47:16.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2025/12/114039_zko28.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
       "id": "d13481f64243",
       "title": "【アズールプロミリア】評価レビュー！万人向けを捨てた美少女オープンワールドが最高すぎる",
       "url": "https://apps-island.com/azurpromilia",
@@ -914,6 +967,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "27cf6d777ab7",
+      "title": "アニメ『アズールレーン びそくぜんしんっ！にっ！！』日本全国のコンビニエンスストアを中心とするマルチコピー機内の「インクルーズプリント」にてコンテンツプリントの第3弾が販売開始！",
+      "url": "https://news.nicovideo.jp/watch/nw20038586?news_ref=50_50",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-11-27T04:09:32.000Z",
+      "image": "",
+      "scope": "series",
+      "categories": [
+        "pv"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "4fabdb8bb959",
