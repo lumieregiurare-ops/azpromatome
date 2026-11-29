@@ -1,5 +1,37 @@
 [
  {
+  "id": "dcb56c552e95",
+  "title": "【アズールプロミリア】シャルの評価とおすすめ編成・装備【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T05:58:55.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "shalle"
+  ]
+ },
+ {
+  "id": "9d8c53b05c33",
+  "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588560",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T05:26:19.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "a063596a7c43",
   "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588704",
@@ -8,6 +40,21 @@
   "summary": "",
   "publishedAt": "2026-11-29T05:22:10.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "12afdd0eb6f5",
+  "title": "【アズールプロミリア】蘭香子の評価とおすすめ編成・装備【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593480",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T05:18:16.000Z",
+  "image": "",
   "scope": "main",
   "categories": [
    "guide"
@@ -58,6 +105,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "291463c72ed5",
+  "title": "【アズールプロミリア】寒悠悠の評価とおすすめ編成・装備【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593489",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T04:36:51.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "lan-xiangzi"
+  ]
  },
  {
   "id": "bd205c2768a4",
@@ -346,21 +410,6 @@
   "summary": "",
   "publishedAt": "2026-11-28T16:10:20.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "9d8c53b05c33",
-  "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588560",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-28T15:17:34.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
   "scope": "main",
   "categories": [
    "guide"
