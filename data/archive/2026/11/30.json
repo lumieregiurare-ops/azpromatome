@@ -1,5 +1,52 @@
 [
  {
+  "id": "5e6acfb019c6",
+  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T21:24:51.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "dcb56c552e95",
+  "title": "【アズールプロミリア】シャルの評価とおすすめ編成・装備【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T21:04:48.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "shalle"
+  ]
+ },
+ {
+  "id": "a063596a7c43",
+  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588704",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-29T21:00:47.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "567cecee2efe",
   "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587363",
@@ -263,21 +310,6 @@
   "charas": []
  },
  {
-  "id": "5e6acfb019c6",
-  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587471",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-29T18:10:24.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "9d8c53b05c33",
   "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588560",
@@ -286,21 +318,6 @@
   "summary": "",
   "publishedAt": "2026-11-29T17:50:18.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "a063596a7c43",
-  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588704",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-29T17:40:16.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
   "scope": "main",
   "categories": [
    "guide"
