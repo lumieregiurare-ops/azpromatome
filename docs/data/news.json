@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:00:20.756Z",
+  "updatedAt": "2026-11-30T12:30:23.283Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -16,11 +16,11 @@
           "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp"
         },
         {
-          "title": "画像56/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945098",
+          "title": "画像154/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945196",
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T09:30:00.000Z",
-          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/af4dfcceb16066481097459b537ffa542.jpg?x=1280"
+          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/adf05edc3173a86b7b31fff92c53a8750.jpg?x=1280"
         },
         {
           "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
@@ -49,8 +49,8 @@
       ],
       "articles": [
         {
-          "title": "画像56/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945098",
+          "title": "画像154/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945196",
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T09:30:00.000Z",
           "isPR": false
@@ -63,55 +63,60 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "dae90c38439a",
-      "key": "9d4af42174e2",
-      "firstAt": "2026-11-27T12:01:57.000Z",
-      "charas": [],
-      "members": [
-        {
-          "title": "【アズールプロミリア】リリースはいつ？【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80549977",
-          "source": "AppMedia",
-          "publishedAt": "2026-11-30T07:30:18.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2026/11/123626_5vzqn.webp"
-        },
-        {
-          "title": "『アズールプロミリア』正式サービス開始！ 限定ガチャやリリース記念報酬が登場、11月26日配信開始",
-          "url": "https://www.appbank.net/2026/11/27/game/3180645.php",
-          "source": "AppBank",
-          "publishedAt": "2026-11-27T12:01:57.000Z",
-          "image": "https://www.appbank.net/wp-content/uploads/2026/11/press-1a2159fdee58-img003-image-long_014d0c3d76e63f64854df327d3d206b6-f6ca5520e2.webp"
-        }
-      ],
-      "title": "【アズールプロミリア】リリースはいつ？【アズプロ】",
-      "summary": "",
-      "url": "https://appmedia.jp/azurpromilia/80549977",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123626_5vzqn.webp",
-      "leadSource": "AppMedia",
-      "publishedAt": "2026-11-30T07:30:18.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "guide",
-        "release"
-      ],
-      "keywords": [
-        "リリース"
-      ],
-      "articles": [
-        {
-          "title": "『アズールプロミリア』正式サービス開始！ 限定ガチャやリリース記念報酬が登場、11月26日配信開始",
-          "url": "https://www.appbank.net/2026/11/27/game/3180645.php",
-          "source": "AppBank",
-          "publishedAt": "2026-11-27T12:01:57.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "items": [
+    {
+      "id": "a063596a7c43",
+      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588704",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-30T12:18:56.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "5e6acfb019c6",
+      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80587471",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-30T12:16:56.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "03289dac406a",
+      "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80576362",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-11-30T12:06:52.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/214453_bf85s.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "f2d764c7ef69",
       "title": "【アズールプロミリア】毎日やるべきことと週ごとの更新まとめ【アズプロ】",
@@ -368,76 +373,6 @@
         "guide"
       ],
       "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "03289dac406a",
-      "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80576362",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-30T09:32:35.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/214453_bf85s.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a063596a7c43",
-      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588704",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-30T09:22:36.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "5e6acfb019c6",
-      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587471",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-30T09:14:33.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "dcb56c552e95",
-      "title": "【アズールプロミリア】シャルの評価とおすすめ編成・装備【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593471",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-30T09:12:32.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "shalle"
-      ],
       "viaGoogle": false,
       "isNew": false
     },
@@ -806,14 +741,14 @@
       "isNew": false
     },
     {
-      "id": "c6e98c8dacfc",
-      "title": "画像56/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-      "url": "https://dengekionline.com/article/images/202611/94932/945098",
+      "id": "830f8a84bd4d",
+      "title": "画像154/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+      "url": "https://dengekionline.com/article/images/202611/94932/945196",
       "host": "dengekionline.com",
       "source": "電撃オンライン",
       "summary": "",
       "publishedAt": "2026-11-29T09:30:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/af4dfcceb16066481097459b537ffa542.jpg?x=1280",
+      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/adf05edc3173a86b7b31fff92c53a8750.jpg?x=1280",
       "scope": "main",
       "categories": [
         "gacha",
@@ -940,24 +875,6 @@
       "scope": "main",
       "categories": [
         "release"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "9d4af42174e2",
-      "title": "『アズールプロミリア』正式サービス開始！ 限定ガチャやリリース記念報酬が登場、11月26日配信開始",
-      "url": "https://www.appbank.net/2026/11/27/game/3180645.php",
-      "host": "appbank.net",
-      "source": "AppBank",
-      "summary": "",
-      "publishedAt": "2026-11-27T12:01:57.000Z",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/11/press-1a2159fdee58-img003-image-long_014d0c3d76e63f64854df327d3d206b6-f6ca5520e2.webp",
-      "scope": "main",
-      "categories": [
-        "release",
-        "gacha"
       ],
       "charas": [],
       "viaGoogle": false,
