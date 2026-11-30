@@ -1,5 +1,52 @@
 [
  {
+  "id": "5e6acfb019c6",
+  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-30T06:14:01.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "a063596a7c43",
+  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588704",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-30T06:12:01.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "dcb56c552e95",
+  "title": "【アズールプロミリア】シャルの評価とおすすめ編成・装備【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-11-30T06:09:58.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "shalle"
+  ]
+ },
+ {
   "id": "03289dac406a",
   "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80576362",
@@ -41,6 +88,21 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "4c370ec0d765",
+  "title": "Design COCO『アズールレーン』ラファエロ 愛と美のベスト・シークレットVer. 1/7スケールフィギュアが登場！大胆かつ華麗な衣装を立体化",
+  "url": "https://www.toy-people.com/jp/?p=117144",
+  "host": "toy-people.com",
+  "source": "玩具人 TOY PEOPLE",
+  "summary": "",
+  "publishedAt": "2026-11-30T05:14:18.000Z",
+  "image": "",
+  "scope": "series",
+  "categories": [
+   "news"
   ],
   "charas": []
  },
@@ -275,53 +337,6 @@
    "gacha"
   ],
   "charas": []
- },
- {
-  "id": "a063596a7c43",
-  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588704",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-30T03:11:31.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "5e6acfb019c6",
-  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587471",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-30T03:11:30.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "dcb56c552e95",
-  "title": "【アズールプロミリア】シャルの評価とおすすめ編成・装備【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593471",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-30T03:09:32.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "shalle"
-  ]
  },
  {
   "id": "12afdd0eb6f5",
