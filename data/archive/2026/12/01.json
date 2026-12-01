@@ -1,5 +1,21 @@
 [
  {
+  "id": "600657251a2f",
+  "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80596903",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-01T14:59:06.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
   "id": "4b5a5a62eaf5",
   "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80597518",
@@ -160,6 +176,21 @@
   "summary": "",
   "publishedAt": "2026-12-01T12:34:11.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/214453_bf85s.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "b13c583cbe4b",
+  "title": "【アズールプロミリア】星識レベルの効率的な上げ方とコツ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80561548",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-01T12:03:49.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -380,21 +411,6 @@
   "charas": []
  },
  {
-  "id": "b13c583cbe4b",
-  "title": "【アズールプロミリア】星識レベルの効率的な上げ方とコツ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80561548",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-01T05:48:34.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "b7e80f49c8f4",
   "title": "【アズールプロミリア】メイプルの評価とおすすめ編成・装備【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593516",
@@ -500,22 +516,6 @@
   "scope": "series",
   "categories": [
    "news"
-  ],
-  "charas": []
- },
- {
-  "id": "600657251a2f",
-  "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80596903",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-11-30T20:12:23.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
   ],
   "charas": []
  },
