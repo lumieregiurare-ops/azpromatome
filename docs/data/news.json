@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:30:27.358Z",
+  "updatedAt": "2026-12-01T20:00:26.455Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -23,11 +23,11 @@
           "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp"
         },
         {
-          "title": "画像11/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945497",
+          "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945197",
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T14:55:00.000Z",
-          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/afd107bec4a5eaaed6441a46280dcc929.jpg?x=1280"
+          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/aa530298fbaf6945bf0672f01bd1f745c.jpg?x=1280"
         },
         {
           "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
@@ -63,8 +63,8 @@
           "isPR": false
         },
         {
-          "title": "画像11/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945497",
+          "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945197",
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T14:55:00.000Z",
           "isPR": false
@@ -80,6 +80,23 @@
     }
   ],
   "items": [
+    {
+      "id": "01e7e9d6e2c2",
+      "title": "【アズールプロミリア】輝くコインの効率的な稼ぎ方とおすすめ交換先【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588623",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-01T19:17:51.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191238_j0c78.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "83237b14b178",
       "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
@@ -381,23 +398,6 @@
       "summary": "",
       "publishedAt": "2026-12-01T14:10:05.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "b13c583cbe4b",
-      "title": "【アズールプロミリア】星識レベルの効率的な上げ方とコツ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80561548",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-01T12:03:49.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -785,14 +785,14 @@
       "isNew": false
     },
     {
-      "id": "2c276d0b5d4c",
-      "title": "画像11/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-      "url": "https://dengekionline.com/article/images/202611/94932/945497",
+      "id": "f0231d1e334d",
+      "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+      "url": "https://dengekionline.com/article/images/202611/94932/945197",
       "host": "dengekionline.com",
       "source": "電撃オンライン",
       "summary": "",
       "publishedAt": "2026-11-29T14:55:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/afd107bec4a5eaaed6441a46280dcc929.jpg?x=1280",
+      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/aa530298fbaf6945bf0672f01bd1f745c.jpg?x=1280",
       "scope": "main",
       "categories": [
         "gacha",
@@ -848,23 +848,6 @@
       "scope": "main",
       "categories": [
         "gacha",
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "01e7e9d6e2c2",
-      "title": "【アズールプロミリア】輝くコインの効率的な稼ぎ方とおすすめ交換先【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588623",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T03:27:15.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191238_j0c78.webp",
-      "scope": "main",
-      "categories": [
         "guide"
       ],
       "charas": [],
