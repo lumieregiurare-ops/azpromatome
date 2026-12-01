@@ -1,5 +1,36 @@
 [
  {
+  "id": "567cecee2efe",
+  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587363",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-01T12:18:40.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "a2765cb4baa6",
+  "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80576284",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-01T12:04:13.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
   "id": "60230435e42e",
   "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80604199",
@@ -108,21 +139,6 @@
   "charas": []
  },
  {
-  "id": "32cbf5c80f4a",
-  "title": "【アズールプロミリア】農園の心得のおすすめと解放優先度【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600875",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-01T09:42:01.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "6414cbefa3a1",
   "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80600764",
@@ -168,6 +184,21 @@
   "charas": []
  },
  {
+  "id": "32cbf5c80f4a",
+  "title": "【アズールプロミリア】農園の心得のおすすめと解放優先度【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600875",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-01T09:09:07.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "81f0a7d8146a",
   "title": "【アズールプロミリア】事前登録のやり方と報酬【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80549323",
@@ -180,36 +211,6 @@
   "categories": [
    "guide",
    "campaign"
-  ],
-  "charas": []
- },
- {
-  "id": "567cecee2efe",
-  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587363",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-01T09:03:07.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "b39250b7d295",
-  "title": "【アズールプロミリア】フログレーミの場所とスキル【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80604403",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-01T08:47:48.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/120110_k5gux.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  },
@@ -312,6 +313,21 @@
   "summary": "",
   "publishedAt": "2026-12-01T06:34:46.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/214453_bf85s.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "b39250b7d295",
+  "title": "【アズールプロミリア】フログレーミの場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604403",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-01T06:16:36.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/120110_k5gux.webp",
   "scope": "main",
   "categories": [
    "guide"
