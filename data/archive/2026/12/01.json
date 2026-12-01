@@ -1,5 +1,20 @@
 [
  {
+  "id": "83237b14b178",
+  "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600566",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-01T10:11:26.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "a063596a7c43",
   "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588704",
@@ -8,6 +23,21 @@
   "summary": "",
   "publishedAt": "2026-12-01T09:45:14.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "32cbf5c80f4a",
+  "title": "【アズールプロミリア】農園の心得のおすすめと解放優先度【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600875",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-01T09:42:01.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -60,14 +90,14 @@
   "charas": []
  },
  {
-  "id": "32cbf5c80f4a",
-  "title": "【アズールプロミリア】農園の心得のおすすめと解放優先度【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600875",
+  "id": "dae90c38439a",
+  "title": "【アズールプロミリア】リリースはいつ？【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80549977",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-01T09:09:07.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
+  "publishedAt": "2026-12-01T09:24:02.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123626_5vzqn.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -183,21 +213,6 @@
   ]
  },
  {
-  "id": "83237b14b178",
-  "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600566",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-01T07:10:52.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "7747b2d15860",
   "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587429",
@@ -230,7 +245,7 @@
  {
   "id": "767696a90fac",
   "title": "『アズールレーン』×叡山電車の大型コラボが決定！京都を巡るスタンプラリー＆ラッピング電車、描き下ろしグッズも登場",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3FqTTFuTjFrSmswQzRTWDZKRkdrV0M3WWN3NzM4RjdmeENwajR3Y0l4WEhoaFhoM0s0b1d2V0QxT1NxeDFPemExaUloTUdhZFlGSjIwb1RGOWc3UzlwTk1FOTFWaFpwM2ZyTlF3d01XLWNtNmZ4T01EUkJYbkZuUGdwcno3VzZWdXl30gGQAUFVX3lxTE5xMWtlazFJbjlydjExeENZaUR6MzRPMVNsYVYyTFJxTFJJM3FKVXlEdUtNV1ZJUElCdzNhTXlRcjFERVQyUU5xZ2Y4MTJ0NjdfdF9UODZzelVjVFlGMGQzX2lPN1V4b2QtRUY0WVQxUVdrb044bHhibGVSZE9kWDdxUWNWemlJR2I5azNWS3FIVA?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcTFrZWsxSW45cnYxMXhDWWlEejM0TzFTbGFWMkxScUxSSTNxSlV5RHVLTVdWSVBJQnczYU15UXIxREVUMlFOcWdmODEydDY3X3RfVDg2c3pVY1RZRjBkM19pTzdVeG9kLUVGNFlUMVFXa29OOGx4YmxlUmRPZFg3cVFjVnppSUdiOWszVktxSFTSAZABQVVfeXFMTnExa2VrMUluOXJ2MTF4Q1lpRHozNE8xU2xhVjJMUnFMUkkzcUpVeUR1S01XVklQSUJ3M2FNeVFyMURFVDJRTnFnZjgxMnQ2N190X1Q4NnN6VWNUWUYwZDNfaU83VXhvZC1FRjRZVDFRV2tvTjhseGJsZVJkT2RYN3FRY1Z6aUlHYjlrM1ZLcUhU?oc=5",
   "host": "topics.smt.docomo.ne.jp",
   "source": "ｄメニューニュース",
   "summary": "",
