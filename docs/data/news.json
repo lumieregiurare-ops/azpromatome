@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:30:23.778Z",
+  "updatedAt": "2026-12-01T23:00:21.902Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -23,13 +23,6 @@
           "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp"
         },
         {
-          "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945197",
-          "source": "電撃オンライン",
-          "publishedAt": "2026-11-29T14:55:00.000Z",
-          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/aa530298fbaf6945bf0672f01bd1f745c.jpg?x=1280"
-        },
-        {
           "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
           "url": "https://dengekionline.com/article/202611/94932",
           "source": "電撃オンライン",
@@ -44,15 +37,13 @@
       "leadSource": "AppMedia",
       "publishedAt": "2026-12-01T20:14:53.000Z",
       "sourceCount": 2,
-      "articleCount": 4,
+      "articleCount": 3,
       "categories": [
         "guide",
         "gacha"
       ],
       "keywords": [
-        "リセマラ",
-        "キャラ",
-        "攻略"
+        "リセマラ"
       ],
       "articles": [
         {
@@ -60,13 +51,6 @@
           "url": "https://appmedia.jp/azurpromilia/80596903",
           "source": "AppMedia",
           "publishedAt": "2026-12-01T18:10:05.000Z",
-          "isPR": false
-        },
-        {
-          "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945197",
-          "source": "電撃オンライン",
-          "publishedAt": "2026-11-29T14:55:00.000Z",
           "isPR": false
         },
         {
@@ -106,6 +90,23 @@
       "summary": "",
       "publishedAt": "2026-12-01T22:05:13.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "6414cbefa3a1",
+      "title": "【アズールプロミリア】 パンツ一覧と撮り方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600764",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-01T21:55:47.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -392,23 +393,6 @@
       "isNew": false
     },
     {
-      "id": "6414cbefa3a1",
-      "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600764",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-01T16:09:24.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "32cbf5c80f4a",
       "title": "【アズールプロミリア】農園の心得のおすすめと解放優先度【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80600875",
@@ -615,23 +599,6 @@
       "isNew": false
     },
     {
-      "id": "6fd58fc729fb",
-      "title": "New merchandise featuring in-game illustrations from “Azur Lane,” including bedding, is now on sale!",
-      "url": "https://collabo-cafe.com/en/events/collabo/azurlane-vol5-curtaindamashii-anime-store-goods2026/",
-      "host": "collabo-cafe.com",
-      "source": "コラボカフェ",
-      "summary": "",
-      "publishedAt": "2026-11-30T10:00:43.000Z",
-      "image": "https://collabo-cafe.com/wp-content/uploads/HX7ud8jbsAE6Zs8.jpeg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "7f13c2a6ca87",
       "title": "アズールレーン ゲーム内イラスト使用の寝具など新作グッズ発売!",
       "url": "https://collabo-cafe.com/events/collabo/azurlane-vol5-curtaindamashii-anime-store-goods2026/",
@@ -664,23 +631,6 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
-    },
-    {
-      "id": "deee4305434a",
-      "title": "【アズールプロミリア】シンフォーリアの評価とおすすめ編成・装備【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593498",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-30T06:50:06.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
     },
     {
       "id": "4c370ec0d765",
@@ -815,24 +765,6 @@
       "categories": [
         "guide",
         "campaign"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "f0231d1e334d",
-      "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-      "url": "https://dengekionline.com/article/images/202611/94932/945197",
-      "host": "dengekionline.com",
-      "source": "電撃オンライン",
-      "summary": "",
-      "publishedAt": "2026-11-29T14:55:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/aa530298fbaf6945bf0672f01bd1f745c.jpg?x=1280",
-      "scope": "main",
-      "categories": [
-        "gacha",
-        "guide"
       ],
       "charas": [],
       "viaGoogle": false,
