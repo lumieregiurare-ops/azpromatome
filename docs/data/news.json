@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:30:26.019Z",
+  "updatedAt": "2026-12-01T21:00:26.753Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -23,11 +23,11 @@
           "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp"
         },
         {
-          "title": "画像92/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945134",
+          "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945197",
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T14:55:00.000Z",
-          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/ab9d49c6cc803beef8e2913d1f2de6e87.jpg?x=1280"
+          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/aa530298fbaf6945bf0672f01bd1f745c.jpg?x=1280"
         },
         {
           "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
@@ -63,8 +63,8 @@
           "isPR": false
         },
         {
-          "title": "画像92/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945134",
+          "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945197",
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T14:55:00.000Z",
           "isPR": false
@@ -80,6 +80,40 @@
     }
   ],
   "items": [
+    {
+      "id": "a063596a7c43",
+      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588704",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-01T20:56:56.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "567cecee2efe",
+      "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80587363",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-01T20:47:03.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "bd205c2768a4",
       "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
@@ -270,23 +304,6 @@
       "isNew": false
     },
     {
-      "id": "b13c583cbe4b",
-      "title": "【アズールプロミリア】星識レベルの効率的な上げ方とコツ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80561548",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-01T18:08:05.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
       "id": "4fabdb8bb959",
       "title": "【アズールプロミリア】課金おすすめとパック一覧【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80559463",
@@ -312,23 +329,6 @@
       "summary": "",
       "publishedAt": "2026-12-01T17:11:39.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a063596a7c43",
-      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588704",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-01T16:21:26.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -380,23 +380,6 @@
       "summary": "",
       "publishedAt": "2026-12-01T15:33:12.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "567cecee2efe",
-      "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587363",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-01T15:25:14.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -819,14 +802,14 @@
       "isNew": false
     },
     {
-      "id": "823cf0c11976",
-      "title": "画像92/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-      "url": "https://dengekionline.com/article/images/202611/94932/945134",
+      "id": "f0231d1e334d",
+      "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+      "url": "https://dengekionline.com/article/images/202611/94932/945197",
       "host": "dengekionline.com",
       "source": "電撃オンライン",
       "summary": "",
       "publishedAt": "2026-11-29T14:55:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/ab9d49c6cc803beef8e2913d1f2de6e87.jpg?x=1280",
+      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/aa530298fbaf6945bf0672f01bd1f745c.jpg?x=1280",
       "scope": "main",
       "categories": [
         "gacha",
