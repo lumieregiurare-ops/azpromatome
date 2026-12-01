@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:00:26.455Z",
+  "updatedAt": "2026-12-01T20:30:26.019Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -12,7 +12,7 @@
           "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
           "url": "https://appmedia.jp/azurpromilia/80553628",
           "source": "AppMedia",
-          "publishedAt": "2026-12-01T19:09:48.000Z",
+          "publishedAt": "2026-12-01T20:14:53.000Z",
           "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp"
         },
         {
@@ -23,11 +23,11 @@
           "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp"
         },
         {
-          "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945197",
+          "title": "画像92/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945134",
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T14:55:00.000Z",
-          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/aa530298fbaf6945bf0672f01bd1f745c.jpg?x=1280"
+          "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/ab9d49c6cc803beef8e2913d1f2de6e87.jpg?x=1280"
         },
         {
           "title": "【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
@@ -42,7 +42,7 @@
       "url": "https://appmedia.jp/azurpromilia/80553628",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
       "leadSource": "AppMedia",
-      "publishedAt": "2026-12-01T19:09:48.000Z",
+      "publishedAt": "2026-12-01T20:14:53.000Z",
       "sourceCount": 2,
       "articleCount": 4,
       "categories": [
@@ -63,8 +63,8 @@
           "isPR": false
         },
         {
-          "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-          "url": "https://dengekionline.com/article/images/202611/94932/945197",
+          "title": "画像92/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+          "url": "https://dengekionline.com/article/images/202611/94932/945134",
           "source": "電撃オンライン",
           "publishedAt": "2026-11-29T14:55:00.000Z",
           "isPR": false
@@ -81,6 +81,41 @@
   ],
   "items": [
     {
+      "id": "bd205c2768a4",
+      "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80553628",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-01T20:14:53.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+      "scope": "main",
+      "categories": [
+        "guide",
+        "gacha"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "a9f65550716c",
+      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-01T19:59:16.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "01e7e9d6e2c2",
       "title": "【アズールプロミリア】輝くコインの効率的な稼ぎ方とおすすめ交換先【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80588623",
@@ -89,6 +124,23 @@
       "summary": "",
       "publishedAt": "2026-12-01T19:17:51.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/191238_j0c78.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "5e6acfb019c6",
+      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80587471",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-01T19:10:26.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -115,32 +167,14 @@
       "isNew": false
     },
     {
-      "id": "bd205c2768a4",
-      "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80553628",
+      "id": "ec34c7ad8d83",
+      "title": "【アズールプロミリア】星祝レベルの上げ方と素材の入手方法【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588494",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-01T19:09:48.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "gacha"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "5e6acfb019c6",
-      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587471",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-01T18:54:28.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+      "publishedAt": "2026-12-01T18:54:47.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/135304_vg93r.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -236,21 +270,21 @@
       "isNew": false
     },
     {
-      "id": "a9f65550716c",
-      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "id": "b13c583cbe4b",
+      "title": "【アズールプロミリア】星識レベルの効率的な上げ方とコツ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80561548",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-01T17:53:55.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+      "publishedAt": "2026-12-01T18:08:05.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
       "scope": "main",
       "categories": [
         "guide"
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "4fabdb8bb959",
@@ -785,14 +819,14 @@
       "isNew": false
     },
     {
-      "id": "f0231d1e334d",
-      "title": "画像155/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
-      "url": "https://dengekionline.com/article/images/202611/94932/945197",
+      "id": "823cf0c11976",
+      "title": "画像92/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
+      "url": "https://dengekionline.com/article/images/202611/94932/945134",
       "host": "dengekionline.com",
       "source": "電撃オンライン",
       "summary": "",
       "publishedAt": "2026-11-29T14:55:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/aa530298fbaf6945bf0672f01bd1f745c.jpg?x=1280",
+      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/94932/ab9d49c6cc803beef8e2913d1f2de6e87.jpg?x=1280",
       "scope": "main",
       "categories": [
         "gacha",
@@ -801,23 +835,6 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": true
-    },
-    {
-      "id": "ec34c7ad8d83",
-      "title": "【アズールプロミリア】星祝レベルの上げ方と素材の入手方法【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588494",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-29T10:49:17.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/135304_vg93r.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
     },
     {
       "id": "61f6c5a33def",
