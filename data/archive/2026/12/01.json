@@ -1,5 +1,21 @@
 [
  {
+  "id": "bd205c2768a4",
+  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80553628",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-01T07:56:55.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
   "id": "8e2916c2e7c0",
   "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593519",
@@ -40,6 +56,21 @@
   "summary": "",
   "publishedAt": "2026-12-01T07:06:49.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/132203_btlzn.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "9d8c53b05c33",
+  "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588560",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-01T07:05:51.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -242,22 +273,6 @@
   "charas": [
    "maple"
   ]
- },
- {
-  "id": "bd205c2768a4",
-  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80553628",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-01T04:54:28.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
-  ],
-  "charas": []
  },
  {
   "id": "ad48573e5ee2",
