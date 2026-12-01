@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:00:20.868Z",
+  "updatedAt": "2026-12-01T00:30:21.036Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -132,7 +132,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ad48573e5ee2",
@@ -484,23 +484,6 @@
       "isNew": false
     },
     {
-      "id": "b13c583cbe4b",
-      "title": "【アズールプロミリア】星識レベルの効率的な上げ方とコツ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80561548",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-11-30T14:01:27.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "b39250b7d295",
       "title": "【アズールプロミリア】フログレーミの場所とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80604403",
@@ -825,7 +808,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1141a415d502",
