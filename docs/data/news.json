@@ -1,26 +1,19 @@
 {
-  "updatedAt": "2026-12-02T04:00:20.180Z",
+  "updatedAt": "2026-12-02T04:30:21.509Z",
   "updateGapMin": 30,
   "topics": [
     {
-      "id": "bd205c2768a4",
+      "id": "a9f65550716c",
       "key": "1141a415d502",
       "firstAt": "2026-11-29T07:00:00.000Z",
       "charas": [],
       "members": [
         {
-          "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80553628",
+          "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80549752",
           "source": "AppMedia",
-          "publishedAt": "2026-12-02T02:10:47.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp"
-        },
-        {
-          "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80596903",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-01T22:56:01.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp"
+          "publishedAt": "2026-12-02T04:27:37.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp"
         },
         {
           "title": "画像179/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
@@ -37,31 +30,24 @@
           "image": "https://cimg.kgl-systems.io/camion/files/94932/ogp_fvBG.jpg?x=1280"
         }
       ],
-      "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
       "summary": "",
-      "url": "https://appmedia.jp/azurpromilia/80553628",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
       "leadSource": "AppMedia",
-      "publishedAt": "2026-12-02T02:10:47.000Z",
+      "publishedAt": "2026-12-02T04:27:37.000Z",
       "sourceCount": 2,
-      "articleCount": 4,
+      "articleCount": 3,
       "categories": [
         "guide",
         "gacha"
       ],
       "keywords": [
-        "リセマラ",
+        "最強",
         "キャラ",
-        "攻略"
+        "リセマラ"
       ],
       "articles": [
-        {
-          "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80596903",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-01T22:56:01.000Z",
-          "isPR": false
-        },
         {
           "title": "画像179/441＞【アズプロ攻略】リセマラおすすめ最強★5キャラは？【アズールプロミリア】",
           "url": "https://dengekionline.com/article/images/202611/94932/945221",
@@ -80,6 +66,57 @@
     }
   ],
   "items": [
+    {
+      "id": "a9f65550716c",
+      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T04:27:37.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "83237b14b178",
+      "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600566",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T04:09:28.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "5e6acfb019c6",
+      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80587471",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T04:09:27.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "8e2916c2e7c0",
       "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
@@ -100,14 +137,14 @@
       "isNew": false
     },
     {
-      "id": "5e6acfb019c6",
-      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587471",
+      "id": "6414cbefa3a1",
+      "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600764",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-02T03:30:25.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+      "publishedAt": "2026-12-02T03:45:14.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -306,40 +343,6 @@
       "isNew": false
     },
     {
-      "id": "a9f65550716c",
-      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80549752",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-02T01:32:41.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "83237b14b178",
-      "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600566",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-02T01:06:58.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "03289dac406a",
       "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80576362",
@@ -392,23 +395,6 @@
       "isNew": false
     },
     {
-      "id": "6414cbefa3a1",
-      "title": "【アズールプロミリア】 パンツ一覧と撮り方【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600764",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-01T21:55:47.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "f2d764c7ef69",
       "title": "【アズールプロミリア】毎日やるべきことと週ごとの更新まとめ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80588653",
@@ -420,24 +406,6 @@
       "scope": "main",
       "categories": [
         "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "81f0a7d8146a",
-      "title": "【アズールプロミリア】事前登録のやり方と報酬【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80549323",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-01T19:24:49.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123400_voiyb.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "campaign"
       ],
       "charas": [],
       "viaGoogle": false,
