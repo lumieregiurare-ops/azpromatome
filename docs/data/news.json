@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:39:54.146Z",
+  "updatedAt": "2026-12-02T17:07:04.816Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -66,6 +66,23 @@
   ],
   "items": [
     {
+      "id": "60230435e42e",
+      "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80604199",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T16:57:29.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "8e2916c2e7c0",
       "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593519",
@@ -96,6 +113,24 @@
       "scope": "main",
       "categories": [
         "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "cfab3c93d9d6",
+      "title": "【アズールプロミリア】キボキャンプ大作戦の進め方と報酬【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80550070",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T16:23:07.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/114711_8pjc4.webp",
+      "scope": "main",
+      "categories": [
+        "guide",
+        "campaign"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -236,7 +271,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "03289dac406a",
@@ -281,23 +316,6 @@
       "summary": "",
       "publishedAt": "2026-12-02T14:00:01.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "60230435e42e",
-      "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80604199",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-02T13:59:56.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -496,24 +514,6 @@
       "isNew": false
     },
     {
-      "id": "cfab3c93d9d6",
-      "title": "【アズールプロミリア】キボキャンプ大作戦の進め方と報酬【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80550070",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-02T05:45:04.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/114711_8pjc4.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "campaign"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "d72978646a4e",
       "title": "【アズールプロミリア】料理のおすすめと作り方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80619340",
@@ -672,7 +672,7 @@
       "title": "「アズールプロミリア」よりウッドエルフの少女「シンフォーリア」が1/7スケールフィギュア化（HOBBY Watch）",
       "url": "https://hobby.watch.impress.co.jp/docs/news/2160724.html",
       "host": "hobby.watch.impress.co.jp",
-      "source": "ライブドアニュース",
+      "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-01T02:04:00.000Z",
       "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2160/724/main.jpg",
