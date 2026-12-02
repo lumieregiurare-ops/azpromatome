@@ -32,18 +32,17 @@
   ]
  },
  {
-  "id": "bd205c2768a4",
-  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80553628",
+  "id": "4d7a20886f34",
+  "title": "【アズールプロミリア】星灯り交換所のおすすめ交換と入り方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80606485",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-02T14:14:44.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+  "publishedAt": "2026-12-02T14:27:49.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/133917_xdjag.webp",
   "scope": "main",
   "categories": [
-   "guide",
-   "gacha"
+   "guide"
   ],
   "charas": []
  },
@@ -183,21 +182,6 @@
   "charas": []
  },
  {
-  "id": "4d7a20886f34",
-  "title": "【アズールプロミリア】星灯り交換所のおすすめ交換と入り方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80606485",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-02T12:23:42.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/133917_xdjag.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "4b5a5a62eaf5",
   "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80597518",
@@ -281,6 +265,22 @@
   "summary": "",
   "publishedAt": "2026-12-02T11:37:32.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
+  "id": "bd205c2768a4",
+  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80553628",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-02T11:13:38.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
   "scope": "main",
   "categories": [
    "guide",
