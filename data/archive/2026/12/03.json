@@ -6,12 +6,42 @@
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-03T11:53:55.000Z",
+  "publishedAt": "2026-12-03T12:52:19.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
   "scope": "main",
   "categories": [
    "guide",
    "gacha"
+  ],
+  "charas": []
+ },
+ {
+  "id": "60230435e42e",
+  "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604199",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T11:08:15.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "ea90897c1f8f",
+  "title": "【アズールプロミリア】御三家キボはどれがおすすめ？｜最初の3匹【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587528",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T10:43:32.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/103508_671fi.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
   ],
   "charas": []
  },
@@ -276,21 +306,6 @@
   "charas": []
  },
  {
-  "id": "ea90897c1f8f",
-  "title": "【アズールプロミリア】御三家キボはどれがおすすめ？｜最初の3匹【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587528",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T06:09:30.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/103508_671fi.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "9d8c53b05c33",
   "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588560",
@@ -299,21 +314,6 @@
   "summary": "",
   "publishedAt": "2026-12-03T05:35:48.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "60230435e42e",
-  "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80604199",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T05:07:13.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
   "scope": "main",
   "categories": [
    "guide"
