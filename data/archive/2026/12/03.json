@@ -6,12 +6,27 @@
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-03T12:52:19.000Z",
+  "publishedAt": "2026-12-03T13:50:48.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
   "scope": "main",
   "categories": [
    "guide",
    "gacha"
+  ],
+  "charas": []
+ },
+ {
+  "id": "a9f65550716c",
+  "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80549752",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T13:48:32.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
   ],
   "charas": []
  },
@@ -22,11 +37,104 @@
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-03T11:08:15.000Z",
+  "publishedAt": "2026-12-03T13:37:49.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "6414cbefa3a1",
+  "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600764",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T13:29:46.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "83237b14b178",
+  "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600566",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T13:24:56.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "a063596a7c43",
+  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588704",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T12:22:10.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "567cecee2efe",
+  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587363",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T12:21:53.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "8e2916c2e7c0",
+  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593519",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T12:03:55.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "tushan-xiaoyu"
+  ]
+ },
+ {
+  "id": "bd205c2768a4",
+  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80553628",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T11:33:48.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
   ],
   "charas": []
  },
@@ -76,38 +184,6 @@
   "charas": []
  },
  {
-  "id": "83237b14b178",
-  "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600566",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T10:19:21.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "8e2916c2e7c0",
-  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593519",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T10:07:09.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "tushan-xiaoyu"
-  ]
- },
- {
   "id": "85d5dc1ae775",
   "title": "缶バッジ「アズールレーン びそくぜんしんっ！にっ！！」01/魔法少女ver. コンプリートセット(全6種)(描き下ろしイラスト)",
   "url": "https://eeo.today/store/101/products/detail/342785",
@@ -119,36 +195,6 @@
   "scope": "series",
   "categories": [
    "news"
-  ],
-  "charas": []
- },
- {
-  "id": "a9f65550716c",
-  "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80549752",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T09:54:06.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "a063596a7c43",
-  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588704",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T09:18:58.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  },
@@ -210,37 +256,6 @@
   "categories": [
    "guide",
    "gacha"
-  ],
-  "charas": []
- },
- {
-  "id": "bd205c2768a4",
-  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80553628",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T07:44:16.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
-  ],
-  "charas": []
- },
- {
-  "id": "6414cbefa3a1",
-  "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600764",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T07:24:51.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  },
@@ -314,21 +329,6 @@
   "summary": "",
   "publishedAt": "2026-12-03T05:35:48.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "567cecee2efe",
-  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587363",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T05:07:13.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
   "scope": "main",
   "categories": [
    "guide"
