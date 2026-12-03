@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:30:19.690Z",
+  "updatedAt": "2026-12-03T01:00:22.705Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -12,7 +12,7 @@
           "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
           "url": "https://appmedia.jp/azurpromilia/80596903",
           "source": "AppMedia",
-          "publishedAt": "2026-12-02T22:10:49.000Z",
+          "publishedAt": "2026-12-02T23:09:08.000Z",
           "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp"
         },
         {
@@ -35,7 +35,7 @@
       "url": "https://appmedia.jp/azurpromilia/80596903",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
       "leadSource": "AppMedia",
-      "publishedAt": "2026-12-02T22:10:49.000Z",
+      "publishedAt": "2026-12-02T23:09:08.000Z",
       "sourceCount": 2,
       "articleCount": 3,
       "categories": [
@@ -167,6 +167,24 @@
       "isNew": false
     },
     {
+      "id": "600657251a2f",
+      "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80596903",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T23:09:08.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+      "scope": "main",
+      "categories": [
+        "guide",
+        "gacha"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "83237b14b178",
       "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80600566",
@@ -178,24 +196,6 @@
       "scope": "main",
       "categories": [
         "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "600657251a2f",
-      "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80596903",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-02T22:10:49.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "gacha"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -445,6 +445,24 @@
       "isNew": false
     },
     {
+      "id": "cfab3c93d9d6",
+      "title": "【アズールプロミリア】キボキャンプ大作戦の進め方と報酬【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80550070",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T16:23:07.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/114711_8pjc4.webp",
+      "scope": "main",
+      "categories": [
+        "guide",
+        "campaign"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "32cbf5c80f4a",
       "title": "【アズールプロミリア】農園の心得のおすすめと解放優先度【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80600875",
@@ -530,6 +548,23 @@
       "isNew": false
     },
     {
+      "id": "4432150f3e7e",
+      "title": "【アズールプロミリア】装備一覧【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80616511",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T09:57:00.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "98630ccaa5a9",
       "title": "[ランキング分析] 鳴潮・原神どけ！アズールプロミリアがサブカルチャー1位",
       "url": "https://www.gamemeca.com/ja/view.php?gid=1784658",
@@ -562,6 +597,108 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "d72978646a4e",
+      "title": "【アズールプロミリア】料理のおすすめと作り方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80619340",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T03:58:36.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/151023_2zcot.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "ed2ad3ba9e3a",
+      "title": "【アズールプロミリア】一進一退の攻防！の評価とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80605501",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T02:33:19.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "ec34c7ad8d83",
+      "title": "【アズールプロミリア】星祝レベルの上げ方と素材の入手方法【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588494",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T01:34:51.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/135304_vg93r.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "c3404e51a7af",
+      "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80565070",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T01:34:50.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "7975d8bc0c6c",
+      "title": "【アズールプロミリア】PS5版やPC版はある？対応機種まとめ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80565607",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T01:34:50.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "e2267f7e0c9b",
+      "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80614489",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-01T07:27:59.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "767696a90fac",
@@ -726,23 +863,6 @@
       "summary": "",
       "publishedAt": "2026-11-30T03:58:04.000Z",
       "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2160/422/main.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a73ef87bcce1",
-      "title": "アズールレーンのラファエロ、1/7スケールフィギュアを予約受付へ",
-      "url": "https://news.dellows.jp/1416491/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-11-30T01:00:09.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1416491_1.jpg",
       "scope": "series",
       "categories": [
         "news"
