@@ -1,5 +1,22 @@
 [
  {
+  "id": "8e2916c2e7c0",
+  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593519",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T04:43:11.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "tushan-xiaoyu"
+  ]
+ },
+ {
   "id": "5e6acfb019c6",
   "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587471",
@@ -61,6 +78,21 @@
   "charas": []
  },
  {
+  "id": "7975d8bc0c6c",
+  "title": "【アズールプロミリア】PS5版やPC版はある？対応機種まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80565607",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T03:48:27.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "4b5a5a62eaf5",
   "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80597518",
@@ -69,21 +101,6 @@
   "summary": "",
   "publishedAt": "2026-12-03T03:28:37.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "a063596a7c43",
-  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588704",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T02:59:47.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -137,21 +154,19 @@
   "charas": []
  },
  {
-  "id": "8e2916c2e7c0",
-  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593519",
+  "id": "a063596a7c43",
+  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588704",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-03T01:17:54.000Z",
-  "image": "",
+  "publishedAt": "2026-12-03T00:11:16.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
   "scope": "main",
   "categories": [
    "guide"
   ],
-  "charas": [
-   "tushan-xiaoyu"
-  ]
+  "charas": []
  },
  {
   "id": "01e7e9d6e2c2",

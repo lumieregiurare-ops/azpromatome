@@ -1,7 +1,70 @@
 {
-  "updatedAt": "2026-12-03T04:30:23.583Z",
+  "updatedAt": "2026-12-03T05:00:26.080Z",
   "updateGapMin": 30,
   "topics": [
+    {
+      "id": "8e2916c2e7c0",
+      "key": "e2267f7e0c9b",
+      "firstAt": "2026-12-01T07:27:59.000Z",
+      "charas": [
+        "tushan-xiaoyu"
+      ],
+      "members": [
+        {
+          "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593519",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-03T04:43:11.000Z",
+          "image": ""
+        },
+        {
+          "title": "新作RPG『アズールプロミリア』11月26日より正式サービス開始！限定PU「塗山小玉」も登場、専用着せ替えスキンはバニー衣装",
+          "url": "https://s.inside-games.jp/article/2026/11/26/191579.html",
+          "source": "ｄメニューニュース",
+          "publishedAt": "2026-12-02T16:49:05.000Z",
+          "image": "https://www.inside-games.jp/imgs/ogp_f/1811771.png"
+        },
+        {
+          "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80614489",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-01T07:27:59.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp"
+        }
+      ],
+      "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+      "summary": "",
+      "url": "https://appmedia.jp/azurpromilia/80593519",
+      "image": "https://www.inside-games.jp/imgs/ogp_f/1811771.png",
+      "leadSource": "AppMedia",
+      "publishedAt": "2026-12-03T04:43:11.000Z",
+      "sourceCount": 2,
+      "articleCount": 3,
+      "categories": [
+        "guide",
+        "release"
+      ],
+      "keywords": [
+        "塗山小玉",
+        "装備"
+      ],
+      "articles": [
+        {
+          "title": "新作RPG『アズールプロミリア』11月26日より正式サービス開始！限定PU「塗山小玉」も登場、専用着せ替えスキンはバニー衣装",
+          "url": "https://s.inside-games.jp/article/2026/11/26/191579.html",
+          "source": "ｄメニューニュース",
+          "publishedAt": "2026-12-02T16:49:05.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80614489",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-01T07:27:59.000Z",
+          "isPR": false
+        }
+      ]
+    },
     {
       "id": "600657251a2f",
       "key": "98630ccaa5a9",
@@ -62,57 +125,28 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "8e2916c2e7c0",
-      "key": "e77ef8b69a7c",
-      "firstAt": "2026-12-02T16:49:05.000Z",
-      "charas": [
-        "tushan-xiaoyu"
-      ],
-      "members": [
-        {
-          "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80593519",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-03T01:17:54.000Z",
-          "image": ""
-        },
-        {
-          "title": "新作RPG『アズールプロミリア』11月26日より正式サービス開始！限定PU「塗山小玉」も登場、専用着せ替えスキンはバニー衣装",
-          "url": "https://s.inside-games.jp/article/2026/11/26/191579.html",
-          "source": "ｄメニューニュース",
-          "publishedAt": "2026-12-02T16:49:05.000Z",
-          "image": "https://www.inside-games.jp/imgs/ogp_f/1811771.png"
-        }
-      ],
-      "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-      "summary": "",
-      "url": "https://appmedia.jp/azurpromilia/80593519",
-      "image": "https://www.inside-games.jp/imgs/ogp_f/1811771.png",
-      "leadSource": "AppMedia",
-      "publishedAt": "2026-12-03T01:17:54.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "guide",
-        "release"
-      ],
-      "keywords": [
-        "塗山小玉"
-      ],
-      "articles": [
-        {
-          "title": "新作RPG『アズールプロミリア』11月26日より正式サービス開始！限定PU「塗山小玉」も登場、専用着せ替えスキンはバニー衣装",
-          "url": "https://s.inside-games.jp/article/2026/11/26/191579.html",
-          "source": "ｄメニューニュース",
-          "publishedAt": "2026-12-02T16:49:05.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "items": [
+    {
+      "id": "8e2916c2e7c0",
+      "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593519",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-03T04:43:11.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "tushan-xiaoyu"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "5e6acfb019c6",
       "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
@@ -183,14 +217,14 @@
       "isNew": false
     },
     {
-      "id": "4b5a5a62eaf5",
-      "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80597518",
+      "id": "7975d8bc0c6c",
+      "title": "【アズールプロミリア】PS5版やPC版はある？対応機種まとめ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80565607",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-03T03:28:37.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
+      "publishedAt": "2026-12-03T03:48:27.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -200,14 +234,14 @@
       "isNew": false
     },
     {
-      "id": "a063596a7c43",
-      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588704",
+      "id": "4b5a5a62eaf5",
+      "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80597518",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-03T02:59:47.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+      "publishedAt": "2026-12-03T03:28:37.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -269,21 +303,19 @@
       "isNew": false
     },
     {
-      "id": "8e2916c2e7c0",
-      "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593519",
+      "id": "a063596a7c43",
+      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588704",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-03T01:17:54.000Z",
-      "image": "",
+      "publishedAt": "2026-12-03T00:11:16.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
       "scope": "main",
       "categories": [
         "guide"
       ],
-      "charas": [
-        "tushan-xiaoyu"
-      ],
+      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -641,23 +673,6 @@
       "summary": "",
       "publishedAt": "2026-12-02T01:34:51.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/135304_vg93r.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "7975d8bc0c6c",
-      "title": "【アズールプロミリア】PS5版やPC版はある？対応機種まとめ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80565607",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-02T01:34:50.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
       "scope": "main",
       "categories": [
         "guide"
