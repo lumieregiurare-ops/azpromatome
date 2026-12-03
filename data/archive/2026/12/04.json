@@ -6,7 +6,7 @@
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-03T18:54:59.000Z",
+  "publishedAt": "2026-12-03T19:53:19.000Z",
   "image": "",
   "scope": "main",
   "categories": [
@@ -15,6 +15,52 @@
   "charas": [
    "tushan-xiaoyu"
   ]
+ },
+ {
+  "id": "600657251a2f",
+  "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80596903",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T19:43:17.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
+  "id": "a9f65550716c",
+  "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80549752",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T19:39:13.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "83237b14b178",
+  "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600566",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T19:33:10.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
  },
  {
   "id": "4b5a5a62eaf5",
@@ -32,33 +78,18 @@
   "charas": []
  },
  {
-  "id": "600657251a2f",
-  "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80596903",
+  "id": "81f0a7d8146a",
+  "title": "【アズールプロミリア】事前登録のやり方と報酬【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80549323",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-03T18:44:58.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+  "publishedAt": "2026-12-03T18:14:50.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123400_voiyb.webp",
   "scope": "main",
   "categories": [
    "guide",
-   "gacha"
-  ],
-  "charas": []
- },
- {
-  "id": "a9f65550716c",
-  "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80549752",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T18:40:58.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
+   "campaign"
   ],
   "charas": []
  },
@@ -161,21 +192,6 @@
   "summary": "",
   "publishedAt": "2026-12-03T16:31:24.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "83237b14b178",
-  "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600566",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T16:29:21.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
   "scope": "main",
   "categories": [
    "guide"
