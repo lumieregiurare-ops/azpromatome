@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:30:20.725Z",
+  "updatedAt": "2026-12-03T04:00:22.649Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -113,6 +113,23 @@
     }
   ],
   "items": [
+    {
+      "id": "a9f65550716c",
+      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-03T03:56:59.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "4b5a5a62eaf5",
       "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
@@ -228,23 +245,6 @@
       "summary": "",
       "publishedAt": "2026-12-03T01:13:43.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a9f65550716c",
-      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80549752",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-03T01:01:37.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -846,23 +846,6 @@
       "summary": "",
       "publishedAt": "2026-11-30T04:50:09.000Z",
       "image": "https://hobby.dengeki.com/ss/hobby/2026/11/coco106_01_tw_TtZvCdgQ9mt8MaZwoICMNQAJ9BtctMcI_MNpleQmKHtvglBMxsKPfW-IcrSH9TESv.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "e6e03ab5aa86",
-      "title": "「アズールレーン」よりフィギュア「ラファエロ 愛と美のベスト・シークレットVer.」が2027年8月に発売",
-      "url": "https://hobby.watch.impress.co.jp/docs/news/2160422.html",
-      "host": "hobby.watch.impress.co.jp",
-      "source": "hobby Watch",
-      "summary": "",
-      "publishedAt": "2026-11-30T03:58:04.000Z",
-      "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2160/422/main.jpg",
       "scope": "series",
       "categories": [
         "news"
