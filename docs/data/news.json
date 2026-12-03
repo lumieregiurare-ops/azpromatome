@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:00:37.849Z",
+  "updatedAt": "2026-12-03T19:30:24.105Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -145,23 +145,6 @@
       "summary": "",
       "publishedAt": "2026-12-03T17:44:52.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "567cecee2efe",
-      "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587363",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-03T17:34:42.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -402,6 +385,23 @@
       "summary": "",
       "publishedAt": "2026-12-03T14:29:08.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/135304_vg93r.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "567cecee2efe",
+      "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80587363",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-03T14:20:38.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -715,23 +715,6 @@
       "scope": "series",
       "categories": [
         "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "7f13c2a6ca87",
-      "title": "アズールレーン ゲーム内イラスト使用の寝具など新作グッズ発売!",
-      "url": "https://collabo-cafe.com/events/collabo/azurlane-vol5-curtaindamashii-anime-store-goods2026/",
-      "host": "collabo-cafe.com",
-      "source": "コラボカフェ",
-      "summary": "",
-      "publishedAt": "2026-11-30T19:12:12.000Z",
-      "image": "https://collabo-cafe.com/wp-content/uploads/HX7ud8jbsAE6Zs8.jpeg",
-      "scope": "series",
-      "categories": [
-        "event"
       ],
       "charas": [],
       "viaGoogle": false,
