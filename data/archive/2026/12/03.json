@@ -1,5 +1,21 @@
 [
  {
+  "id": "600657251a2f",
+  "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80596903",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T05:57:41.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
   "id": "8e2916c2e7c0",
   "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593519",
@@ -32,18 +48,17 @@
   "charas": []
  },
  {
-  "id": "600657251a2f",
-  "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80596903",
+  "id": "567cecee2efe",
+  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587363",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-03T04:59:09.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+  "publishedAt": "2026-12-03T05:07:13.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
   "scope": "main",
   "categories": [
-   "guide",
-   "gacha"
+   "guide"
   ],
   "charas": []
  },
@@ -153,21 +168,6 @@
   "charas": []
  },
  {
-  "id": "567cecee2efe",
-  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587363",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T02:06:30.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "bd205c2768a4",
   "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80553628",
@@ -197,6 +197,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "e9437927b3c1",
+  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593459",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-02T18:56:20.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "metsa"
+  ]
  },
  {
   "id": "81f0a7d8146a",
