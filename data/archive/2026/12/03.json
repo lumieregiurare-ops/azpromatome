@@ -1,5 +1,21 @@
 [
  {
+  "id": "bd205c2768a4",
+  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80553628",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T14:39:02.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
   "id": "ec34c7ad8d83",
   "title": "【アズールプロミリア】星祝レベルの上げ方と素材の入手方法【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588494",
@@ -45,22 +61,6 @@
   "charas": []
  },
  {
-  "id": "bd205c2768a4",
-  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80553628",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T14:10:49.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
-  ],
-  "charas": []
- },
- {
   "id": "e2267f7e0c9b",
   "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80614489",
@@ -91,6 +91,36 @@
   "charas": [
    "tushan-xiaoyu"
   ]
+ },
+ {
+  "id": "ea90897c1f8f",
+  "title": "【アズールプロミリア】御三家キボはどれがおすすめ？｜最初の3匹【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587528",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T13:48:33.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/103508_671fi.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "7747b2d15860",
+  "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587429",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T13:42:07.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/132203_btlzn.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
  },
  {
   "id": "6414cbefa3a1",
@@ -131,6 +161,21 @@
   "summary": "",
   "publishedAt": "2026-12-03T13:24:56.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "f2d764c7ef69",
+  "title": "【アズールプロミリア】毎日やるべきことと週ごとの更新まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588653",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T13:23:01.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/164440_oun8q.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -230,21 +275,6 @@
   "charas": []
  },
  {
-  "id": "ea90897c1f8f",
-  "title": "【アズールプロミリア】御三家キボはどれがおすすめ？｜最初の3匹【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587528",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T10:43:32.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/103508_671fi.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "85d5dc1ae775",
   "title": "缶バッジ「アズールレーン びそくぜんしんっ！にっ！！」01/魔法少女ver. コンプリートセット(全6種)(描き下ろしイラスト)",
   "url": "https://eeo.today/store/101/products/detail/342785",
@@ -271,21 +301,6 @@
   "scope": "series",
   "categories": [
    "news"
-  ],
-  "charas": []
- },
- {
-  "id": "f2d764c7ef69",
-  "title": "【アズールプロミリア】毎日やるべきことと週ごとの更新まとめ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588653",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T08:34:34.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/164440_oun8q.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  },
@@ -487,21 +502,6 @@
   "charas": [
    "metsa"
   ]
- },
- {
-  "id": "7747b2d15860",
-  "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587429",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-02T17:01:15.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/132203_btlzn.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "e77ef8b69a7c",
