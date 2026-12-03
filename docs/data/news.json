@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:00:29.580Z",
+  "updatedAt": "2026-12-03T21:30:22.409Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -149,23 +149,6 @@
       "categories": [
         "guide",
         "campaign"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "5e6acfb019c6",
-      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587471",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-03T19:35:14.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -344,6 +327,23 @@
       "isNew": false
     },
     {
+      "id": "5e6acfb019c6",
+      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80587471",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-03T16:31:24.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "4d7a20886f34",
       "title": "【アズールプロミリア】星灯り交換所のおすすめ交換と入り方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80606485",
@@ -412,6 +412,24 @@
       "isNew": false
     },
     {
+      "id": "a2765cb4baa6",
+      "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80576284",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-03T15:06:47.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
+      "scope": "main",
+      "categories": [
+        "guide",
+        "gacha"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "ec34c7ad8d83",
       "title": "【アズールプロミリア】星祝レベルの上げ方と素材の入手方法【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80588494",
@@ -446,6 +464,23 @@
       "isNew": false
     },
     {
+      "id": "85d5dc1ae775",
+      "title": "缶バッジ「アズールレーン びそくぜんしんっ！にっ！！」01/魔法少女ver. コンプリートセット(全6種)(描き下ろしイラスト)",
+      "url": "https://eeo.today/store/101/products/detail/342785",
+      "host": "eeo.today",
+      "source": "eeo",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:57:33.000Z",
+      "image": "https://eeo.today/store/101/html/upload/save_image/6b0e42902593a.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "fd0deb10ecd4",
       "title": "【アズールプロミリア】水上キボのおすすめ｜水上最速【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80587459",
@@ -478,6 +513,40 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "e5cf229ea58b",
+      "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80592241",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-03T04:33:09.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "14593bace519",
+      "title": "【アズールプロミリア】職業一覧と役割まとめ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80623972",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-03T04:07:51.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/145933_ap32u.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "7975d8bc0c6c",
@@ -516,6 +585,23 @@
       "isNew": false
     },
     {
+      "id": "4432150f3e7e",
+      "title": "【アズールプロミリア】装備一覧【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80616511",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T09:57:00.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "98630ccaa5a9",
       "title": "[ランキング分析] 鳴潮・原神どけ！アズールプロミリアがサブカルチャー1位",
       "url": "https://www.gamemeca.com/ja/view.php?gid=1784658",
@@ -550,11 +636,79 @@
       "isNew": false
     },
     {
+      "id": "4fabdb8bb959",
+      "title": "【アズールプロミリア】課金おすすめとパック一覧【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80559463",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/163045_4b6ue.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "d72978646a4e",
+      "title": "【アズールプロミリア】料理のおすすめと作り方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80619340",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T03:58:36.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/151023_2zcot.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "ed2ad3ba9e3a",
+      "title": "【アズールプロミリア】一進一退の攻防！の評価とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80605501",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T02:33:19.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "767696a90fac",
+      "title": "『アズールレーン』×叡山電車の大型コラボが決定！京都を巡るスタンプラリー＆ラッピング電車、描き下ろしグッズも登場",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3FqTTFuTjFrSmswQzRTWDZKRkdrV0M3WWN3NzM4RjdmeENwajR3Y0l4WEhoaFhoM0s0b1d2V0QxT1NxeDFPemExaUloTUdhZFlGSjIwb1RGOWc3UzlwTk1FOTFWaFpwM2ZyTlF3d01XLWNtNmZ4T01EUkJYbkZuUGdwcno3VzZWdXl30gGQAUFVX3lxTE5xMWtlazFJbjlydjExeENZaUR6MzRPMVNsYVYyTFJxTFJJM3FKVXlEdUtNV1ZJUElCdzNhTXlRcjFERVQyUU5xZ2Y4MTJ0NjdfdF9UODZzelVjVFlGMGQzX2lPN1V4b2QtRUY0WVQxUVdrb044bHhibGVSZE9kWDdxUWNWemlJR2I5azNWS3FIVA?oc=5",
+      "host": "topics.smt.docomo.ne.jp",
+      "source": "ｄメニューニュース",
+      "summary": "",
+      "publishedAt": "2026-12-01T07:03:00.000Z",
+      "image": "",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "charas": [],
+      "viaGoogle": true,
+      "isNew": true
+    },
+    {
       "id": "ba2217768a92",
       "title": "「アズールプロミリア」よりウッドエルフの少女「シンフォーリア」が1/7スケールフィギュア化（HOBBY Watch）",
       "url": "https://hobby.watch.impress.co.jp/docs/news/2160724.html",
       "host": "hobby.watch.impress.co.jp",
-      "source": "Yahoo!ニュース",
+      "source": "ライブドアニュース",
       "summary": "",
       "publishedAt": "2026-12-01T02:04:00.000Z",
       "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2160/724/main.jpg",
