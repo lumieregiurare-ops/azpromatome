@@ -6,7 +6,7 @@
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-03T22:48:03.000Z",
+  "publishedAt": "2026-12-03T23:46:26.000Z",
   "image": "",
   "scope": "main",
   "categories": [
@@ -23,7 +23,7 @@
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-03T22:38:03.000Z",
+  "publishedAt": "2026-12-03T23:36:13.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
   "scope": "main",
   "categories": [
@@ -39,8 +39,23 @@
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-03T22:33:59.000Z",
+  "publishedAt": "2026-12-03T23:32:12.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "5e6acfb019c6",
+  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-03T22:34:03.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -105,21 +120,6 @@
   "categories": [
    "guide",
    "campaign"
-  ],
-  "charas": []
- },
- {
-  "id": "5e6acfb019c6",
-  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587471",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T19:35:14.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  },
