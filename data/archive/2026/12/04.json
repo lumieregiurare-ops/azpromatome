@@ -513,21 +513,6 @@
   "charas": []
  },
  {
-  "id": "0e709718bc9c",
-  "title": "アズールレーン 嫁艦船福袋 2027年1月1日よりドンキで発売!",
-  "url": "https://collabo-cafe.com/events/collabo/azurlane-goods-donki-yomekansen-fukubukuro-2027/",
-  "host": "collabo-cafe.com",
-  "source": "コラボカフェ",
-  "summary": "",
-  "publishedAt": "2026-12-04T09:41:44.000Z",
-  "image": "https://collabo-cafe.com/wp-content/uploads/azurlane-goods-donki-yomekansen-fukubukuro-2027-featured.jpg",
-  "scope": "series",
-  "categories": [
-   "news"
-  ],
-  "charas": []
- },
- {
   "id": "03289dac406a",
   "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80576362",
@@ -584,6 +569,21 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "0e709718bc9c",
+  "title": "アズールレーン 嫁艦船福袋 2027年1月1日よりドンキで発売!",
+  "url": "https://collabo-cafe.com/events/collabo/azurlane-goods-donki-yomekansen-fukubukuro-2027/",
+  "host": "collabo-cafe.com",
+  "source": "コラボカフェ",
+  "summary": "",
+  "publishedAt": "2026-12-04T06:15:59.000Z",
+  "image": "https://collabo-cafe.com/wp-content/uploads/azurlane-goods-donki-yomekansen-fukubukuro-2027-featured.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
   ],
   "charas": []
  },
