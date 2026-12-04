@@ -1,5 +1,82 @@
 [
  {
+  "id": "4b5a5a62eaf5",
+  "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80597518",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T09:52:19.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "82db9b7d3ea7",
+  "title": "Azur Lane \"Wife Ship\" Lucky Bags Go on Sale at Don Quijote Starting January 1, 2027!",
+  "url": "https://collabo-cafe.com/en/events/collabo/azurlane-goods-donki-yomekansen-fukubukuro-2027/",
+  "host": "collabo-cafe.com",
+  "source": "コラボカフェ",
+  "summary": "",
+  "publishedAt": "2026-12-04T09:46:33.000Z",
+  "image": "https://collabo-cafe.com/wp-content/uploads/azurlane-goods-donki-yomekansen-fukubukuro-2027-featured.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
+  "id": "8e2916c2e7c0",
+  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593519",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T09:42:17.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "tushan-xiaoyu"
+  ]
+ },
+ {
+  "id": "a063596a7c43",
+  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588704",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T09:40:21.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "03289dac406a",
+  "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80576362",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T09:28:10.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/214453_bf85s.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "600657251a2f",
   "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80596903",
@@ -12,6 +89,21 @@
   "categories": [
    "guide",
    "gacha"
+  ],
+  "charas": []
+ },
+ {
+  "id": "60230435e42e",
+  "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604199",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T09:04:06.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
   ],
   "charas": []
  },
@@ -37,7 +129,7 @@
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-04T08:33:54.000Z",
+  "publishedAt": "2026-12-04T08:21:54.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
   "scope": "main",
   "categories": [
@@ -46,21 +138,19 @@
   "charas": []
  },
  {
-  "id": "8e2916c2e7c0",
-  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593519",
+  "id": "fd0deb10ecd4",
+  "title": "【アズールプロミリア】水上キボのおすすめ｜水上最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587459",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-04T08:31:55.000Z",
-  "image": "",
+  "publishedAt": "2026-12-04T07:53:50.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140115_1bzch.webp",
   "scope": "main",
   "categories": [
    "guide"
   ],
-  "charas": [
-   "tushan-xiaoyu"
-  ]
+  "charas": []
  },
  {
   "id": "5e6acfb019c6",
@@ -117,21 +207,6 @@
   "summary": "",
   "publishedAt": "2026-12-04T06:51:51.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "a063596a7c43",
-  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588704",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-04T06:39:23.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -230,21 +305,6 @@
   "charas": []
  },
  {
-  "id": "4b5a5a62eaf5",
-  "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80597518",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-04T03:50:43.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "42b1e568cd58",
   "title": "TVアニメ 『アズールレーン びそくぜんしんっ！にっ！！』 コラボ企画 ～ 「アズールレーン",
   "url": "https://news.nicovideo.jp/watch/nw20084539?news_ref=search_search",
@@ -332,36 +392,6 @@
   "summary": "",
   "publishedAt": "2026-12-03T17:44:52.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "60230435e42e",
-  "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80604199",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T17:13:36.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "03289dac406a",
-  "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80576362",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-03T16:57:28.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/214453_bf85s.webp",
   "scope": "main",
   "categories": [
    "guide"
