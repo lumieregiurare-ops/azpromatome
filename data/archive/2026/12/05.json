@@ -1,5 +1,55 @@
 [
  {
+  "id": "8e2916c2e7c0",
+  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593519",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T22:15:13.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "tushan-xiaoyu"
+  ]
+ },
+ {
+  "id": "600657251a2f",
+  "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80596903",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T22:03:07.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
+  "id": "5983869cfecd",
+  "title": "【アズールプロミリア】メイプルのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593516",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T21:59:01.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "maple"
+  ]
+ },
+ {
   "id": "a063596a7c43",
   "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588704",
@@ -13,23 +63,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "8e2916c2e7c0",
-  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593519",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-04T21:47:00.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "tushan-xiaoyu"
-  ]
  },
  {
   "id": "9698c08152b3",
@@ -79,21 +112,6 @@
   "charas": []
  },
  {
-  "id": "a133edf3ba97",
-  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593462",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-04T21:16:55.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "60230435e42e",
   "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80604199",
@@ -124,14 +142,14 @@
   "charas": []
  },
  {
-  "id": "600657251a2f",
-  "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80596903",
+  "id": "a2765cb4baa6",
+  "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80576284",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-04T21:03:02.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+  "publishedAt": "2026-12-04T20:44:26.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
   "scope": "main",
   "categories": [
    "guide",
@@ -140,21 +158,36 @@
   "charas": []
  },
  {
-  "id": "5983869cfecd",
-  "title": "【アズールプロミリア】メイプルのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593516",
+  "id": "8b3ec49f58dc",
+  "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593474",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-04T21:00:59.000Z",
+  "publishedAt": "2026-12-04T20:28:49.000Z",
   "image": "",
   "scope": "main",
   "categories": [
    "guide"
   ],
   "charas": [
-   "maple"
+   "abby"
   ]
+ },
+ {
+  "id": "a133edf3ba97",
+  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593462",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T20:28:48.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
  },
  {
   "id": "32cbf5c80f4a",
@@ -311,23 +344,6 @@
    "campaign"
   ],
   "charas": []
- },
- {
-  "id": "8b3ec49f58dc",
-  "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593474",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-04T17:32:02.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "abby"
-  ]
  },
  {
   "id": "f52b105848db",
