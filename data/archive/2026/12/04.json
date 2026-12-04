@@ -1,5 +1,21 @@
 [
  {
+  "id": "600657251a2f",
+  "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80596903",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T09:20:25.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
   "id": "567cecee2efe",
   "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587363",
@@ -45,22 +61,6 @@
   "charas": [
    "tushan-xiaoyu"
   ]
- },
- {
-  "id": "600657251a2f",
-  "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80596903",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-04T08:21:54.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
-  ],
-  "charas": []
  },
  {
   "id": "5e6acfb019c6",
@@ -132,6 +132,21 @@
   "summary": "",
   "publishedAt": "2026-12-04T06:39:23.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "01e7e9d6e2c2",
+  "title": "【アズールプロミリア】輝くコインの効率的な稼ぎ方とおすすめ交換先【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588623",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T06:26:08.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191238_j0c78.webp",
   "scope": "main",
   "categories": [
    "guide"
