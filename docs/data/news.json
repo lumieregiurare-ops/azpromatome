@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:00:19.483Z",
+  "updatedAt": "2026-12-04T02:30:22.416Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -66,6 +66,42 @@
   ],
   "items": [
     {
+      "id": "a9f65550716c",
+      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-04T02:28:02.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "8e2916c2e7c0",
+      "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593519",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-04T01:43:56.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "tushan-xiaoyu"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "5e6acfb019c6",
       "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80587471",
@@ -112,23 +148,6 @@
       "categories": [
         "guide",
         "gacha"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a9f65550716c",
-      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80549752",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-04T01:29:43.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -496,6 +515,23 @@
       "isNew": false
     },
     {
+      "id": "e5cf229ea58b",
+      "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80592241",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-03T04:33:09.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "14593bace519",
       "title": "【アズールプロミリア】職業一覧と役割まとめ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80623972",
@@ -665,23 +701,6 @@
       ],
       "charas": [],
       "viaGoogle": true,
-      "isNew": false
-    },
-    {
-      "id": "ba2217768a92",
-      "title": "「アズールプロミリア」よりウッドエルフの少女「シンフォーリア」が1/7スケールフィギュア化（HOBBY Watch）",
-      "url": "https://hobby.watch.impress.co.jp/docs/news/2160724.html",
-      "host": "hobby.watch.impress.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-01T02:04:00.000Z",
-      "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2160/724/main.jpg",
-      "scope": "main",
-      "categories": [
-        "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
       "isNew": false
     }
   ]
