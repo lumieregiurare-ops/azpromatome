@@ -33,6 +33,21 @@
   "charas": []
  },
  {
+  "id": "567cecee2efe",
+  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587363",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T14:51:13.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "a9f65550716c",
   "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80549752",
@@ -420,22 +435,6 @@
   "charas": []
  },
  {
-  "id": "186ce79e7072",
-  "title": "「アズレン」選べる軽量化海域復刻が開催！対象イベントに「天穹に響く音謡」が追加、ウィリアム・D・ポーターなどをゲットするチャンス",
-  "url": "https://www.gamer.ne.jp/news/202612040028/",
-  "host": "gamer.ne.jp",
-  "source": "Gamer",
-  "summary": "",
-  "publishedAt": "2026-12-04T11:21:04.000Z",
-  "image": "",
-  "scope": "series",
-  "categories": [
-   "event",
-   "update"
-  ],
-  "charas": []
- },
- {
   "id": "f2d764c7ef69",
   "title": "【アズールプロミリア】毎日やるべきことと週ごとの更新まとめ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588653",
@@ -504,21 +503,6 @@
   "summary": "",
   "publishedAt": "2026-12-04T09:28:10.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/214453_bf85s.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "567cecee2efe",
-  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587363",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-04T09:25:20.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -597,6 +581,22 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "186ce79e7072",
+  "title": "「アズレン」選べる軽量化海域復刻が開催！対象イベントに「天穹に響く音謡」が追加、ウィリアム・D・ポーターなどをゲットするチャンス",
+  "url": "https://www.gamer.ne.jp/news/202612040028/",
+  "host": "gamer.ne.jp",
+  "source": "au Webポータル",
+  "summary": "",
+  "publishedAt": "2026-12-04T04:56:29.000Z",
+  "image": "",
+  "scope": "series",
+  "categories": [
+   "event",
+   "update"
   ],
   "charas": []
  },
