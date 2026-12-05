@@ -1,5 +1,51 @@
 [
  {
+  "id": "567cecee2efe",
+  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587363",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-05T12:24:30.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "cb20c5ab17b5",
+  "title": "【アズールプロミリア】ノノのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593513",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-05T12:20:29.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "81f0a7d8146a",
+  "title": "【アズールプロミリア】事前登録のやり方と報酬【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80549323",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-05T12:14:55.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123400_voiyb.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "campaign"
+  ],
+  "charas": []
+ },
+ {
   "id": "7ffc8a734b95",
   "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80572825",
@@ -110,22 +156,6 @@
   "charas": []
  },
  {
-  "id": "81f0a7d8146a",
-  "title": "【アズールプロミリア】事前登録のやり方と報酬【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80549323",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-05T11:16:06.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123400_voiyb.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "campaign"
-  ],
-  "charas": []
- },
- {
   "id": "5e6acfb019c6",
   "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587471",
@@ -156,21 +186,6 @@
   "charas": []
  },
  {
-  "id": "cb20c5ab17b5",
-  "title": "【アズールプロミリア】ノノのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593513",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-05T11:03:20.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "4b5a5a62eaf5",
   "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80597518",
@@ -179,6 +194,21 @@
   "summary": "",
   "publishedAt": "2026-12-05T10:59:57.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "a133edf3ba97",
+  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593462",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-05T10:58:07.000Z",
+  "image": "",
   "scope": "main",
   "categories": [
    "guide"
@@ -329,21 +359,6 @@
   "charas": []
  },
  {
-  "id": "a133edf3ba97",
-  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593462",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-05T09:59:51.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "9698c08152b3",
   "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593477",
@@ -429,21 +444,6 @@
   "summary": "",
   "publishedAt": "2026-12-05T09:21:51.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "567cecee2efe",
-  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587363",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-05T09:19:53.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -914,10 +914,10 @@
  },
  {
   "id": "eba93de9f690",
-  "title": "気ままにくつろぐ姿に漂う妖艶な雰囲気！「アズールレーン チャパエフ 白騎兵のメロディヤVer.」【あみあみ展示撮り下ろし】",
+  "title": "気ままにくつろぐ姿に漂う妖艶な雰囲気！「アズールレーン チャパエフ 白騎兵のメロディヤVer.」【あみあみ展示撮り下ろし】着せ替え衣装「白騎兵のメロディヤ」の姿をフィギュア化",
   "url": "https://hobby.watch.impress.co.jp/docs/special/2161253.html",
   "host": "hobby.watch.impress.co.jp",
-  "source": "hobby Watch",
+  "source": "ライブドアニュース",
   "summary": "",
   "publishedAt": "2026-12-04T15:00:00.000Z",
   "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2161/253/1.jpg",

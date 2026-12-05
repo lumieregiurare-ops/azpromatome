@@ -224,21 +224,6 @@
   ]
  },
  {
-  "id": "ef9376768605",
-  "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80604331",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-04T14:01:13.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "616fe91dec85",
   "title": "【アズールプロミリア】アマルテイアの出現場所とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80606473",
@@ -535,6 +520,21 @@
   "summary": "",
   "publishedAt": "2026-12-04T09:04:06.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "ef9376768605",
+  "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604331",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-04T08:00:00.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
   "scope": "main",
   "categories": [
    "guide"
