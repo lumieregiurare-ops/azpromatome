@@ -756,21 +756,6 @@
   ]
  },
  {
-  "id": "17baecec1404",
-  "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600710",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-05T10:38:28.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "cd8d1595668e",
   "title": "【アズールプロミリア】モフリーネの出現場所とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80610340",
@@ -824,6 +809,21 @@
   "summary": "",
   "publishedAt": "2026-12-05T08:33:41.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "17baecec1404",
+  "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600710",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-05T08:00:00.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
   "scope": "main",
   "categories": [
    "guide"
