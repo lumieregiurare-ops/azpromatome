@@ -586,6 +586,21 @@
   "charas": []
  },
  {
+  "id": "c3404e51a7af",
+  "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80565070",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-05T12:43:33.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "e5cf229ea58b",
   "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80592241",
@@ -1043,21 +1058,6 @@
   "summary": "",
   "publishedAt": "2026-12-04T15:25:25.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "c3404e51a7af",
-  "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80565070",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-04T15:17:00.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
   "scope": "main",
   "categories": [
    "guide"
