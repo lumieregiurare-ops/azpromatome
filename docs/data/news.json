@@ -1,8 +1,95 @@
 {
-  "updatedAt": "2026-12-06T22:00:20.903Z",
+  "updatedAt": "2026-12-06T22:30:22.847Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
+    {
+      "id": "8e2916c2e7c0",
+      "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593519",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-06T22:14:23.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "tushan-xiaoyu"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "a063596a7c43",
+      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588704",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-06T22:14:21.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "7ffc8a734b95",
+      "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80572825",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-06T22:08:04.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "a133edf3ba97",
+      "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593462",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-06T22:04:03.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "a9f65550716c",
+      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-06T22:02:04.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "600657251a2f",
       "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
@@ -93,76 +180,6 @@
       "isNew": false
     },
     {
-      "id": "7ffc8a734b95",
-      "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80572825",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-06T21:09:51.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "8e2916c2e7c0",
-      "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593519",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-06T21:08:01.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "tushan-xiaoyu"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a133edf3ba97",
-      "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593462",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-06T21:05:51.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a9f65550716c",
-      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80549752",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-06T21:03:49.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "d72978646a4e",
       "title": "【アズールプロミリア】料理のおすすめと作り方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80619340",
@@ -213,7 +230,7 @@
         "terara"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5e6acfb019c6",
@@ -247,7 +264,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a2765cb4baa6",
@@ -302,14 +319,14 @@
       "isNew": false
     },
     {
-      "id": "1ef47203dadb",
-      "title": "【アズールプロミリア】キャベッコの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80624620",
+      "id": "60230435e42e",
+      "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80604199",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-06T19:18:10.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "publishedAt": "2026-12-06T19:45:32.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -319,14 +336,14 @@
       "isNew": false
     },
     {
-      "id": "a063596a7c43",
-      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588704",
+      "id": "1ef47203dadb",
+      "title": "【アズールプロミリア】キャベッコの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80624620",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-06T19:09:21.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+      "publishedAt": "2026-12-06T19:18:10.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
       "scope": "main",
       "categories": [
         "guide"
@@ -466,40 +483,6 @@
       "summary": "",
       "publishedAt": "2026-12-06T18:47:16.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "60230435e42e",
-      "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80604199",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-06T18:47:12.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "c3404e51a7af",
-      "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80565070",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-06T18:29:23.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -844,6 +827,23 @@
       "isNew": false
     },
     {
+      "id": "e24e715d486f",
+      "title": "『アズールレーン びそくぜんしんっ！にっ！！』×叡山電車コラボフェスタが12月20日開催！ アクリルスタンドセットも登場",
+      "url": "https://www.appbank.net/2026/12/06/iphone-news/3190859.php",
+      "host": "appbank.net",
+      "source": "AppBank",
+      "summary": "",
+      "publishedAt": "2026-12-06T05:43:58.000Z",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261204_133605_218_02.webp",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "fd0deb10ecd4",
       "title": "【アズールプロミリア】水上キボのおすすめ｜水上最速【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80587459",
@@ -878,13 +878,64 @@
       "isNew": false
     },
     {
+      "id": "b855d59b50c8",
+      "title": "ムチムチの着こなし…！「2.5次元の誘惑」より、リリサたちが『アズレン』キャラにコスプレ―コラボイベントが11月12日開催",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbW0xTG5kZmhKVjJKaTlneWhxOTlpNGhBMnVoOEV1aXhIOTh5WlJIQXlsQXFtYjFaTjJYTU1hUUFUWDk2dUViMHcxcFprTDQ3SHhFYXIxczB6RU5PdDhkNEM3VWRqLTJwUk9OMjlUSklsZTFLa05xRTJOLURUM1NVWVVMS3hDRTM3UXBF0gGHAUFVX3lxTE5kVzgyTm9PWDRsd1hWM0Z1b0N1V005U2Y5d19yZTJSUGtuVXBabDd4S25WX0ZFY2IwVkNiaTZRSVBaWVpzX0xRTW1ZaF9ZekZsQ1ZhT2VEWFJyRVQ2NTYzcTQ3TGZUaVY4RjAyUlB0MEJIV2dsa2gxcVpiTTdlUGJ1V01yTlR6VQ?oc=5",
+      "host": "topics.smt.docomo.ne.jp",
+      "source": "ｄメニューニュース",
+      "summary": "",
+      "publishedAt": "2026-12-05T02:27:48.000Z",
+      "image": "",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "charas": [],
+      "viaGoogle": true,
+      "isNew": true
+    },
+    {
+      "id": "eba93de9f690",
+      "title": "気ままにくつろぐ姿に漂う妖艶な雰囲気！「アズールレーン チャパエフ 白騎兵のメロディヤVer.」【あみあみ展示撮り下ろし】着せ替え衣装「白騎兵のメロディヤ」の姿をフィギュア化",
+      "url": "https://hobby.watch.impress.co.jp/docs/special/2161253.html",
+      "host": "hobby.watch.impress.co.jp",
+      "source": "ライブドアニュース",
+      "summary": "",
+      "publishedAt": "2026-12-04T15:00:00.000Z",
+      "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2161/253/1.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "ff0d32db2de3",
+      "title": "「アズールレーン」，9周年の歩みをデータで振り返る公式生放送を12月11日20：30から配信。第2部ではプレイヤーの反省エピソードを紹介",
+      "url": "https://www.4gamer.net/games/390/G039084/20261204060/",
+      "host": "4gamer.net",
+      "source": "4Gamer.net",
+      "summary": "",
+      "publishedAt": "2026-12-04T11:41:35.000Z",
+      "image": "https://www.4gamer.net/games/390/G039084/20261204060/SS/001.jpg",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "91b5e7addb38",
       "title": "「9周年の総決算！アズレン公式生放送-最新情報＆大反省会SP-」が12月11日に配信！最新情報や“男だらけのアズレン大反省会”をお届け",
       "url": "https://www.gamer.ne.jp/news/202612040070/",
       "host": "gamer.ne.jp",
       "source": "Gamer",
       "summary": "",
-      "publishedAt": "2026-12-04T23:21:03.000Z",
+      "publishedAt": "2026-12-04T11:34:00.000Z",
       "image": "",
       "scope": "series",
       "categories": [
@@ -895,13 +946,47 @@
       "isNew": false
     },
     {
+      "id": "82db9b7d3ea7",
+      "title": "Azur Lane \"Wife Ship\" Lucky Bags Go on Sale at Don Quijote Starting January 1, 2027! – Collabo Cafe",
+      "url": "https://collabo-cafe.com/en/events/collabo/azurlane-goods-donki-yomekansen-fukubukuro-2027/",
+      "host": "collabo-cafe.com",
+      "source": "コラボカフェ",
+      "summary": "",
+      "publishedAt": "2026-12-04T09:46:33.000Z",
+      "image": "https://collabo-cafe.com/wp-content/uploads/azurlane-goods-donki-yomekansen-fukubukuro-2027-featured.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "0e709718bc9c",
+      "title": "アズールレーン 嫁艦船福袋 2027年1月1日よりドンキで発売!",
+      "url": "https://collabo-cafe.com/events/collabo/azurlane-goods-donki-yomekansen-fukubukuro-2027/",
+      "host": "collabo-cafe.com",
+      "source": "コラボカフェ",
+      "summary": "",
+      "publishedAt": "2026-12-04T09:41:44.000Z",
+      "image": "https://collabo-cafe.com/wp-content/uploads/azurlane-goods-donki-yomekansen-fukubukuro-2027-featured.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "186ce79e7072",
       "title": "「アズレン」選べる軽量化海域復刻が開催！対象イベントに「天穹に響く音謡」が追加、ウィリアム・D・ポーターなどをゲットするチャンス",
       "url": "https://www.gamer.ne.jp/news/202612040028/",
       "host": "gamer.ne.jp",
       "source": "Gamer",
       "summary": "",
-      "publishedAt": "2026-12-04T11:07:00.000Z",
+      "publishedAt": "2026-12-04T04:51:00.000Z",
       "image": "",
       "scope": "series",
       "categories": [
@@ -911,6 +996,59 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "42b1e568cd58",
+      "title": "TVアニメ 『アズールレーン びそくぜんしんっ！にっ！！』 コラボ企画 ～「アズールレーン びそくぜんしんっ！にっ！！×エイデンレールしゅっぱつしんこうっ！コラボフェスタ」の詳細発表！ (2026年12月4日掲載)",
+      "url": "https://news.nicovideo.jp/watch/nw20084539?news_ref=search_search",
+      "host": "news.nicovideo.jp",
+      "source": "ライブドアニュース",
+      "summary": "",
+      "publishedAt": "2026-12-04T04:50:56.000Z",
+      "image": "",
+      "scope": "series",
+      "categories": [
+        "event",
+        "pv"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "43351983a9ed",
+      "title": "アズールレーン びそくぜんしんっ！にっ！！と叡山電鉄がコラボイベント開催",
+      "url": "https://www.wowkorea.jp/woman/read/167349.html",
+      "host": "wowkorea.jp",
+      "source": "wowKorea",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:00:00.000Z",
+      "image": "https://www.wowkorea.jp/img/topic/33/167349/328490_1280W.jpg",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "556a4cd3e40f",
+      "title": "～ TVアニメ 『アズールレーン びそくぜんしんっ！にっ！！』 コラボ企画 ～ 「アズールレーン びそくぜんしんっ！にっ！！×エイデンレールしゅっぱつしんこうっ！ コラボフェスタ」の詳細発表！",
+      "url": "https://news.infoseek.co.jp/article/atpress_655730/",
+      "host": "news.infoseek.co.jp",
+      "source": "アットプレス",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:00:00.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
+      "scope": "series",
+      "categories": [
+        "event",
+        "pv"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     }
   ]
 }
