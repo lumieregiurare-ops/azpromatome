@@ -858,21 +858,6 @@
   "charas": []
  },
  {
-  "id": "0edb2f77d067",
-  "title": "【アズールプロミリア】農園のキボおすすめ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80636353",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-07T10:03:59.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185051_hboe3.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "616fe91dec85",
   "title": "【アズールプロミリア】アマルテイアの出現場所とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80606473",
@@ -959,6 +944,21 @@
   "scope": "series",
   "categories": [
    "news"
+  ],
+  "charas": []
+ },
+ {
+  "id": "0edb2f77d067",
+  "title": "【アズールプロミリア】農園のキボおすすめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80636353",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-07T08:37:49.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185051_hboe3.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
   ],
   "charas": []
  },
