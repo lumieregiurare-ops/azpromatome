@@ -62,6 +62,23 @@
   "charas": []
  },
  {
+  "id": "44572cdf8ca9",
+  "title": "【アズールプロミリア】ミィティのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593504",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T14:23:53.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "mitty"
+  ]
+ },
+ {
   "id": "4b5a5a62eaf5",
   "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80597518",
@@ -105,23 +122,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "44572cdf8ca9",
-  "title": "【アズールプロミリア】ミィティのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593504",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T13:59:58.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "mitty"
-  ]
  },
  {
   "id": "f52b105848db",
@@ -239,6 +239,21 @@
   "summary": "",
   "publishedAt": "2026-12-08T13:23:19.000Z",
   "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "2f122086d845",
+  "title": "【アズールプロミリア】ルルネフィの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624734",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T13:14:56.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
