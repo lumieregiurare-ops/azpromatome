@@ -1,18 +1,24 @@
 {
-  "updatedAt": "2026-12-08T08:00:21.658Z",
+  "updatedAt": "2026-12-08T08:30:21.074Z",
   "updateGapMin": 30,
   "topics": [
     {
       "id": "83237b14b178",
-      "key": "922b0838bda1",
-      "firstAt": "2026-12-08T03:53:34.000Z",
-      "charas": [],
+      "key": "44572cdf8ca9",
+      "firstAt": "2026-12-06T18:40:50.000Z",
+      "charas": [
+        "shalle",
+        "maple",
+        "faridah",
+        "abby",
+        "mitty"
+      ],
       "members": [
         {
           "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
           "url": "https://appmedia.jp/azurpromilia/80600566",
           "source": "AppMedia",
-          "publishedAt": "2026-12-08T05:10:36.000Z",
+          "publishedAt": "2026-12-08T08:11:47.000Z",
           "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp"
         },
         {
@@ -21,6 +27,69 @@
           "source": "GamsGo",
           "publishedAt": "2026-12-08T03:53:34.000Z",
           "image": ""
+        },
+        {
+          "title": "【アズールプロミリア】シャルのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593471",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-08T03:26:02.000Z",
+          "image": ""
+        },
+        {
+          "title": "【アズールプロミリア】蘭香子のおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593480",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-08T02:29:02.000Z",
+          "image": ""
+        },
+        {
+          "title": "【アズールプロミリア】シンフォーリアのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593498",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T23:56:25.000Z",
+          "image": ""
+        },
+        {
+          "title": "【アズールプロミリア】リリィのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593495",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T23:08:30.000Z",
+          "image": ""
+        },
+        {
+          "title": "【アズールプロミリア】ノノのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593513",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T23:04:25.000Z",
+          "image": ""
+        },
+        {
+          "title": "【アズールプロミリア】メイプルのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593516",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T22:50:17.000Z",
+          "image": ""
+        },
+        {
+          "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593465",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T16:32:13.000Z",
+          "image": ""
+        },
+        {
+          "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593474",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T15:33:59.000Z",
+          "image": ""
+        },
+        {
+          "title": "【アズールプロミリア】ミィティのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593504",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-06T18:40:50.000Z",
+          "image": ""
         }
       ],
       "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
@@ -28,16 +97,16 @@
       "url": "https://appmedia.jp/azurpromilia/80600566",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
       "leadSource": "AppMedia",
-      "publishedAt": "2026-12-08T05:10:36.000Z",
+      "publishedAt": "2026-12-08T08:11:47.000Z",
       "sourceCount": 2,
-      "articleCount": 2,
+      "articleCount": 11,
       "categories": [
         "guide"
       ],
       "keywords": [
-        "パーティ",
-        "最強",
-        "編成"
+        "編成",
+        "装備",
+        "パーティ"
       ],
       "articles": [
         {
@@ -45,6 +114,55 @@
           "url": "https://www.gamsgo.com/ja/blog/azur-promilia-best-team",
           "source": "GamsGo",
           "publishedAt": "2026-12-08T03:53:34.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】シャルのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593471",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-08T03:26:02.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】蘭香子のおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593480",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-08T02:29:02.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】シンフォーリアのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593498",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T23:56:25.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】リリィのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593495",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T23:08:30.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】ノノのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593513",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T23:04:25.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】メイプルのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593516",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T22:50:17.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593465",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T16:32:13.000Z",
           "isPR": false
         }
       ]
@@ -67,7 +185,7 @@
         {
           "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
           "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
-          "source": "Yahoo!ニュース",
+          "source": "ライブドアニュース",
           "publishedAt": "2026-12-08T03:33:00.000Z",
           "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00000015-imphbw-000-1-view.jpg?exp=10800"
         }
@@ -92,7 +210,7 @@
         {
           "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
           "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
-          "source": "Yahoo!ニュース",
+          "source": "ライブドアニュース",
           "publishedAt": "2026-12-08T03:33:00.000Z",
           "isPR": false
         }
@@ -100,6 +218,23 @@
     }
   ],
   "items": [
+    {
+      "id": "83237b14b178",
+      "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600566",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:11:47.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "a063596a7c43",
       "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
@@ -167,6 +302,25 @@
         "guide"
       ],
       "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "8af59a39ef4d",
+      "title": "【アズールプロミリア】ペイペイのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593486",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-08T06:34:46.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "pei-pei"
+      ],
       "viaGoogle": false,
       "isNew": false
     },
@@ -240,6 +394,23 @@
       "isNew": false
     },
     {
+      "id": "5e6acfb019c6",
+      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80587471",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-08T05:48:58.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "6015d5e34d2c",
       "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593483",
@@ -255,23 +426,6 @@
       "charas": [
         "cathbelle"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "83237b14b178",
-      "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600566",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-08T05:10:36.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -369,7 +523,7 @@
       "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
       "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
       "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "source": "ライブドアニュース",
       "summary": "",
       "publishedAt": "2026-12-08T03:33:00.000Z",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00000015-imphbw-000-1-view.jpg?exp=10800",
@@ -411,23 +565,6 @@
       "summary": "",
       "publishedAt": "2026-12-08T02:51:07.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "5e6acfb019c6",
-      "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587471",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-08T02:45:45.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -641,23 +778,6 @@
       "isNew": false
     },
     {
-      "id": "e5cf229ea58b",
-      "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80592241",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-07T23:35:49.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "7975d8bc0c6c",
       "title": "【アズールプロミリア】PS5版やPC版はある？対応機種まとめ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80565607",
@@ -816,25 +936,6 @@
       "isNew": false
     },
     {
-      "id": "8af59a39ef4d",
-      "title": "【アズールプロミリア】ペイペイのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593486",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-07T18:06:39.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "pei-pei"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "baa8bb874d2c",
       "title": "【アズールプロミリア】デイリーの更新時間と解放条件【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80600914",
@@ -953,25 +1054,6 @@
       ],
       "charas": [
         "abby"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "60fded4d4d5b",
-      "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593501",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-07T13:45:26.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "terara"
       ],
       "viaGoogle": false,
       "isNew": false
