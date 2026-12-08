@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:00:21.930Z",
+  "updatedAt": "2026-12-08T00:30:18.042Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -72,7 +72,7 @@
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-07T23:26:39.000Z",
+      "publishedAt": "2026-12-08T00:25:03.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
       "scope": "main",
       "categories": [
@@ -81,6 +81,57 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "e0d04b77ccb5",
+      "title": "【アズールプロミリア】主人公のおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593456",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-08T00:09:10.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "a9f65550716c",
+      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-08T00:04:57.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "e5cf229ea58b",
+      "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80592241",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-07T23:35:49.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "600657251a2f",
@@ -279,23 +330,6 @@
       "isNew": false
     },
     {
-      "id": "a9f65550716c",
-      "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80549752",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-07T21:03:34.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "3e055859961e",
       "title": "【アズールプロミリア】フィフィの出現場所とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80624650",
@@ -484,23 +518,6 @@
       "charas": [
         "shalle"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "e0d04b77ccb5",
-      "title": "【アズールプロミリア】主人公のおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593456",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-07T18:14:35.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -925,7 +942,7 @@
     },
     {
       "id": "82db9b7d3ea7",
-      "title": "Azur Lane \"Wife Ship\" Lucky Bags Go on Sale at Don Quijote Starting January 1, 2027!",
+      "title": "Azur Lane \"Wife Ship\" Lucky Bags Go on Sale at Don Quijote Starting January 1, 2027! – Collabo Cafe",
       "url": "https://collabo-cafe.com/en/events/collabo/azurlane-goods-donki-yomekansen-fukubukuro-2027/",
       "host": "collabo-cafe.com",
       "source": "コラボカフェ",
