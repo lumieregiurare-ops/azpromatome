@@ -1,8 +1,104 @@
 {
-  "updatedAt": "2026-12-08T02:00:19.946Z",
+  "updatedAt": "2026-12-08T02:30:30.504Z",
   "updateGapMin": 30,
-  "topics": [],
+  "topics": [
+    {
+      "id": "600657251a2f",
+      "key": "fb434ed37f41",
+      "firstAt": "2026-12-05T08:00:00.000Z",
+      "charas": [],
+      "members": [
+        {
+          "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80596903",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T23:14:31.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp"
+        },
+        {
+          "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80553628",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T22:02:02.000Z",
+          "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp"
+        },
+        {
+          "title": "【Google Play(11/26)】★6オペレーター「ケーちゃん」登場の『エンドフィールド』が20位に 事前DL中の『アズールプロミリア』は無料ランキング3位",
+          "url": "https://gamebiz.jp/news/435921",
+          "source": "gamebiz【ゲームビズ】",
+          "publishedAt": "2026-12-05T08:00:00.000Z",
+          "image": "https://i3.gamebiz.jp/media/92e3a834-8eab-40a1-85f6-538e1bc32a15.jpg"
+        }
+      ],
+      "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
+      "summary": "",
+      "url": "https://appmedia.jp/azurpromilia/80596903",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
+      "leadSource": "AppMedia",
+      "publishedAt": "2026-12-07T23:14:31.000Z",
+      "sourceCount": 2,
+      "articleCount": 3,
+      "categories": [
+        "guide",
+        "gacha"
+      ],
+      "keywords": [
+        "リセマラ",
+        "ランキング"
+      ],
+      "articles": [
+        {
+          "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80553628",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-07T22:02:02.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【Google Play(11/26)】★6オペレーター「ケーちゃん」登場の『エンドフィールド』が20位に 事前DL中の『アズールプロミリア』は無料ランキング3位",
+          "url": "https://gamebiz.jp/news/435921",
+          "source": "gamebiz【ゲームビズ】",
+          "publishedAt": "2026-12-05T08:00:00.000Z",
+          "isPR": false
+        }
+      ]
+    }
+  ],
   "items": [
+    {
+      "id": "ef9376768605",
+      "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80604331",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-08T02:14:18.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "83237b14b178",
+      "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600566",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-08T02:09:40.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "a063596a7c43",
       "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
@@ -74,6 +170,23 @@
       "isNew": false
     },
     {
+      "id": "56d19cb90fab",
+      "title": "【アズールプロミリア】シーロックの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80625022",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-08T00:59:01.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "d72978646a4e",
       "title": "【アズールプロミリア】料理のおすすめと作り方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80619340",
@@ -82,23 +195,6 @@
       "summary": "",
       "publishedAt": "2026-12-08T00:32:00.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/12/151023_2zcot.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "ef9376768605",
-      "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80604331",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-08T00:21:17.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -264,23 +360,6 @@
       "isNew": false
     },
     {
-      "id": "83237b14b178",
-      "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600566",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-07T23:08:41.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "e506aab0b469",
       "title": "【アズールプロミリア】リリィのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593495",
@@ -370,6 +449,23 @@
       "isNew": false
     },
     {
+      "id": "2812ee548986",
+      "title": "【アズールプロミリア】レイニィの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80624686",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-07T21:00:04.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "3e055859961e",
       "title": "【アズールプロミリア】フィフィの出現場所とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80624650",
@@ -449,40 +545,6 @@
       "summary": "",
       "publishedAt": "2026-12-07T20:31:22.000Z",
       "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "21cba291e584",
-      "title": "【アズールプロミリア】カラバードの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80624635",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-07T20:24:22.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "1ca808b6dd13",
-      "title": "【アズールプロミリア】リーモの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80624728",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-07T18:48:42.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
       "scope": "main",
       "categories": [
         "guide"
@@ -965,6 +1027,23 @@
       "isNew": false
     },
     {
+      "id": "46c76f3b0ef6",
+      "title": "[AGF 26] トサンソオクが盛りだくさん、アズールプロミリア2次創作にスポットライト",
+      "url": "https://www.gamemeca.com/ja/mv.php?gid=1784977",
+      "host": "gamemeca.com",
+      "source": "게임메카",
+      "summary": "",
+      "publishedAt": "2026-12-07T01:02:51.000Z",
+      "image": "https://cdn.gamemeca.com/gmdata/0001/784/977/gm641987_thumb___AGF2026.webp",
+      "scope": "main",
+      "categories": [
+        "news"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "6414cbefa3a1",
       "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80600764",
@@ -1050,6 +1129,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "fb434ed37f41",
+      "title": "【Google Play(11/26)】★6オペレーター「ケーちゃん」登場の『エンドフィールド』が20位に 事前DL中の『アズールプロミリア』は無料ランキング3位",
+      "url": "https://gamebiz.jp/news/435921",
+      "host": "gamebiz.jp",
+      "source": "gamebiz【ゲームビズ】",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
+      "image": "https://i3.gamebiz.jp/media/92e3a834-8eab-40a1-85f6-538e1bc32a15.jpg",
+      "scope": "main",
+      "categories": [
+        "news"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     }
   ]
 }
