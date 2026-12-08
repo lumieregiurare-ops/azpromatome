@@ -137,21 +137,6 @@
   "charas": []
  },
  {
-  "id": "ef9376768605",
-  "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80604331",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-07T14:41:38.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "7e307c4f0a96",
   "title": "【アズールプロミリア】ホワッポの出現場所とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80624833",
@@ -986,6 +971,21 @@
   "summary": "",
   "publishedAt": "2026-12-07T08:08:08.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "ef9376768605",
+  "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604331",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-07T08:00:00.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
   "scope": "main",
   "categories": [
    "guide"
