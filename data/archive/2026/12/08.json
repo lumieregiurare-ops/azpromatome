@@ -1,5 +1,37 @@
 [
  {
+  "id": "5e6acfb019c6",
+  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T08:48:01.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "6015d5e34d2c",
+  "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593483",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T08:32:14.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "cathbelle"
+  ]
+ },
+ {
   "id": "83237b14b178",
   "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80600566",
@@ -155,38 +187,6 @@
   "charas": []
  },
  {
-  "id": "5e6acfb019c6",
-  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587471",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T05:48:58.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "6015d5e34d2c",
-  "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593483",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T05:30:44.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "cathbelle"
-  ]
- },
- {
   "id": "dcedf4ea7f98",
   "title": "【アズールプロミリア】撮影スポットの場所一覧【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80636557",
@@ -270,7 +270,7 @@
   "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
   "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
   "host": "news.yahoo.co.jp",
-  "source": "ライブドアニュース",
+  "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-12-08T03:33:00.000Z",
   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00000015-imphbw-000-1-view.jpg?exp=10800",
