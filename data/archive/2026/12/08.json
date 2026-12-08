@@ -1,5 +1,35 @@
 [
  {
+  "id": "7ffc8a734b95",
+  "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80572825",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T01:23:23.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "9698c08152b3",
+  "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593477",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T01:19:34.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "d72978646a4e",
   "title": "【アズールプロミリア】料理のおすすめと作り方【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80619340",
@@ -8,21 +38,6 @@
   "summary": "",
   "publishedAt": "2026-12-08T00:32:00.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/151023_2zcot.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "7ffc8a734b95",
-  "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80572825",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T00:25:03.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -98,6 +113,21 @@
   "summary": "",
   "publishedAt": "2026-12-07T23:35:49.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "7975d8bc0c6c",
+  "title": "【アズールプロミリア】PS5版やPC版はある？対応機種まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80565607",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-07T23:32:05.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -246,21 +276,6 @@
   "charas": [
    "tushan-xiaoyu"
   ]
- },
- {
-  "id": "9698c08152b3",
-  "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593477",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-07T22:18:05.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "bd205c2768a4",
@@ -676,6 +691,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "2afa2e2eb16c",
+  "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593465",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-07T16:32:13.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "faridah"
+  ]
  },
  {
   "id": "60230435e42e",
