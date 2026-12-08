@@ -1,5 +1,52 @@
 [
  {
+  "id": "be826a67cf1d",
+  "title": "【アズールプロミリア】シャルのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T18:39:24.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "shalle"
+  ]
+ },
+ {
+  "id": "e0d04b77ccb5",
+  "title": "【アズールプロミリア】主人公のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593456",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T18:31:23.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "4fabdb8bb959",
+  "title": "【アズールプロミリア】課金おすすめとパック一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80559463",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T18:17:28.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/163045_4b6ue.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "f6706daf399a",
   "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593468",
@@ -259,6 +306,21 @@
   "charas": []
  },
  {
+  "id": "ced5a64b6135",
+  "title": "【アズールプロミリア】ガヤックの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624773",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T16:24:42.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "9698c08152b3",
   "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593477",
@@ -277,6 +339,21 @@
   "id": "ffa1512a004e",
   "title": "【アズールプロミリア】トランゴの出現場所とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80624788",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T16:16:41.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "913f5a5cba17",
+  "title": "【アズールプロミリア】チョノコの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80625055",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
@@ -508,38 +585,6 @@
   "charas": [
    "pei-pei"
   ]
- },
- {
-  "id": "be826a67cf1d",
-  "title": "【アズールプロミリア】シャルのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593471",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T15:34:22.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "shalle"
-  ]
- },
- {
-  "id": "e0d04b77ccb5",
-  "title": "【アズールプロミリア】主人公のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593456",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T15:26:13.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "600657251a2f",
