@@ -1,5 +1,20 @@
 [
  {
+  "id": "9698c08152b3",
+  "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593477",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T07:09:10.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "a133edf3ba97",
   "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593462",
@@ -56,22 +71,6 @@
   "scope": "main",
   "categories": [
    "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "a82b9f942448",
-  "title": "【アズールプロミリア】ガチャスケジュール一覧とおすすめ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80590888",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T05:58:59.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/124924_0s1la.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
   ],
   "charas": []
  },
@@ -153,21 +152,6 @@
   "charas": [
    "tushan-xiaoyu"
   ]
- },
- {
-  "id": "9698c08152b3",
-  "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593477",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T04:18:25.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "60230435e42e",
@@ -678,6 +662,22 @@
   "charas": []
  },
  {
+  "id": "a82b9f942448",
+  "title": "【アズールプロミリア】ガチャスケジュール一覧とおすすめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80590888",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-07T20:48:48.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/124924_0s1la.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
   "id": "241f7f54274b",
   "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593489",
@@ -885,6 +885,21 @@
   "summary": "",
   "publishedAt": "2026-12-07T17:32:19.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/214453_bf85s.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "6414cbefa3a1",
+  "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600764",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-07T17:16:40.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
   "scope": "main",
   "categories": [
    "guide"
