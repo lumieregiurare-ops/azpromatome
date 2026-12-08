@@ -1,5 +1,65 @@
 [
  {
+  "id": "9ef951f151d3",
+  "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80635372",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T11:14:49.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "83237b14b178",
+  "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600566",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T11:06:15.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "4ea6c012103f",
+  "title": "零れ落ちそうな豊満バストに目を奪われる！『アズールレーン』ハウデン・リーウが1/7スケールフィギュア化！軽装Ver.もラインナップ！楽天ブックスで予約受付中！",
+  "url": "https://hobby.dengeki.com/news/3260147/",
+  "host": "hobby.dengeki.com",
+  "source": "電撃ホビーウェブ",
+  "summary": "",
+  "publishedAt": "2026-12-08T11:00:00.000Z",
+  "image": "https://hobby.dengeki.com/ss/hobby/2026/12/DTWcard_6MHoTG2IQ-zKf9kr-st1vR54QjmYi_AX_0rCHdXCW-eHkBP8932QH02CsD55vDX5c.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
+  "id": "dcedf4ea7f98",
+  "title": "【アズールプロミリア】撮影スポットの場所一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80636557",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T10:40:37.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/190754_8mbc1.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "a063596a7c43",
   "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588704",
@@ -61,23 +121,6 @@
   ],
   "charas": [
    "metsa"
-  ]
- },
- {
-  "id": "8b3ec49f58dc",
-  "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593474",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T09:52:29.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "abby"
   ]
  },
  {
@@ -252,21 +295,6 @@
   "charas": []
  },
  {
-  "id": "83237b14b178",
-  "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600566",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T08:11:47.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "a133edf3ba97",
   "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593462",
@@ -311,21 +339,6 @@
   "categories": [
    "guide",
    "gacha"
-  ],
-  "charas": []
- },
- {
-  "id": "dcedf4ea7f98",
-  "title": "【アズールプロミリア】撮影スポットの場所一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80636557",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T04:36:43.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/190754_8mbc1.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  },
@@ -632,6 +645,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "8b3ec49f58dc",
+  "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593474",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-07T23:30:14.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "abby"
+  ]
  },
  {
   "id": "600657251a2f",
