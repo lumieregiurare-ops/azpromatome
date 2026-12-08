@@ -1,5 +1,68 @@
 [
  {
+  "id": "9698c08152b3",
+  "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593477",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T13:23:19.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "e9437927b3c1",
+  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593459",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T13:03:22.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "metsa"
+  ]
+ },
+ {
+  "id": "a133edf3ba97",
+  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593462",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T13:03:20.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "bd205c2768a4",
+  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80553628",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T13:01:23.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
   "id": "8b3ec49f58dc",
   "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593474",
@@ -280,21 +343,6 @@
   ]
  },
  {
-  "id": "9698c08152b3",
-  "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593477",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T10:20:32.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "16c93a72a1b2",
   "title": "【アズールプロミリア】レオバーンドの出現場所とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80624995",
@@ -308,23 +356,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "e9437927b3c1",
-  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593459",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T09:58:32.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "metsa"
-  ]
  },
  {
   "id": "83607ccca7ab",
@@ -429,21 +460,6 @@
   "summary": "",
   "publishedAt": "2026-12-08T08:21:53.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/173005_tq2ws.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "a133edf3ba97",
-  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593462",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T06:57:36.000Z",
-  "image": "",
   "scope": "main",
   "categories": [
    "guide"
@@ -844,22 +860,6 @@
   "categories": [
    "guide",
    "campaign"
-  ],
-  "charas": []
- },
- {
-  "id": "bd205c2768a4",
-  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80553628",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-07T22:02:02.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
   ],
   "charas": []
  },
