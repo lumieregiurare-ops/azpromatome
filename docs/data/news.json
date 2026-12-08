@@ -1,70 +1,44 @@
 {
-  "updatedAt": "2026-12-08T01:30:22.666Z",
+  "updatedAt": "2026-12-08T02:00:19.946Z",
   "updateGapMin": 30,
-  "topics": [
-    {
-      "id": "600657251a2f",
-      "key": "fb434ed37f41",
-      "firstAt": "2026-12-05T08:00:00.000Z",
-      "charas": [],
-      "members": [
-        {
-          "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80596903",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-07T23:14:31.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp"
-        },
-        {
-          "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80553628",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-07T22:02:02.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp"
-        },
-        {
-          "title": "【Google Play(11/26)】★6オペレーター「ケーちゃん」登場の『エンドフィールド』が20位に 事前DL中の『アズールプロミリア』は無料ランキング3位",
-          "url": "https://gamebiz.jp/news/435921",
-          "source": "gamebiz【ゲームビズ】",
-          "publishedAt": "2026-12-05T08:00:00.000Z",
-          "image": "https://i3.gamebiz.jp/media/92e3a834-8eab-40a1-85f6-538e1bc32a15.jpg"
-        }
-      ],
-      "title": "【アズールプロミリア】高速リセマラのやり方【アズプロ】",
-      "summary": "",
-      "url": "https://appmedia.jp/azurpromilia/80596903",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
-      "leadSource": "AppMedia",
-      "publishedAt": "2026-12-07T23:14:31.000Z",
-      "sourceCount": 2,
-      "articleCount": 3,
-      "categories": [
-        "guide",
-        "gacha"
-      ],
-      "keywords": [
-        "リセマラ",
-        "ランキング"
-      ],
-      "articles": [
-        {
-          "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80553628",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-07T22:02:02.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【Google Play(11/26)】★6オペレーター「ケーちゃん」登場の『エンドフィールド』が20位に 事前DL中の『アズールプロミリア』は無料ランキング3位",
-          "url": "https://gamebiz.jp/news/435921",
-          "source": "gamebiz【ゲームビズ】",
-          "publishedAt": "2026-12-05T08:00:00.000Z",
-          "isPR": false
-        }
-      ]
-    }
-  ],
+  "topics": [],
   "items": [
+    {
+      "id": "a063596a7c43",
+      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588704",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-08T01:33:26.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "8e2916c2e7c0",
+      "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593519",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-08T01:29:27.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "tushan-xiaoyu"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "7ffc8a734b95",
       "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
@@ -185,6 +159,23 @@
       "isNew": false
     },
     {
+      "id": "9d8c53b05c33",
+      "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588560",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-07T23:38:59.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "e5cf229ea58b",
       "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80592241",
@@ -199,7 +190,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7975d8bc0c6c",
@@ -361,25 +352,6 @@
       "isNew": false
     },
     {
-      "id": "8e2916c2e7c0",
-      "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593519",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-07T22:30:11.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "tushan-xiaoyu"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "bd205c2768a4",
       "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80553628",
@@ -494,23 +466,6 @@
       "summary": "",
       "publishedAt": "2026-12-07T20:24:22.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a063596a7c43",
-      "title": "【アズールプロミリア】 キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588704",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-07T19:26:55.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -800,23 +755,6 @@
       "isNew": false
     },
     {
-      "id": "9d8c53b05c33",
-      "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588560",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-07T15:45:53.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "8b3ec49f58dc",
       "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593474",
@@ -1027,23 +965,6 @@
       "isNew": false
     },
     {
-      "id": "46c76f3b0ef6",
-      "title": "[AGF 26] トサンソオクが盛りだくさん、アズールプロミリア2次創作にスポットライト",
-      "url": "https://www.gamemeca.com/ja/mv.php?gid=1784977",
-      "host": "gamemeca.com",
-      "source": "게임메카",
-      "summary": "",
-      "publishedAt": "2026-12-07T01:02:51.000Z",
-      "image": "https://cdn.gamemeca.com/gmdata/0001/784/977/gm641987_thumb___AGF2026.webp",
-      "scope": "main",
-      "categories": [
-        "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "6414cbefa3a1",
       "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80600764",
@@ -1125,23 +1046,6 @@
       "scope": "series",
       "categories": [
         "event"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "fb434ed37f41",
-      "title": "【Google Play(11/26)】★6オペレーター「ケーちゃん」登場の『エンドフィールド』が20位に 事前DL中の『アズールプロミリア』は無料ランキング3位",
-      "url": "https://gamebiz.jp/news/435921",
-      "host": "gamebiz.jp",
-      "source": "gamebiz【ゲームビズ】",
-      "summary": "",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "image": "https://i3.gamebiz.jp/media/92e3a834-8eab-40a1-85f6-538e1bc32a15.jpg",
-      "scope": "main",
-      "categories": [
-        "news"
       ],
       "charas": [],
       "viaGoogle": false,
