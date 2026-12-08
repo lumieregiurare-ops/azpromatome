@@ -1,5 +1,52 @@
 [
  {
+  "id": "dcedf4ea7f98",
+  "title": "【アズールプロミリア】撮影スポットの場所一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80636557",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T04:36:43.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/190754_8mbc1.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "a063596a7c43",
+  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588704",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T04:34:33.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "8e2916c2e7c0",
+  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593519",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T04:30:26.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "tushan-xiaoyu"
+  ]
+ },
+ {
   "id": "9698c08152b3",
   "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593477",
@@ -8,6 +55,21 @@
   "summary": "",
   "publishedAt": "2026-12-08T04:18:25.000Z",
   "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "60230435e42e",
+  "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604199",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T04:16:23.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -265,21 +327,6 @@
   "charas": []
  },
  {
-  "id": "a063596a7c43",
-  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588704",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T01:33:26.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "65e1c6c27108",
   "title": "【アズールプロミリア】落雷の判決の効果と入手方法【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80616217",
@@ -308,23 +355,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "8e2916c2e7c0",
-  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593519",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T01:29:27.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "tushan-xiaoyu"
-  ]
  },
  {
   "id": "7ffc8a734b95",
@@ -877,21 +907,6 @@
   "charas": [
    "faridah"
   ]
- },
- {
-  "id": "60230435e42e",
-  "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80604199",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-07T16:11:55.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "17baecec1404",
