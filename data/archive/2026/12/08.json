@@ -1,5 +1,20 @@
 [
  {
+  "id": "a133edf3ba97",
+  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593462",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T06:57:36.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "e0d04b77ccb5",
   "title": "【アズールプロミリア】主人公のおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593456",
@@ -41,6 +56,22 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "a82b9f942448",
+  "title": "【アズールプロミリア】ガチャスケジュール一覧とおすすめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80590888",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T05:58:59.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/124924_0s1la.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
   ],
   "charas": []
  },
@@ -147,21 +178,6 @@
   "summary": "",
   "publishedAt": "2026-12-08T04:16:23.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "a133edf3ba97",
-  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593462",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T04:02:11.000Z",
-  "image": "",
   "scope": "main",
   "categories": [
    "guide"
@@ -658,22 +674,6 @@
   "scope": "main",
   "categories": [
    "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "a82b9f942448",
-  "title": "【アズールプロミリア】ガチャスケジュール一覧とおすすめ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80590888",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-07T20:48:48.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/124924_0s1la.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
   ],
   "charas": []
  },
