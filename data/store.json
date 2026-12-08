@@ -1,15 +1,15 @@
 {
   "current": {
     "name": "アズールプロミリア",
-    "version": "1.0.0",
-    "versionDate": "2026-11-24T08:00:00Z",
+    "version": "1.0.1",
+    "versionDate": "2026-12-08T08:57:19Z",
     "releaseDate": "2026-11-24T08:00:00Z",
-    "rating": 3.30273,
-    "ratingCount": 697,
-    "size": 3476,
+    "rating": 3.31117,
+    "ratingCount": 707,
+    "size": 3483,
     "minOs": "15.0",
-    "notes": "アズールプロミリア、サービス開始",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/6c/47/156c471a-e3fc-5fba-a0be-8f640e876515/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "notes": "・表示ミス及び軽微な不具合の修正",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/36/1b/15361bd1-4023-9342-8beb-9c6ba039912f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "screenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/5e/72/4f5e7247-3323-6342-3c7f-7aaf5089287c/_U3010_U30e2_U30d0_U30a4_U30eb_U301101_IOS_U30b9_U30c8_U30a2_U63b2_U8f09_U753b_U50cf.png/320x480bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/72/ce/0b72ce61-fbad-b612-36b7-aea92c1fb96d/_U3010_U30e2_U30d0_U30a4_U30eb_U301102_IOS_U30b9_U30c8_U30a2_U63b2_U8f09_U753b_U50cf.png/320x480bb.jpg",
@@ -21,7 +21,7 @@
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/67/99/e06799a3-7267-0c69-b3b8-c344475f9ee5/_U3010_U30e2_U30d0_U30a4_U30eb_U301108_IOS_U30b9_U30c8_U30a2_U63b2_U8f09_U753b_U50cf.png/320x480bb.jpg"
     ],
     "advisory": "12+",
-    "checkedAt": "2026-12-08T20:00:32.017Z"
+    "checkedAt": "2026-12-08T20:30:25.021Z"
   },
   "history": [
     {
@@ -130,8 +130,8 @@
     ],
     [
       "2026-12-09",
-      3.30273,
-      697
+      3.31117,
+      707
     ]
   ]
 }
