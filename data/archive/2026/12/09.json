@@ -1,5 +1,52 @@
 [
  {
+  "id": "5e6acfb019c6",
+  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T17:53:07.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "6015d5e34d2c",
+  "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593483",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T17:39:00.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "cathbelle"
+  ]
+ },
+ {
+  "id": "e2267f7e0c9b",
+  "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80614489",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T17:31:26.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "4b5a5a62eaf5",
   "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80597518",
@@ -122,6 +169,36 @@
   "charas": []
  },
  {
+  "id": "7ffc8a734b95",
+  "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80572825",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T16:32:38.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "7e307c4f0a96",
+  "title": "【アズールプロミリア】ホワッポの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624833",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T16:24:44.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "9698c08152b3",
   "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593477",
@@ -144,6 +221,21 @@
   "source": "AppMedia",
   "summary": "",
   "publishedAt": "2026-12-08T16:16:41.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "3ba7c2d815ce",
+  "title": "【アズールプロミリア】小黒小白の出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624980",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T16:16:39.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
@@ -368,21 +460,6 @@
   "summary": "",
   "publishedAt": "2026-12-08T15:26:13.000Z",
   "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "e2267f7e0c9b",
-  "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80614489",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T15:24:13.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
   "scope": "main",
   "categories": [
    "guide"
