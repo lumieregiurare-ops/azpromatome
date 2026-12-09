@@ -1,5 +1,20 @@
 [
  {
+  "id": "4432150f3e7e",
+  "title": "【アズールプロミリア】装備一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80616511",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T23:02:23.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "a063596a7c43",
   "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588704",
@@ -32,6 +47,21 @@
   ]
  },
  {
+  "id": "d72978646a4e",
+  "title": "【アズールプロミリア】料理のおすすめと作り方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80619340",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T22:50:18.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/151023_2zcot.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "9698c08152b3",
   "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593477",
@@ -40,6 +70,21 @@
   "summary": "",
   "publishedAt": "2026-12-09T22:46:17.000Z",
   "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "9ddf5adf2ae3",
+  "title": "【アズールプロミリア】戦闘不能になるとどうなる？蘇生方法まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80601337",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T22:01:32.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/144707_zw5ud.webp",
   "scope": "main",
   "categories": [
    "guide"
