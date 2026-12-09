@@ -96,6 +96,21 @@
   "charas": []
  },
  {
+  "id": "15ee3daf0b92",
+  "title": "【アズールプロミリア】チェシャバットの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624977",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T14:25:49.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "8b3ec49f58dc",
   "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593474",
@@ -201,22 +216,6 @@
   "scope": "main",
   "categories": [
    "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "a2765cb4baa6",
-  "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80576284",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-09T13:43:39.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
   ],
   "charas": []
  },
@@ -1150,6 +1149,22 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "a2765cb4baa6",
+  "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80576284",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T17:50:54.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
   ],
   "charas": []
  },
