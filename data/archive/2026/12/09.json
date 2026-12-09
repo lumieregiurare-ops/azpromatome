@@ -15,6 +15,68 @@
   "charas": []
  },
  {
+  "id": "60fded4d4d5b",
+  "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593501",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T02:20:06.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "terara"
+  ]
+ },
+ {
+  "id": "e88cbf30d8a9",
+  "title": "【アズールプロミリア】ハルシィの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80625133",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T02:02:20.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "cd8d1595668e",
+  "title": "【アズールプロミリア】モフリーネの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80610340",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T01:57:50.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190428_sel6t.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "29170eb31897",
+  "title": "【アズールプロミリア】アイロの出現場所とスキル【アズプロ】",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoeFBYMjVlcVN1WFVBaWR1bUJ4MjE2MG96a1JsekdoX0JvTHlSdU0xS1ZrZ0JBYTVfazBEVlZJVEFDNV9iWXFwUVZka21CbHRNX1NN?oc=5",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T01:48:04.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "a063596a7c43",
   "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588704",
@@ -23,6 +85,21 @@
   "summary": "",
   "publishedAt": "2026-12-09T01:48:03.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "3e055859961e",
+  "title": "【アズールプロミリア】フィフィの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624650",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T01:43:51.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -101,21 +178,6 @@
   "summary": "",
   "publishedAt": "2026-12-09T00:15:11.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "5e6acfb019c6",
-  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587471",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T23:57:07.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -320,21 +382,19 @@
   "charas": []
  },
  {
-  "id": "60fded4d4d5b",
-  "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593501",
+  "id": "5e6acfb019c6",
+  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587471",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-08T18:05:11.000Z",
-  "image": "",
+  "publishedAt": "2026-12-08T17:53:07.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
   "scope": "main",
   "categories": [
    "guide"
   ],
-  "charas": [
-   "terara"
-  ]
+  "charas": []
  },
  {
   "id": "6015d5e34d2c",
