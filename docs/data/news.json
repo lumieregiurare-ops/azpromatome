@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T06:30:26.695Z",
+  "updatedAt": "2026-12-09T07:00:24.133Z",
   "updateGapMin": 30,
   "topics": [
     {
       "id": "83237b14b178",
-      "key": "8c0acc57ce27",
-      "firstAt": "2026-12-07T23:56:25.000Z",
+      "key": "922b0838bda1",
+      "firstAt": "2026-12-08T03:53:34.000Z",
       "charas": [],
       "members": [
         {
@@ -21,20 +21,6 @@
           "source": "GamsGo",
           "publishedAt": "2026-12-08T03:53:34.000Z",
           "image": ""
-        },
-        {
-          "title": "【アズールプロミリア】ノノのおすすめ編成と装備・キボ【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80593513",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-08T01:35:51.000Z",
-          "image": ""
-        },
-        {
-          "title": "【アズールプロミリア】シンフォーリアのおすすめ編成と装備・キボ【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80593498",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-07T23:56:25.000Z",
-          "image": ""
         }
       ],
       "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
@@ -44,14 +30,14 @@
       "leadSource": "AppMedia",
       "publishedAt": "2026-12-09T05:25:26.000Z",
       "sourceCount": 2,
-      "articleCount": 4,
+      "articleCount": 2,
       "categories": [
         "guide"
       ],
       "keywords": [
-        "編成",
-        "装備",
-        "パーティ"
+        "パーティ",
+        "最強",
+        "編成"
       ],
       "articles": [
         {
@@ -59,20 +45,6 @@
           "url": "https://www.gamsgo.com/ja/blog/azur-promilia-best-team",
           "source": "GamsGo",
           "publishedAt": "2026-12-08T03:53:34.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【アズールプロミリア】ノノのおすすめ編成と装備・キボ【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80593513",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-08T01:35:51.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【アズールプロミリア】シンフォーリアのおすすめ編成と装備・キボ【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80593498",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-07T23:56:25.000Z",
           "isPR": false
         }
       ]
@@ -128,6 +100,23 @@
     }
   ],
   "items": [
+    {
+      "id": "e0d04b77ccb5",
+      "title": "【アズールプロミリア】主人公のおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593456",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-09T06:45:44.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "bd205c2768a4",
       "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
@@ -597,23 +586,6 @@
       "isNew": false
     },
     {
-      "id": "2812ee548986",
-      "title": "【アズールプロミリア】レイニィの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80624686",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-09T02:20:04.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "e88cbf30d8a9",
       "title": "【アズールプロミリア】ハルシィの出現場所とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80625133",
@@ -793,23 +765,6 @@
       "summary": "",
       "publishedAt": "2026-12-08T19:35:59.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "e0d04b77ccb5",
-      "title": "【アズールプロミリア】主人公のおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593456",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-08T19:29:09.000Z",
-      "image": "",
       "scope": "main",
       "categories": [
         "guide"
@@ -1329,24 +1284,6 @@
       "categories": [
         "event",
         "update"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "cfab3c93d9d6",
-      "title": "【アズールプロミリア】キボキャンプ大作戦の進め方と報酬【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80550070",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-06T06:45:19.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/114711_8pjc4.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "campaign"
       ],
       "charas": [],
       "viaGoogle": false,
