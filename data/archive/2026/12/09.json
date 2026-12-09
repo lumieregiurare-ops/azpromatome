@@ -1,5 +1,22 @@
 [
  {
+  "id": "2afa2e2eb16c",
+  "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593465",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T07:09:54.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "faridah"
+  ]
+ },
+ {
   "id": "e0d04b77ccb5",
   "title": "【アズールプロミリア】主人公のおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593456",
@@ -59,6 +76,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "44572cdf8ca9",
+  "title": "【アズールプロミリア】ミィティのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593504",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T05:51:17.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "mitty"
+  ]
  },
  {
   "id": "9ef951f151d3",
@@ -1085,23 +1119,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "2afa2e2eb16c",
-  "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593465",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T15:02:35.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "faridah"
-  ]
  },
  {
   "id": "fd0deb10ecd4",
