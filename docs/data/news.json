@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:00:26.025Z",
+  "updatedAt": "2026-12-09T01:26:09.005Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -154,23 +154,6 @@
       "summary": "",
       "publishedAt": "2026-12-08T23:57:07.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "9ddf5adf2ae3",
-      "title": "【アズールプロミリア】戦闘不能になるとどうなる？蘇生方法まとめ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80601337",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-08T23:43:05.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/144707_zw5ud.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -594,23 +577,6 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
-    },
-    {
-      "id": "3ba7c2d815ce",
-      "title": "【アズールプロミリア】小黒小白の出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80624980",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-08T16:16:39.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
     },
     {
       "id": "ea90897c1f8f",
