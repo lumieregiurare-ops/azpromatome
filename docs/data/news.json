@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:30:19.784Z",
+  "updatedAt": "2026-12-09T06:00:24.402Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -177,7 +177,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a063596a7c43",
@@ -248,6 +248,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "16c93a72a1b2",
+      "title": "【アズールプロミリア】レオバーンドの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80624995",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-09T04:23:54.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "a133edf3ba97",
@@ -386,7 +403,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "efc85c4a193f",
@@ -466,23 +483,6 @@
       "summary": "",
       "publishedAt": "2026-12-09T02:39:52.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/12/151023_2zcot.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "4d3f8ba31cc9",
-      "title": "【アズールプロミリア】フィーロックの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80625016",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-09T02:36:11.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
       "scope": "main",
       "categories": [
         "guide"
@@ -1035,23 +1035,6 @@
       "isNew": false
     },
     {
-      "id": "f2d764c7ef69",
-      "title": "【アズールプロミリア】毎日やるべきことと週ごとの更新まとめ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588653",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-08T15:04:05.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/164440_oun8q.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "2afa2e2eb16c",
       "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593465",
@@ -1364,23 +1347,6 @@
       "categories": [
         "guide",
         "campaign"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "e24e715d486f",
-      "title": "『アズールレーン びそくぜんしんっ！にっ！！』×叡山電車コラボフェスタが12月20日開催！ アクリルスタンドセットも登場",
-      "url": "https://www.appbank.net/2026/12/06/iphone-news/3190859.php",
-      "host": "appbank.net",
-      "source": "AppBank",
-      "summary": "",
-      "publishedAt": "2026-12-06T05:43:58.000Z",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261204_133605_218_02.webp",
-      "scope": "series",
-      "categories": [
-        "event"
       ],
       "charas": [],
       "viaGoogle": false,
