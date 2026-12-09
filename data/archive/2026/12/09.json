@@ -1,5 +1,20 @@
 [
  {
+  "id": "482c711a9406",
+  "title": "【アズールプロミリア】源脈の果樹の入手方法と使い道【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80641762",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T03:28:11.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/130627_6e5un.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "a9f65550716c",
   "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80549752",
@@ -85,11 +100,41 @@
   "source": "AppMedia",
   "summary": "",
   "publishedAt": "2026-12-09T02:56:13.000Z",
-  "image": "",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/185323_p3r86.webp",
   "scope": "main",
   "categories": [
    "guide",
    "pv"
+  ],
+  "charas": []
+ },
+ {
+  "id": "560044e93794",
+  "title": "【アズールプロミリア】積み重ねる努力の評価とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604166",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T02:52:12.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "493a26817c3f",
+  "title": "【アズールプロミリア】フォローグの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624812",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T02:50:31.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
   ],
   "charas": []
  },
@@ -117,6 +162,36 @@
   "summary": "",
   "publishedAt": "2026-12-09T02:39:52.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/151023_2zcot.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "4d3f8ba31cc9",
+  "title": "【アズールプロミリア】フィーロックの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80625016",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T02:36:11.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "4432150f3e7e",
+  "title": "【アズールプロミリア】装備一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80616511",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T02:29:57.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -519,22 +594,6 @@
   "charas": []
  },
  {
-  "id": "a2765cb4baa6",
-  "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80576284",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T17:50:54.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
-  ],
-  "charas": []
- },
- {
   "id": "6015d5e34d2c",
   "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593483",
@@ -777,21 +836,6 @@
   "charas": []
  },
  {
-  "id": "4d3f8ba31cc9",
-  "title": "【アズールプロミリア】フィーロックの出現場所とスキル【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80625016",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T16:10:40.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "ea90897c1f8f",
   "title": "【アズールプロミリア】御三家キボはどれがおすすめ？｜最初の3匹【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587528",
@@ -870,6 +914,22 @@
   "charas": [
    "abby"
   ]
+ },
+ {
+  "id": "a2765cb4baa6",
+  "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80576284",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-08T15:54:27.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
  },
  {
   "id": "567cecee2efe",
