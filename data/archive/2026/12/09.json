@@ -1,5 +1,39 @@
 [
  {
+  "id": "6015d5e34d2c",
+  "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593483",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T08:47:07.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "cathbelle"
+  ]
+ },
+ {
+  "id": "8af59a39ef4d",
+  "title": "【アズールプロミリア】ペイペイのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593486",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T08:41:05.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "pei-pei"
+  ]
+ },
+ {
   "id": "9ef951f151d3",
   "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80635372",
@@ -92,6 +126,36 @@
   "charas": [
    "faridah"
   ]
+ },
+ {
+  "id": "e2267f7e0c9b",
+  "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80614489",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T06:56:00.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "7747b2d15860",
+  "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587429",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-09T06:48:04.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/132203_btlzn.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
  },
  {
   "id": "e0d04b77ccb5",
@@ -846,23 +910,6 @@
   "charas": []
  },
  {
-  "id": "8af59a39ef4d",
-  "title": "【アズールプロミリア】ペイペイのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593486",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T19:06:20.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "pei-pei"
-  ]
- },
- {
   "id": "4fabdb8bb959",
   "title": "【アズールプロミリア】課金おすすめとパック一覧【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80559463",
@@ -905,38 +952,6 @@
   "categories": [
    "guide",
    "gacha"
-  ],
-  "charas": []
- },
- {
-  "id": "6015d5e34d2c",
-  "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593483",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T17:39:00.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "cathbelle"
-  ]
- },
- {
-  "id": "e2267f7e0c9b",
-  "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80614489",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T17:31:26.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  },
