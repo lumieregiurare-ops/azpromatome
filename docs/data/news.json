@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-09T14:00:24.379Z",
+  "updatedAt": "2026-12-09T14:30:27.221Z",
   "updateGapMin": 30,
   "topics": [
     {
-      "id": "8e2916c2e7c0",
+      "id": "8b3ec49f58dc",
       "key": "cb20c5ab17b5",
       "firstAt": "2026-12-08T01:35:51.000Z",
       "charas": [
+        "abby",
         "tushan-xiaoyu",
         "shalle",
         "metsa",
         "cathbelle",
-        "abby",
         "anais",
         "maple",
         "pei-pei",
@@ -20,6 +20,13 @@
         "terara"
       ],
       "members": [
+        {
+          "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593474",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-09T14:14:36.000Z",
+          "image": ""
+        },
         {
           "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
           "url": "https://appmedia.jp/azurpromilia/80593519",
@@ -103,13 +110,6 @@
           "source": "AppMedia",
           "publishedAt": "2026-12-09T11:30:05.000Z",
           "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp"
-        },
-        {
-          "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80593474",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-09T11:13:55.000Z",
-          "image": ""
         },
         {
           "title": "【アズールプロミリア】アニスのおすすめ編成と装備・キボ【アズプロ】",
@@ -203,12 +203,12 @@
           "image": ""
         }
       ],
-      "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+      "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
       "summary": "",
-      "url": "https://appmedia.jp/azurpromilia/80593519",
+      "url": "https://appmedia.jp/azurpromilia/80593474",
       "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
       "leadSource": "AppMedia",
-      "publishedAt": "2026-12-09T13:48:33.000Z",
+      "publishedAt": "2026-12-09T14:14:36.000Z",
       "sourceCount": 2,
       "articleCount": 26,
       "categories": [
@@ -221,6 +221,13 @@
         "一覧"
       ],
       "articles": [
+        {
+          "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+          "url": "https://appmedia.jp/azurpromilia/80593519",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-09T13:48:33.000Z",
+          "isPR": false
+        },
         {
           "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
           "url": "https://appmedia.jp/azurpromilia/80593477",
@@ -268,13 +275,6 @@
           "url": "https://appmedia.jp/azurpromilia/80600764",
           "source": "AppMedia",
           "publishedAt": "2026-12-09T12:34:07.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80593459",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-09T11:49:57.000Z",
           "isPR": false
         }
       ]
@@ -330,6 +330,42 @@
     }
   ],
   "items": [
+    {
+      "id": "8b3ec49f58dc",
+      "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593474",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-09T14:14:36.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "abby"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "9ef951f151d3",
+      "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80635372",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-09T14:13:58.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "a063596a7c43",
       "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
@@ -571,7 +607,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5e6acfb019c6",
@@ -660,7 +696,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a8d41fda5799",
@@ -677,7 +713,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3aa98a08ddb0",
@@ -694,7 +730,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f52b105848db",
@@ -731,23 +767,6 @@
       "isNew": false
     },
     {
-      "id": "9ef951f151d3",
-      "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80635372",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-09T11:30:09.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "4b5a5a62eaf5",
       "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80597518",
@@ -761,25 +780,6 @@
         "guide"
       ],
       "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "8b3ec49f58dc",
-      "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593474",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-09T11:13:55.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "abby"
-      ],
       "viaGoogle": false,
       "isNew": false
     },
@@ -815,7 +815,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9436a2ad22cf",
@@ -923,7 +923,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2afa2e2eb16c",
@@ -1047,7 +1047,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "59f9d32943f9",
@@ -1154,7 +1154,7 @@
         "terara"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7975d8bc0c6c",
