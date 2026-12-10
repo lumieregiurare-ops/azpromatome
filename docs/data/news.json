@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:00:26.020Z",
+  "updatedAt": "2026-12-10T07:30:24.764Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -67,7 +67,7 @@
         {
           "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
           "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
-          "source": "ライブドアニュース",
+          "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-08T03:33:00.000Z",
           "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00000015-imphbw-000-1-view.jpg?exp=10800"
         }
@@ -92,7 +92,7 @@
         {
           "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
           "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
-          "source": "ライブドアニュース",
+          "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-08T03:33:00.000Z",
           "isPR": false
         }
@@ -100,6 +100,61 @@
     }
   ],
   "items": [
+    {
+      "id": "e9437927b3c1",
+      "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593459",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T07:10:03.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "metsa"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "2845a76ada38",
+      "title": "アズールレーン「レースクイーン」描き下ろしグッズ 3月一般発売!",
+      "url": "https://collabo-cafe.com/events/collabo/azurlane-racequeen-armabianca-anime-store-goods2026/",
+      "host": "collabo-cafe.com",
+      "source": "コラボカフェ",
+      "summary": "",
+      "publishedAt": "2026-12-10T07:07:30.000Z",
+      "image": "https://collabo-cafe.com/wp-content/uploads/HXh65gDbIAAv7c8.jpg",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "be826a67cf1d",
+      "title": "【アズールプロミリア】シャルのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593471",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T07:06:31.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "shalle"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "4432150f3e7e",
       "title": "【アズールプロミリア】装備一覧【アズプロ】",
@@ -116,6 +171,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "e5cf229ea58b",
+      "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80592241",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T06:36:05.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "a9f65550716c",
@@ -222,6 +294,24 @@
       "isNew": false
     },
     {
+      "id": "bd205c2768a4",
+      "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80553628",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T05:31:57.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+      "scope": "main",
+      "categories": [
+        "guide",
+        "gacha"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "e2267f7e0c9b",
       "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80614489",
@@ -292,6 +382,23 @@
       "isNew": false
     },
     {
+      "id": "a063596a7c43",
+      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588704",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T05:03:49.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "9698c08152b3",
       "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593477",
@@ -307,6 +414,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "2bf013cfd2b5",
+      "title": "【アズールプロミリア】モーキュンの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80624866",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T04:51:09.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "44572cdf8ca9",
@@ -346,6 +470,40 @@
       "isNew": false
     },
     {
+      "id": "e0355f6ec51d",
+      "title": "【アズールプロミリア】メテオールの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80624953",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T04:43:46.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "acbae53dc88c",
+      "title": "【アズールプロミリア】フローゼストの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80624683",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T04:43:45.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "e88cbf30d8a9",
       "title": "【アズールプロミリア】ハルシィの出現場所とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80625133",
@@ -361,6 +519,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "b79cb27b881d",
+      "title": "【アズールプロミリア】スカイホークの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80624755",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T04:43:41.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "60fded4d4d5b",
@@ -813,44 +988,6 @@
       "isNew": false
     },
     {
-      "id": "be826a67cf1d",
-      "title": "【アズールプロミリア】シャルのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593471",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-09T18:55:32.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "shalle"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "e9437927b3c1",
-      "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593459",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-09T18:28:08.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "metsa"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "8af59a39ef4d",
       "title": "【アズールプロミリア】ペイペイのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593486",
@@ -1122,7 +1259,7 @@
       "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
       "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
       "host": "news.yahoo.co.jp",
-      "source": "ライブドアニュース",
+      "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-08T03:33:00.000Z",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00000015-imphbw-000-1-view.jpg?exp=10800",

@@ -4,8 +4,8 @@
     "version": "1.0.1",
     "versionDate": "2026-12-08T08:57:19Z",
     "releaseDate": "2026-11-24T08:00:00Z",
-    "rating": 3.3079,
-    "ratingCount": 734,
+    "rating": 3.3131,
+    "ratingCount": 725,
     "size": 3483,
     "minOs": "15.0",
     "notes": "・表示ミス及び軽微な不具合の修正",
@@ -21,7 +21,7 @@
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/67/99/e06799a3-7267-0c69-b3b8-c344475f9ee5/_U3010_U30e2_U30d0_U30a4_U30eb_U301108_IOS_U30b9_U30c8_U30a2_U63b2_U8f09_U753b_U50cf.png/320x480bb.jpg"
     ],
     "advisory": "12+",
-    "checkedAt": "2026-12-10T07:00:26.020Z"
+    "checkedAt": "2026-12-10T07:30:24.764Z"
   },
   "history": [
     {
@@ -135,8 +135,8 @@
     ],
     [
       "2026-12-10",
-      3.3079,
-      734
+      3.3131,
+      725
     ]
   ]
 }
