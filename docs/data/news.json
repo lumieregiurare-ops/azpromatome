@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:30:31.011Z",
+  "updatedAt": "2026-12-10T07:00:26.020Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -67,7 +67,7 @@
         {
           "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
           "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
-          "source": "Yahoo!ニュース",
+          "source": "ライブドアニュース",
           "publishedAt": "2026-12-08T03:33:00.000Z",
           "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00000015-imphbw-000-1-view.jpg?exp=10800"
         }
@@ -92,7 +92,7 @@
         {
           "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
           "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
-          "source": "Yahoo!ニュース",
+          "source": "ライブドアニュース",
           "publishedAt": "2026-12-08T03:33:00.000Z",
           "isPR": false
         }
@@ -100,6 +100,23 @@
     }
   ],
   "items": [
+    {
+      "id": "4432150f3e7e",
+      "title": "【アズールプロミリア】装備一覧【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80616511",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T06:48:23.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "a9f65550716c",
       "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
@@ -133,23 +150,6 @@
       "charas": [
         "cathbelle"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "4432150f3e7e",
-      "title": "【アズールプロミリア】装備一覧【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80616511",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T05:50:01.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -222,24 +222,6 @@
       "isNew": false
     },
     {
-      "id": "bd205c2768a4",
-      "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80553628",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T05:31:57.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "gacha"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "e2267f7e0c9b",
       "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80614489",
@@ -274,6 +256,23 @@
       "isNew": false
     },
     {
+      "id": "6414cbefa3a1",
+      "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600764",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T05:13:30.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "8e2916c2e7c0",
       "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593519",
@@ -289,23 +288,6 @@
       "charas": [
         "tushan-xiaoyu"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a063596a7c43",
-      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588704",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T05:03:49.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -346,6 +328,24 @@
       "isNew": false
     },
     {
+      "id": "c23ec1a8cc55",
+      "title": "アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!",
+      "url": "https://eeo.today/media/2026/12/09/419925/",
+      "host": "eeo.today",
+      "source": "オリコンニュース",
+      "summary": "",
+      "publishedAt": "2026-12-10T04:46:00.000Z",
+      "image": "https://eeo.today/media/wp-content/uploads/2026/12/20261209_aburen_kokuchi.jpg",
+      "scope": "series",
+      "categories": [
+        "event",
+        "pv"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "e88cbf30d8a9",
       "title": "【アズールプロミリア】ハルシィの出現場所とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80625133",
@@ -354,23 +354,6 @@
       "summary": "",
       "publishedAt": "2026-12-10T04:43:44.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "6414cbefa3a1",
-      "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600764",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T04:13:31.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -620,23 +603,6 @@
       "isNew": false
     },
     {
-      "id": "0aa50a2ba7ec",
-      "title": "【アズールプロミリア】未来のスターの評価とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80605426",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T01:43:01.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "cb20c5ab17b5",
       "title": "【アズールプロミリア】ノノのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593513",
@@ -650,25 +616,6 @@
         "guide"
       ],
       "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "10a0df7ba3a0",
-      "title": "【アズールプロミリア】ポンポンのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593492",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T01:14:01.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "pengpeng"
-      ],
       "viaGoogle": false,
       "isNew": false
     },
@@ -829,23 +776,6 @@
       ],
       "viaGoogle": false,
       "isNew": false
-    },
-    {
-      "id": "735ba12a9c9b",
-      "title": "【アズールプロミリア】イエローアルビの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80625028",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-09T21:43:19.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
     },
     {
       "id": "e506aab0b469",
@@ -1135,24 +1065,6 @@
       "isNew": false
     },
     {
-      "id": "c23ec1a8cc55",
-      "title": "アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!",
-      "url": "https://eeo.today/media/2026/12/09/419925/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-09T03:09:57.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/20261209_aburen_kokuchi.jpg",
-      "scope": "series",
-      "categories": [
-        "event",
-        "pv"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "4ea6c012103f",
       "title": "零れ落ちそうな豊満バストに目を奪われる！『アズールレーン』ハウデン・リーウが1/7スケールフィギュア化！軽装Ver.もラインナップ！楽天ブックスで予約受付中！",
       "url": "https://hobby.dengeki.com/news/3260147/",
@@ -1210,7 +1122,7 @@
       "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
       "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
       "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "source": "ライブドアニュース",
       "summary": "",
       "publishedAt": "2026-12-08T03:33:00.000Z",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00000015-imphbw-000-1-view.jpg?exp=10800",
@@ -1239,7 +1151,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0e709718bc9c",

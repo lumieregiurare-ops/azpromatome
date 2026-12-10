@@ -1,5 +1,20 @@
 [
  {
+  "id": "4432150f3e7e",
+  "title": "【アズールプロミリア】装備一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80616511",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T06:48:23.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "a9f65550716c",
   "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80549752",
@@ -30,21 +45,6 @@
   "charas": [
    "cathbelle"
   ]
- },
- {
-  "id": "4432150f3e7e",
-  "title": "【アズールプロミリア】装備一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80616511",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T05:50:01.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "9ef951f151d3",
@@ -153,6 +153,21 @@
   "charas": []
  },
  {
+  "id": "6414cbefa3a1",
+  "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600764",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T05:13:30.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "8e2916c2e7c0",
   "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593519",
@@ -215,6 +230,22 @@
   "charas": [
    "mitty"
   ]
+ },
+ {
+  "id": "c23ec1a8cc55",
+  "title": "アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!",
+  "url": "https://eeo.today/media/2026/12/09/419925/",
+  "host": "eeo.today",
+  "source": "オリコンニュース",
+  "summary": "",
+  "publishedAt": "2026-12-10T04:46:00.000Z",
+  "image": "https://eeo.today/media/wp-content/uploads/2026/12/20261209_aburen_kokuchi.jpg",
+  "scope": "series",
+  "categories": [
+   "event",
+   "pv"
+  ],
+  "charas": []
  },
  {
   "id": "8befaef0f71b",
@@ -289,21 +320,6 @@
   "categories": [
    "event",
    "pv"
-  ],
-  "charas": []
- },
- {
-  "id": "6414cbefa3a1",
-  "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600764",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T04:13:31.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  },
