@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:30:22.669Z",
+  "updatedAt": "2026-12-10T23:00:23.305Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -101,6 +101,25 @@
   ],
   "items": [
     {
+      "id": "6015d5e34d2c",
+      "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593483",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T22:41:02.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "cathbelle"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "a9f65550716c",
       "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80549752",
@@ -152,6 +171,23 @@
       "isNew": false
     },
     {
+      "id": "e2267f7e0c9b",
+      "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80614489",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T22:01:57.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "bc235f801460",
       "title": "【コスプレ】チャイナドレスの深いスリットから覗く美脚が眩しい！『アズレン』建武の美女レイヤーが艶っぽい脇見せポーズで魅了する【写真8枚】",
       "url": "https://www.inside-games.jp/article/2026/12/11/192454.html",
@@ -166,7 +202,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dcedf4ea7f98",
@@ -235,7 +271,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e5cf229ea58b",
@@ -482,25 +518,6 @@
         "event"
       ],
       "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "6015d5e34d2c",
-      "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593483",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T18:18:10.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "cathbelle"
-      ],
       "viaGoogle": false,
       "isNew": false
     },
@@ -792,23 +809,6 @@
       "summary": "",
       "publishedAt": "2026-12-10T16:20:51.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "e2267f7e0c9b",
-      "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80614489",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T16:18:49.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
       "scope": "main",
       "categories": [
         "guide"

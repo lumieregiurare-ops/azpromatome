@@ -1,5 +1,22 @@
 [
  {
+  "id": "6015d5e34d2c",
+  "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593483",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T22:41:02.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "cathbelle"
+  ]
+ },
+ {
   "id": "a9f65550716c",
   "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80549752",
@@ -38,6 +55,21 @@
   "summary": "",
   "publishedAt": "2026-12-10T22:07:39.000Z",
   "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "e2267f7e0c9b",
+  "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80614489",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T22:01:57.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -341,23 +373,6 @@
   "charas": []
  },
  {
-  "id": "6015d5e34d2c",
-  "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593483",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T18:18:10.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "cathbelle"
-  ]
- },
- {
   "id": "a063596a7c43",
   "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588704",
@@ -613,21 +628,6 @@
   "summary": "",
   "publishedAt": "2026-12-10T16:20:51.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "e2267f7e0c9b",
-  "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80614489",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T16:18:49.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
   "scope": "main",
   "categories": [
    "guide"
