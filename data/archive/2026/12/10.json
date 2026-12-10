@@ -1,5 +1,52 @@
 [
  {
+  "id": "8e2916c2e7c0",
+  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593519",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T08:04:53.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "tushan-xiaoyu"
+  ]
+ },
+ {
+  "id": "a063596a7c43",
+  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588704",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T08:04:51.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "a133edf3ba97",
+  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593462",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T08:00:49.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "9698c08152b3",
   "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593477",
@@ -30,21 +77,6 @@
   "charas": []
  },
  {
-  "id": "effc6dfe1b69",
-  "title": "Azur Lane “Race Queen” Original Merchandise Goes on Sale to the General Public in March!",
-  "url": "https://collabo-cafe.com/en/events/collabo/azurlane-racequeen-armabianca-anime-store-goods2026/",
-  "host": "collabo-cafe.com",
-  "source": "コラボカフェ",
-  "summary": "",
-  "publishedAt": "2026-12-10T07:33:20.000Z",
-  "image": "https://collabo-cafe.com/wp-content/uploads/4570264677936_2.jpg",
-  "scope": "series",
-  "categories": [
-   "news"
-  ],
-  "charas": []
- },
- {
   "id": "9ef951f151d3",
   "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80635372",
@@ -53,6 +85,21 @@
   "summary": "",
   "publishedAt": "2026-12-10T07:21:09.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "4611a80a8630",
+  "title": "【アズールプロミリア】夜に棲む梟の声の評価とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604190",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T07:14:36.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -77,21 +124,6 @@
   ]
  },
  {
-  "id": "2845a76ada38",
-  "title": "アズールレーン「レースクイーン」描き下ろしグッズ 3月一般発売!",
-  "url": "https://collabo-cafe.com/events/collabo/azurlane-racequeen-armabianca-anime-store-goods2026/",
-  "host": "collabo-cafe.com",
-  "source": "コラボカフェ",
-  "summary": "",
-  "publishedAt": "2026-12-10T07:07:30.000Z",
-  "image": "https://collabo-cafe.com/wp-content/uploads/HXh65gDbIAAv7c8.jpg",
-  "scope": "series",
-  "categories": [
-   "event"
-  ],
-  "charas": []
- },
- {
   "id": "be826a67cf1d",
   "title": "【アズールプロミリア】シャルのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593471",
@@ -107,6 +139,36 @@
   "charas": [
    "shalle"
   ]
+ },
+ {
+  "id": "effc6dfe1b69",
+  "title": "Azur Lane “Race Queen” Original Merchandise Goes on Sale to the General Public in March!",
+  "url": "https://collabo-cafe.com/en/events/collabo/azurlane-racequeen-armabianca-anime-store-goods2026/",
+  "host": "collabo-cafe.com",
+  "source": "コラボカフェ",
+  "summary": "",
+  "publishedAt": "2026-12-10T07:00:39.000Z",
+  "image": "https://collabo-cafe.com/wp-content/uploads/4570264677936_2.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
+  "id": "2845a76ada38",
+  "title": "アズールレーン「レースクイーン」描き下ろしグッズ 3月一般発売!",
+  "url": "https://collabo-cafe.com/events/collabo/azurlane-racequeen-armabianca-anime-store-goods2026/",
+  "host": "collabo-cafe.com",
+  "source": "コラボカフェ",
+  "summary": "",
+  "publishedAt": "2026-12-10T07:00:39.000Z",
+  "image": "https://collabo-cafe.com/wp-content/uploads/HXh65gDbIAAv7c8.jpg",
+  "scope": "series",
+  "categories": [
+   "event"
+  ],
+  "charas": []
  },
  {
   "id": "e5cf229ea58b",
@@ -132,6 +194,21 @@
   "summary": "",
   "publishedAt": "2026-12-10T06:26:17.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "16c93a72a1b2",
+  "title": "【アズールプロミリア】レオバーンドの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624995",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T06:20:12.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -184,6 +261,21 @@
   "charas": [
    "cathbelle"
   ]
+ },
+ {
+  "id": "7ffc8a734b95",
+  "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80572825",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T06:00:04.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
  },
  {
   "id": "83237b14b178",
@@ -285,38 +377,6 @@
   "summary": "",
   "publishedAt": "2026-12-10T05:13:30.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "8e2916c2e7c0",
-  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593519",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T05:03:50.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "tushan-xiaoyu"
-  ]
- },
- {
-  "id": "a063596a7c43",
-  "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588704",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T05:03:49.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -653,21 +713,6 @@
   "summary": "",
   "publishedAt": "2026-12-10T02:34:08.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/151927_exvia.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "a133edf3ba97",
-  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593462",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T02:27:45.000Z",
-  "image": "",
   "scope": "main",
   "categories": [
    "guide"
