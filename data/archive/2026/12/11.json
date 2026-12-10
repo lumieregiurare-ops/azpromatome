@@ -6,8 +6,23 @@
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-10T19:26:11.000Z",
+  "publishedAt": "2026-12-10T20:24:38.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "e5cf229ea58b",
+  "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80592241",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T19:32:13.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -23,6 +38,53 @@
   "summary": "",
   "publishedAt": "2026-12-10T19:22:21.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "10a0df7ba3a0",
+  "title": "【アズールプロミリア】ポンポンのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593492",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T19:13:31.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "pengpeng"
+  ]
+ },
+ {
+  "id": "9d8c53b05c33",
+  "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588560",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T19:12:12.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "7975d8bc0c6c",
+  "title": "【アズールプロミリア】PS5版やPC版はある？対応機種まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80565607",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T19:12:12.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -77,6 +139,21 @@
   "charas": [
    "tushan-xiaoyu"
   ]
+ },
+ {
+  "id": "d72d97de954f",
+  "title": "【アズールプロミリア】スタミナの消費おすすめと回復方法【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588386",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-10T18:50:42.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191943_78tuc.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
  },
  {
   "id": "600657251a2f",
@@ -512,21 +589,6 @@
   "charas": [
    "abby"
   ]
- },
- {
-  "id": "9d8c53b05c33",
-  "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588560",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T15:49:15.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "899a3449c405",
