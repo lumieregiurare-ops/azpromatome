@@ -1,105 +1,25 @@
 {
-  "updatedAt": "2026-12-11T03:30:24.750Z",
+  "updatedAt": "2026-12-11T04:00:30.839Z",
   "updateGapMin": 30,
-  "topics": [
+  "topics": [],
+  "items": [
     {
-      "id": "83237b14b178",
-      "key": "922b0838bda1",
-      "firstAt": "2026-12-08T03:53:34.000Z",
-      "charas": [],
-      "members": [
-        {
-          "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
-          "url": "https://appmedia.jp/azurpromilia/80600566",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-11T03:19:55.000Z",
-          "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp"
-        },
-        {
-          "title": "【アズプロ】最強パーティ編成6選｜おすすめキボ・装備・アニマ",
-          "url": "https://www.gamsgo.com/ja/blog/azur-promilia-best-team",
-          "source": "GamsGo",
-          "publishedAt": "2026-12-08T03:53:34.000Z",
-          "image": ""
-        }
-      ],
-      "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
+      "id": "ac2e30c3470a",
+      "title": "「アズールレーン」より「カウペンス ミルキィケアVer.」が2028年2月に発売",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2163999.html",
+      "host": "hobby.watch.impress.co.jp",
+      "source": "hobby Watch",
       "summary": "",
-      "url": "https://appmedia.jp/azurpromilia/80600566",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
-      "leadSource": "AppMedia",
-      "publishedAt": "2026-12-11T03:19:55.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "guide"
-      ],
-      "keywords": [
-        "パーティ",
-        "最強",
-        "編成"
-      ],
-      "articles": [
-        {
-          "title": "【アズプロ】最強パーティ編成6選｜おすすめキボ・装備・アニマ",
-          "url": "https://www.gamsgo.com/ja/blog/azur-promilia-best-team",
-          "source": "GamsGo",
-          "publishedAt": "2026-12-08T03:53:34.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "9251af2b9ca1",
-      "key": "d08d864a443b",
-      "firstAt": "2026-12-08T03:33:00.000Z",
-      "charas": [
-        "shalle"
-      ],
-      "members": [
-        {
-          "title": "『アズールプロミリア』精霊王に仕える騎士の少女・シャルがグッドスマイルアーツ上海から1/7スケールフィギュア化！Amazonで予約受付中！",
-          "url": "https://hobby.dengeki.com/news/3259587/",
-          "source": "電撃ホビーウェブ",
-          "publishedAt": "2026-12-08T03:51:29.000Z",
-          "image": "https://hobby.dengeki.com/ss/hobby/2026/12/469b052e3131133723f1851142a51ec0_M6IXMvH0TFE8CJWJrmKoAUAs2k12GMKA_-ImpNxgcOJeDTCX-sTbBtdijMp6ZK3ti.jpg"
-        },
-        {
-          "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
-          "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-08T03:33:00.000Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00000015-imphbw-000-1-view.jpg?exp=10800"
-        }
-      ],
-      "title": "『アズールプロミリア』精霊王に仕える騎士の少女・シャルがグッドスマイルアーツ上海から1/7スケールフィギュア化！Amazonで予約受付中！",
-      "summary": "",
-      "url": "https://hobby.dengeki.com/news/3259587/",
-      "image": "https://hobby.dengeki.com/ss/hobby/2026/12/469b052e3131133723f1851142a51ec0_M6IXMvH0TFE8CJWJrmKoAUAs2k12GMKA_-ImpNxgcOJeDTCX-sTbBtdijMp6ZK3ti.jpg",
-      "leadSource": "電撃ホビーウェブ",
-      "publishedAt": "2026-12-08T03:51:29.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
+      "publishedAt": "2026-12-11T03:27:46.000Z",
+      "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2163/999/main.jpg",
+      "scope": "series",
       "categories": [
         "news"
       ],
-      "keywords": [
-        "シャル",
-        "スケールフィギュア",
-        "精霊王"
-      ],
-      "articles": [
-        {
-          "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
-          "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-08T03:33:00.000Z",
-          "isPR": false
-        }
-      ]
-    }
-  ],
-  "items": [
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "a063596a7c43",
       "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
@@ -152,6 +72,25 @@
       "isNew": false
     },
     {
+      "id": "241f7f54274b",
+      "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593489",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-11T03:05:58.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "lan-xiangzi"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "e2267f7e0c9b",
       "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80614489",
@@ -188,6 +127,25 @@
       "isNew": false
     },
     {
+      "id": "9436a2ad22cf",
+      "title": "【アズールプロミリア】アニスのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593510",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-11T01:31:00.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "anais"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "a9f65550716c",
       "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80549752",
@@ -218,6 +176,25 @@
         "guide"
       ],
       "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "60fded4d4d5b",
+      "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593501",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-11T01:05:47.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "terara"
+      ],
       "viaGoogle": false,
       "isNew": false
     },
@@ -520,25 +497,6 @@
       "isNew": false
     },
     {
-      "id": "241f7f54274b",
-      "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593489",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T19:15:57.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "lan-xiangzi"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "10a0df7ba3a0",
       "title": "【アズールプロミリア】ポンポンのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593492",
@@ -606,25 +564,6 @@
         "campaign"
       ],
       "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "9436a2ad22cf",
-      "title": "【アズールプロミリア】アニスのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593510",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T19:12:10.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "anais"
-      ],
       "viaGoogle": false,
       "isNew": false
     },
@@ -820,6 +759,23 @@
       "isNew": false
     },
     {
+      "id": "7747b2d15860",
+      "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80587429",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T17:34:07.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/132203_btlzn.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "cb20c5ab17b5",
       "title": "【アズールプロミリア】ノノのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593513",
@@ -828,6 +784,23 @@
       "summary": "",
       "publishedAt": "2026-12-10T17:30:44.000Z",
       "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "17baecec1404",
+      "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600710",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T17:29:47.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -854,21 +827,23 @@
       "isNew": false
     },
     {
-      "id": "17baecec1404",
-      "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600710",
+      "id": "2afa2e2eb16c",
+      "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593465",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-10T17:29:47.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
+      "publishedAt": "2026-12-10T17:15:04.000Z",
+      "image": "",
       "scope": "main",
       "categories": [
         "guide"
       ],
-      "charas": [],
+      "charas": [
+        "faridah"
+      ],
       "viaGoogle": false,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "ef9376768605",
@@ -921,25 +896,6 @@
       ],
       "charas": [
         "shalle"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "60fded4d4d5b",
-      "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593501",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T15:14:50.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "terara"
       ],
       "viaGoogle": false,
       "isNew": false
@@ -1031,24 +987,6 @@
       "isNew": false
     },
     {
-      "id": "c23ec1a8cc55",
-      "title": "アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!",
-      "url": "https://eeo.today/media/2026/12/09/419925/",
-      "host": "eeo.today",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-10T12:00:24.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/20261209_aburen_kokuchi.jpg",
-      "scope": "series",
-      "categories": [
-        "event",
-        "pv"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "3573b23df671",
       "title": "わしゃがなTVの最新動画では，「あみあみフィギュア大賞2026」を紹介。「NIKKE」や「アズールレーン」などの人気作品が続々登場",
       "url": "https://www.4gamer.net/games/991/G999106/20261210005/",
@@ -1117,6 +1055,24 @@
       "isNew": false
     },
     {
+      "id": "293a0f3dc540",
+      "title": "プレスリリース：アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!（PR TIMES）",
+      "url": "https://mainichi.jp/articles/20261210/pr2/00m/020/533000c",
+      "host": "mainichi.jp",
+      "source": "毎日新聞",
+      "summary": "",
+      "publishedAt": "2026-12-10T04:23:22.000Z",
+      "image": "",
+      "scope": "series",
+      "categories": [
+        "event",
+        "pv"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "59f9d32943f9",
       "title": "＜尊みを感じて桜井＞「顔だけボルチモアタイム」 「アズレン」レースクイーン衣装を着こなす 「すっげぇ」「最高」の声",
       "url": "https://news.yahoo.co.jp/articles/6154ba1a46a8722c89b723261fc4d6fd3d3b0d24",
@@ -1151,6 +1107,24 @@
       "isNew": false
     },
     {
+      "id": "c23ec1a8cc55",
+      "title": "アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!",
+      "url": "https://eeo.today/media/2026/12/09/419925/",
+      "host": "eeo.today",
+      "source": "eeo",
+      "summary": "",
+      "publishedAt": "2026-12-09T03:09:57.000Z",
+      "image": "https://eeo.today/media/wp-content/uploads/2026/12/20261209_aburen_kokuchi.jpg",
+      "scope": "series",
+      "categories": [
+        "event",
+        "pv"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "4ea6c012103f",
       "title": "零れ落ちそうな豊満バストに目を奪われる！『アズールレーン』ハウデン・リーウが1/7スケールフィギュア化！軽装Ver.もラインナップ！楽天ブックスで予約受付中！",
       "url": "https://hobby.dengeki.com/news/3260147/",
@@ -1164,61 +1138,6 @@
         "news"
       ],
       "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "922b0838bda1",
-      "title": "【アズプロ】最強パーティ編成6選｜おすすめキボ・装備・アニマ",
-      "url": "https://www.gamsgo.com/ja/blog/azur-promilia-best-team",
-      "host": "gamsgo.com",
-      "source": "GamsGo",
-      "summary": "",
-      "publishedAt": "2026-12-08T03:53:34.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "9251af2b9ca1",
-      "title": "『アズールプロミリア』精霊王に仕える騎士の少女・シャルがグッドスマイルアーツ上海から1/7スケールフィギュア化！Amazonで予約受付中！",
-      "url": "https://hobby.dengeki.com/news/3259587/",
-      "host": "hobby.dengeki.com",
-      "source": "電撃ホビーウェブ",
-      "summary": "",
-      "publishedAt": "2026-12-08T03:51:29.000Z",
-      "image": "https://hobby.dengeki.com/ss/hobby/2026/12/469b052e3131133723f1851142a51ec0_M6IXMvH0TFE8CJWJrmKoAUAs2k12GMKA_-ImpNxgcOJeDTCX-sTbBtdijMp6ZK3ti.jpg",
-      "scope": "main",
-      "categories": [
-        "news"
-      ],
-      "charas": [
-        "shalle"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "d08d864a443b",
-      "title": "「アズールプロミリア」より精霊王に仕える騎士の少女「シャル」が1/7スケールフィギュアで登場！2028年2月発売予定",
-      "url": "https://news.yahoo.co.jp/articles/ccd37312e016b55b77f4d124c9f2d08eb6dc7991",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-08T03:33:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00000015-imphbw-000-1-view.jpg?exp=10800",
-      "scope": "main",
-      "categories": [
-        "news"
-      ],
-      "charas": [
-        "shalle"
-      ],
       "viaGoogle": false,
       "isNew": false
     }
