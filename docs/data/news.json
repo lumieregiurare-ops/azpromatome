@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:00:18.146Z",
+  "updatedAt": "2026-12-11T03:30:24.750Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -12,7 +12,7 @@
           "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
           "url": "https://appmedia.jp/azurpromilia/80600566",
           "source": "AppMedia",
-          "publishedAt": "2026-12-11T00:20:13.000Z",
+          "publishedAt": "2026-12-11T03:19:55.000Z",
           "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp"
         },
         {
@@ -28,7 +28,7 @@
       "url": "https://appmedia.jp/azurpromilia/80600566",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
       "leadSource": "AppMedia",
-      "publishedAt": "2026-12-11T00:20:13.000Z",
+      "publishedAt": "2026-12-11T03:19:55.000Z",
       "sourceCount": 2,
       "articleCount": 2,
       "categories": [
@@ -101,13 +101,47 @@
   ],
   "items": [
     {
+      "id": "a063596a7c43",
+      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588704",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-11T03:19:55.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "83237b14b178",
+      "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600566",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-11T03:19:55.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "4432150f3e7e",
       "title": "【アズールプロミリア】装備一覧【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80616511",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-11T02:15:56.000Z",
+      "publishedAt": "2026-12-11T03:15:57.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
       "scope": "main",
       "categories": [
@@ -149,25 +183,6 @@
       ],
       "charas": [
         "abby"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "9436a2ad22cf",
-      "title": "【アズールプロミリア】アニスのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593510",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-11T01:31:00.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "anais"
       ],
       "viaGoogle": false,
       "isNew": false
@@ -277,31 +292,14 @@
       "isNew": false
     },
     {
-      "id": "83237b14b178",
-      "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600566",
+      "id": "c3404e51a7af",
+      "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80565070",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-11T00:20:13.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a063596a7c43",
-      "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588704",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-11T00:17:53.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+      "publishedAt": "2026-12-11T00:24:02.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -612,6 +610,25 @@
       "isNew": false
     },
     {
+      "id": "9436a2ad22cf",
+      "title": "【アズールプロミリア】アニスのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593510",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T19:12:10.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "anais"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "4ad1732b8b70",
       "title": "【アズールプロミリア】心得のおすすめと解放優先度【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80600875",
@@ -820,23 +837,6 @@
       "isNew": false
     },
     {
-      "id": "17baecec1404",
-      "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600710",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T17:29:47.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "baa8bb874d2c",
       "title": "【アズールプロミリア】デイリーの更新時間と解放条件【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80600914",
@@ -854,23 +854,21 @@
       "isNew": false
     },
     {
-      "id": "2afa2e2eb16c",
-      "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593465",
+      "id": "17baecec1404",
+      "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600710",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-10T17:15:04.000Z",
-      "image": "",
+      "publishedAt": "2026-12-10T17:29:47.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
       "scope": "main",
       "categories": [
         "guide"
       ],
-      "charas": [
-        "faridah"
-      ],
+      "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ef9376768605",
@@ -999,23 +997,6 @@
       "isNew": false
     },
     {
-      "id": "c3404e51a7af",
-      "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80565070",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T14:22:22.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "cd8d1595668e",
       "title": "【アズールプロミリア】モフリーネの出現場所とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80610340",
@@ -1044,6 +1025,24 @@
       "scope": "main",
       "categories": [
         "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "c23ec1a8cc55",
+      "title": "アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!",
+      "url": "https://eeo.today/media/2026/12/09/419925/",
+      "host": "eeo.today",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-10T12:00:24.000Z",
+      "image": "https://eeo.today/media/wp-content/uploads/2026/12/20261209_aburen_kokuchi.jpg",
+      "scope": "series",
+      "categories": [
+        "event",
+        "pv"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -1118,24 +1117,6 @@
       "isNew": false
     },
     {
-      "id": "293a0f3dc540",
-      "title": "プレスリリース：アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!（PR TIMES）",
-      "url": "https://mainichi.jp/articles/20261210/pr2/00m/020/533000c",
-      "host": "mainichi.jp",
-      "source": "毎日新聞",
-      "summary": "",
-      "publishedAt": "2026-12-10T04:23:22.000Z",
-      "image": "",
-      "scope": "series",
-      "categories": [
-        "event",
-        "pv"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "59f9d32943f9",
       "title": "＜尊みを感じて桜井＞「顔だけボルチモアタイム」 「アズレン」レースクイーン衣装を着こなす 「すっげぇ」「最高」の声",
       "url": "https://news.yahoo.co.jp/articles/6154ba1a46a8722c89b723261fc4d6fd3d3b0d24",
@@ -1164,24 +1145,6 @@
       "scope": "series",
       "categories": [
         "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "c23ec1a8cc55",
-      "title": "アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!",
-      "url": "https://eeo.today/media/2026/12/09/419925/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-09T03:09:57.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/20261209_aburen_kokuchi.jpg",
-      "scope": "series",
-      "categories": [
-        "event",
-        "pv"
       ],
       "charas": [],
       "viaGoogle": false,
