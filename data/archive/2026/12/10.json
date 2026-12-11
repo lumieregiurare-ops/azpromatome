@@ -883,21 +883,6 @@
   "charas": []
  },
  {
-  "id": "2845a76ada38",
-  "title": "アズールレーン「レースクイーン」描き下ろしグッズ 3月一般発売!",
-  "url": "https://collabo-cafe.com/events/collabo/azurlane-racequeen-armabianca-anime-store-goods2026/",
-  "host": "collabo-cafe.com",
-  "source": "コラボカフェ",
-  "summary": "",
-  "publishedAt": "2026-12-10T07:13:17.000Z",
-  "image": "https://collabo-cafe.com/wp-content/uploads/HXh65gDbIAAv7c8.jpg",
-  "scope": "series",
-  "categories": [
-   "event"
-  ],
-  "charas": []
- },
- {
   "id": "1ef47203dadb",
   "title": "【アズールプロミリア】キャベッコの出現場所とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80624620",
@@ -909,6 +894,21 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "2845a76ada38",
+  "title": "アズールレーン「レースクイーン」描き下ろしグッズ 3月一般発売!",
+  "url": "https://collabo-cafe.com/events/collabo/azurlane-racequeen-armabianca-anime-store-goods2026/",
+  "host": "collabo-cafe.com",
+  "source": "コラボカフェ",
+  "summary": "",
+  "publishedAt": "2026-12-10T07:00:39.000Z",
+  "image": "https://collabo-cafe.com/wp-content/uploads/HXh65gDbIAAv7c8.jpg",
+  "scope": "series",
+  "categories": [
+   "event"
   ],
   "charas": []
  },
