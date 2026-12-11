@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-11T04:30:22.602Z",
+  "updatedAt": "2026-12-11T05:00:24.644Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
+    {
+      "id": "d72978646a4e",
+      "title": "【アズールプロミリア】料理のおすすめと作り方【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80619340",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-11T04:45:57.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/151023_2zcot.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "4432150f3e7e",
       "title": "【アズールプロミリア】装備一覧【アズプロ】",
@@ -10,7 +27,7 @@
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-11T04:16:00.000Z",
+      "publishedAt": "2026-12-11T04:35:35.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
       "scope": "main",
       "categories": [
@@ -88,7 +105,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ac2e30c3470a",
@@ -161,21 +178,36 @@
       "isNew": false
     },
     {
-      "id": "241f7f54274b",
-      "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593489",
+      "id": "c49d58ede170",
+      "title": "【アズールプロミリア】探索度の上げ方とコツ｜飛行許可の解放条件【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588725",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-11T03:05:58.000Z",
-      "image": "",
+      "publishedAt": "2026-12-11T03:14:05.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/151927_exvia.webp",
       "scope": "main",
       "categories": [
         "guide"
       ],
-      "charas": [
-        "lan-xiangzi"
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "d6f556383f18",
+      "title": "【アズールプロミリア】ナイトフォールの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80605969",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-11T03:10:54.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/192234_wb6x7.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
       ],
+      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -322,23 +354,6 @@
       "isNew": false
     },
     {
-      "id": "af557e0ef34c",
-      "title": "【アズールプロミリア】待ちきれなくての評価とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80604169",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T23:26:57.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "8af59a39ef4d",
       "title": "【アズールプロミリア】ペイペイのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593486",
@@ -414,7 +429,7 @@
     },
     {
       "id": "bc235f801460",
-      "title": "【コスプレ】チャイナドレスの深いスリットから覗く美脚が眩しい！『アズレン』建武の美女レイヤーが艶っぽい脇見せポーズで魅了する【写真8枚】",
+      "title": "【コスプレ】チャイナドレスの深いスリットから覗く美脚が眩しい！『アズレン』建武の美女レイヤーが艶っぽい脇見せポーズで魅了する【写真8枚】（インサイド）",
       "url": "https://www.inside-games.jp/article/2026/12/11/192454.html",
       "host": "inside-games.jp",
       "source": "インサイド",
@@ -428,6 +443,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "f19dd4e2458c",
+      "title": "【アズールプロミリア】焔境の霊の評価とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80605585",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T21:52:56.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "fd0deb10ecd4",
@@ -533,6 +565,25 @@
       "isNew": false
     },
     {
+      "id": "241f7f54274b",
+      "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593489",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-10T19:15:57.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "lan-xiangzi"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "9d8c53b05c33",
       "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80588560",
@@ -631,23 +682,6 @@
       "categories": [
         "guide",
         "gacha"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "d6f556383f18",
-      "title": "【アズールプロミリア】ナイトフォールの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80605969",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-10T18:20:55.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/192234_wb6x7.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -810,14 +844,14 @@
       "isNew": false
     },
     {
-      "id": "17baecec1404",
-      "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600710",
+      "id": "baa8bb874d2c",
+      "title": "【アズールプロミリア】デイリーの更新時間と解放条件【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600914",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
       "publishedAt": "2026-12-10T17:29:47.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/113704_03hm9.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -827,14 +861,14 @@
       "isNew": false
     },
     {
-      "id": "baa8bb874d2c",
-      "title": "【アズールプロミリア】デイリーの更新時間と解放条件【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600914",
+      "id": "17baecec1404",
+      "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600710",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
       "publishedAt": "2026-12-10T17:29:47.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/113704_03hm9.webp",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -985,6 +1019,24 @@
       "isNew": false
     },
     {
+      "id": "c23ec1a8cc55",
+      "title": "アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!",
+      "url": "https://eeo.today/media/2026/12/09/419925/",
+      "host": "eeo.today",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-10T12:00:24.000Z",
+      "image": "https://eeo.today/media/wp-content/uploads/2026/12/20261209_aburen_kokuchi.jpg",
+      "scope": "series",
+      "categories": [
+        "event",
+        "pv"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "3573b23df671",
       "title": "わしゃがなTVの最新動画では，「あみあみフィギュア大賞2026」を紹介。「NIKKE」や「アズールレーン」などの人気作品が続々登場",
       "url": "https://www.4gamer.net/games/991/G999106/20261210005/",
@@ -1025,7 +1077,7 @@
       "host": "collabo-cafe.com",
       "source": "コラボカフェ",
       "summary": "",
-      "publishedAt": "2026-12-10T07:33:20.000Z",
+      "publishedAt": "2026-12-10T07:00:39.000Z",
       "image": "https://collabo-cafe.com/wp-content/uploads/4570264677936_2.jpg",
       "scope": "series",
       "categories": [
@@ -1047,24 +1099,6 @@
       "scope": "series",
       "categories": [
         "event"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "293a0f3dc540",
-      "title": "プレスリリース：アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!（PR TIMES）",
-      "url": "https://mainichi.jp/articles/20261210/pr2/00m/020/533000c",
-      "host": "mainichi.jp",
-      "source": "毎日新聞",
-      "summary": "",
-      "publishedAt": "2026-12-10T04:23:22.000Z",
-      "image": "",
-      "scope": "series",
-      "categories": [
-        "event",
-        "pv"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -1099,24 +1133,6 @@
       "scope": "series",
       "categories": [
         "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "c23ec1a8cc55",
-      "title": "アニメ『アズールレーン びそくぜんしんっ！にっ！！』新作グッズが登場！ ジャベリン、綾波、ラフィー、ニーミが“魔法少女”に変身!!",
-      "url": "https://eeo.today/media/2026/12/09/419925/",
-      "host": "eeo.today",
-      "source": "eeo",
-      "summary": "",
-      "publishedAt": "2026-12-09T03:09:57.000Z",
-      "image": "https://eeo.today/media/wp-content/uploads/2026/12/20261209_aburen_kokuchi.jpg",
-      "scope": "series",
-      "categories": [
-        "event",
-        "pv"
       ],
       "charas": [],
       "viaGoogle": false,
