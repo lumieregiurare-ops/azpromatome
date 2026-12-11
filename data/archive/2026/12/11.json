@@ -1,5 +1,52 @@
 [
  {
+  "id": "7ffc8a734b95",
+  "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80572825",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T14:05:26.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "2afa2e2eb16c",
+  "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593465",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T14:03:26.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "faridah"
+  ]
+ },
+ {
+  "id": "4432150f3e7e",
+  "title": "【アズールプロミリア】装備一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80616511",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T14:01:20.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "60230435e42e",
   "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80604199",
@@ -252,21 +299,6 @@
   ]
  },
  {
-  "id": "4432150f3e7e",
-  "title": "【アズールプロミリア】装備一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80616511",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T13:03:09.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "a133edf3ba97",
   "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593462",
@@ -275,6 +307,21 @@
   "summary": "",
   "publishedAt": "2026-12-11T12:57:05.000Z",
   "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "466075cf0e62",
+  "title": "【アズールプロミリア】霊の呼び声の評価とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604139",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T12:53:06.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -449,6 +496,21 @@
   "charas": []
  },
  {
+  "id": "6414cbefa3a1",
+  "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600764",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T12:00:51.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "c3404e51a7af",
   "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80565070",
@@ -589,38 +651,6 @@
   ]
  },
  {
-  "id": "2afa2e2eb16c",
-  "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593465",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T11:02:39.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "faridah"
-  ]
- },
- {
-  "id": "7ffc8a734b95",
-  "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80572825",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T11:02:36.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "241f7f54274b",
   "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593489",
@@ -688,7 +718,7 @@
   "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
   "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
   "host": "news.yahoo.co.jp",
-  "source": "ｄメニューニュース",
+  "source": "インサイド",
   "summary": "",
   "publishedAt": "2026-12-11T09:50:03.000Z",
   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800",
@@ -1033,21 +1063,6 @@
   "charas": [
    "anais"
   ]
- },
- {
-  "id": "6414cbefa3a1",
-  "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600764",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T05:34:11.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "8e925b38174b",
