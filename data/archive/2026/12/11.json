@@ -1,5 +1,21 @@
 [
  {
+  "id": "e4034b18442b",
+  "title": "アニメ「アズレン びそくぜんしんっ！にっ！！」ジャベリン、綾波、ラフィー、ニーミが魔法少女に変身！描き下ろしイラストを使用した新作グッズが可愛い（インサイド）",
+  "url": "https://news.yahoo.co.jp/articles/7b11a21aa93155fbb6c52009abfb8640b9f682ab",
+  "host": "news.yahoo.co.jp",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-11T08:30:03.000Z",
+  "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000063-isd-000-1-view.jpg?exp=10800",
+  "scope": "series",
+  "categories": [
+   "event",
+   "pv"
+  ],
+  "charas": []
+ },
+ {
   "id": "4432150f3e7e",
   "title": "【アズールプロミリア】装備一覧【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80616511",
@@ -8,6 +24,21 @@
   "summary": "",
   "publishedAt": "2026-12-11T08:09:22.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "9ddf5adf2ae3",
+  "title": "【アズールプロミリア】戦闘不能になるとどうなる？蘇生方法まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80601337",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T07:49:03.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/144707_zw5ud.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -56,6 +87,38 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "8af59a39ef4d",
+  "title": "【アズールプロミリア】ペイペイのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593486",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T07:10:19.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "pei-pei"
+  ]
+ },
+ {
+  "id": "2783744d9016",
+  "title": "ファンタジーワールドRPG『アズールプロミリア』より、「シンフォーリア」がフィギュアで登場。あみあみにて予約受付中。",
+  "url": "https://prtimes.jp/main/html/rd/p/000004054.000025615.html",
+  "host": "prtimes.jp",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-11T07:10:02.000Z",
+  "image": "https://prcdn.freetls.fastly.net/release_image/25615/4054/25615-4054-fb6a46d5366dd8347a0332e1a7f17b4b-534x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "scope": "main",
+  "categories": [
+   "news"
   ],
   "charas": []
  },
@@ -708,23 +771,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "8af59a39ef4d",
-  "title": "【アズールプロミリア】ペイペイのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593486",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T23:28:38.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "pei-pei"
-  ]
  },
  {
   "id": "af557e0ef34c",
