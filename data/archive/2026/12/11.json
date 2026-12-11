@@ -1,5 +1,20 @@
 [
  {
+  "id": "67171f0ad084",
+  "title": "【アズールプロミリア】暗星花の評価とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80605588",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T11:18:36.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "4432150f3e7e",
   "title": "【アズールプロミリア】装備一覧【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80616511",
@@ -15,6 +30,23 @@
   "charas": []
  },
  {
+  "id": "241f7f54274b",
+  "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593489",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T11:01:46.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "lan-xiangzi"
+  ]
+ },
+ {
   "id": "9ef951f151d3",
   "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80635372",
@@ -23,6 +55,21 @@
   "summary": "",
   "publishedAt": "2026-12-11T10:42:25.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "f6706daf399a",
+  "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593468",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T10:38:25.000Z",
+  "image": "",
   "scope": "main",
   "categories": [
    "guide"
@@ -113,7 +160,7 @@
   "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
   "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
   "host": "news.yahoo.co.jp",
-  "source": "Yahoo!ニュース",
+  "source": "Excite エキサイト",
   "summary": "",
   "publishedAt": "2026-12-11T09:50:03.000Z",
   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800",
@@ -135,6 +182,22 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "81f0a7d8146a",
+  "title": "【アズールプロミリア】事前登録のやり方と報酬【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80549323",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T09:29:42.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123400_voiyb.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "campaign"
   ],
   "charas": []
  },
@@ -291,23 +354,6 @@
   "charas": []
  },
  {
-  "id": "241f7f54274b",
-  "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593489",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T08:45:34.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "lan-xiangzi"
-  ]
- },
- {
   "id": "baa8bb874d2c",
   "title": "【アズールプロミリア】デイリーの更新時間と解放条件【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80600914",
@@ -327,7 +373,7 @@
   "title": "アニメ「アズレン びそくぜんしんっ！にっ！！」ジャベリン、綾波、ラフィー、ニーミが魔法少女に変身！描き下ろしイラストを使用した新作グッズが可愛い（インサイド）",
   "url": "https://news.yahoo.co.jp/articles/7b11a21aa93155fbb6c52009abfb8640b9f682ab",
   "host": "news.yahoo.co.jp",
-  "source": "Yahoo!ニュース",
+  "source": "Excite エキサイト",
   "summary": "",
   "publishedAt": "2026-12-11T08:30:03.000Z",
   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000063-isd-000-1-view.jpg?exp=10800",
@@ -818,21 +864,6 @@
   "charas": []
  },
  {
-  "id": "f6706daf399a",
-  "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593468",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T03:36:30.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "ac2e30c3470a",
   "title": "「アズールレーン」より「カウペンス ミルキィケアVer.」が2028年2月に発売",
   "url": "https://hobby.watch.impress.co.jp/docs/news/2163999.html",
@@ -1092,22 +1123,6 @@
   "scope": "main",
   "categories": [
    "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "81f0a7d8146a",
-  "title": "【アズールプロミリア】事前登録のやり方と報酬【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80549323",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T19:12:10.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123400_voiyb.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "campaign"
   ],
   "charas": []
  },
