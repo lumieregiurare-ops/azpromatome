@@ -1,5 +1,52 @@
 [
  {
+  "id": "5983869cfecd",
+  "title": "【アズールプロミリア】メイプルのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593516",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T17:58:23.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "maple"
+  ]
+ },
+ {
+  "id": "4432150f3e7e",
+  "title": "【アズールプロミリア】装備一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80616511",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T17:54:22.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "e2267f7e0c9b",
+  "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80614489",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T17:52:23.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "226b94e8ba34",
   "title": "APEX『アズールプロミリア シンフォーリア 1/7スケール 完成品フィギュア』｜弓を引く躍動感を立体化",
   "url": "https://dtimes.jp/post-1498558/",
@@ -62,21 +109,6 @@
   "charas": []
  },
  {
-  "id": "4432150f3e7e",
-  "title": "【アズールプロミリア】装備一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80616511",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T16:56:10.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "bd205c2768a4",
   "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80553628",
@@ -116,6 +148,38 @@
   "summary": "",
   "publishedAt": "2026-12-11T16:42:08.000Z",
   "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "9436a2ad22cf",
+  "title": "【アズールプロミリア】アニスのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593510",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T16:38:27.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "anais"
+  ]
+ },
+ {
+  "id": "65e1c6c27108",
+  "title": "【アズールプロミリア】落雷の判決の効果と入手方法【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80616217",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T16:38:15.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -266,6 +330,22 @@
   "charas": [
    "tushan-xiaoyu"
   ]
+ },
+ {
+  "id": "cfab3c93d9d6",
+  "title": "【アズールプロミリア】キボキャンプ大作戦の進め方と報酬【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80550070",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T15:59:56.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/114711_8pjc4.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "campaign"
+  ],
+  "charas": []
  },
  {
   "id": "a133edf3ba97",
