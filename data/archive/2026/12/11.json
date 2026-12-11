@@ -1,5 +1,20 @@
 [
  {
+  "id": "d2d7bac68ad8",
+  "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
+  "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
+  "host": "news.yahoo.co.jp",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-11T09:50:03.000Z",
+  "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800",
+  "scope": "main",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
   "id": "83237b14b178",
   "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80600566",
@@ -45,6 +60,21 @@
   "charas": []
  },
  {
+  "id": "ea90897c1f8f",
+  "title": "【アズールプロミリア】御三家キボはどれがおすすめ？｜最初の3匹【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587528",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T09:08:11.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/103508_671fi.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "4432150f3e7e",
   "title": "【アズールプロミリア】装備一覧【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80616511",
@@ -53,6 +83,21 @@
   "summary": "",
   "publishedAt": "2026-12-11T09:07:34.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "baa8bb874d2c",
+  "title": "【アズールプロミリア】デイリーの更新時間と解放条件【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600914",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T08:41:36.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/113704_03hm9.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -164,6 +209,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "e9437927b3c1",
+  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593459",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T07:13:45.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "metsa"
+  ]
  },
  {
   "id": "8af59a39ef4d",
@@ -1096,21 +1158,6 @@
   "charas": []
  },
  {
-  "id": "baa8bb874d2c",
-  "title": "【アズールプロミリア】デイリーの更新時間と解放条件【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600914",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T17:29:47.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/113704_03hm9.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "17baecec1404",
   "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80600710",
@@ -1141,23 +1188,6 @@
   "charas": []
  },
  {
-  "id": "e9437927b3c1",
-  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593459",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T16:39:00.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "metsa"
-  ]
- },
- {
   "id": "899a3449c405",
   "title": "【アズールプロミリア】禁呪の評価とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80605537",
@@ -1185,21 +1215,6 @@
   "categories": [
    "event",
    "pv"
-  ],
-  "charas": []
- },
- {
-  "id": "ea90897c1f8f",
-  "title": "【アズールプロミリア】御三家キボはどれがおすすめ？｜最初の3匹【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587528",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-10T15:11:58.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/103508_671fi.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  },
