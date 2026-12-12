@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-12T05:30:21.107Z",
+  "updatedAt": "2026-12-12T06:00:26.666Z",
   "updateGapMin": 30,
   "topics": [
     {
-      "id": "a018aef912c8",
+      "id": "d2d7bac68ad8",
       "key": "2783744d9016",
       "firstAt": "2026-12-11T07:10:02.000Z",
       "charas": [],
       "members": [
         {
-          "title": "弓を引く躍動感を立体化！APEX『アズールプロミリア シンフォーリア 1/7スケール 完成品フィギュア』",
-          "url": "https://dtimes.jp/post-1498558/",
-          "source": "ライブドアニュース",
-          "publishedAt": "2026-12-11T17:15:26.000Z",
-          "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-4d4ebfe2e4f8f1e758bdc116b6d144f2-20261211-1294bb.jpg"
+          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
+          "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
+          "source": "ｄメニューニュース",
+          "publishedAt": "2026-12-11T09:50:03.000Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800"
         },
         {
           "title": "ファンタジーワールドRPG『アズールプロミリア』より、「シンフォーリア」がフィギュアで登場。あみあみにて予約受付中。",
@@ -23,12 +23,12 @@
           "image": "https://prcdn.freetls.fastly.net/release_image/25615/4054/25615-4054-fb6a46d5366dd8347a0332e1a7f17b4b-534x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
         }
       ],
-      "title": "弓を引く躍動感を立体化！APEX『アズールプロミリア シンフォーリア 1/7スケール 完成品フィギュア』",
+      "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
       "summary": "",
-      "url": "https://dtimes.jp/post-1498558/",
-      "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-4d4ebfe2e4f8f1e758bdc116b6d144f2-20261211-1294bb.jpg",
-      "leadSource": "ライブドアニュース",
-      "publishedAt": "2026-12-11T17:15:26.000Z",
+      "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800",
+      "leadSource": "ｄメニューニュース",
+      "publishedAt": "2026-12-11T09:50:03.000Z",
       "sourceCount": 2,
       "articleCount": 2,
       "categories": [
@@ -50,6 +50,23 @@
     }
   ],
   "items": [
+    {
+      "id": "4432150f3e7e",
+      "title": "【アズールプロミリア】装備一覧【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80616511",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-12T05:34:18.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "e9437927b3c1",
       "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
@@ -85,7 +102,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9ef951f151d3",
@@ -156,23 +173,6 @@
       "charas": [
         "abby"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "4432150f3e7e",
-      "title": "【アズールプロミリア】装備一覧【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80616511",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-12T04:36:09.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -312,7 +312,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0edb2f77d067",
@@ -347,6 +347,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "90fb8ffcd008",
+      "title": "【アズールプロミリア】グルマンクの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80624806",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-12T03:49:05.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "6015d5e34d2c",
@@ -434,6 +451,23 @@
       "charas": [
         "faridah"
       ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "fd0deb10ecd4",
+      "title": "【アズールプロミリア】水上キボのおすすめ｜水上最速【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80587459",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-12T02:48:20.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140115_1bzch.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -577,23 +611,6 @@
       "isNew": false
     },
     {
-      "id": "57882edc867d",
-      "title": "【アズールプロミリア】フラーメの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80624836",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-12T01:01:11.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "096f17ad828f",
       "title": "“パルワライク”が次の流行？ 新作RPG『アズールプロミリア』が導入したモンスターテイミング要素を見て（リアルサウンド）",
       "url": "https://realsound.jp/tech/2026/12/post-2611171.html",
@@ -611,23 +628,6 @@
       "isNew": false
     },
     {
-      "id": "03f72b0ff170",
-      "title": "【アズールプロミリア】ブレイオスの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80624842",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-12T00:59:14.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "3ba7c2d815ce",
       "title": "【アズールプロミリア】小黒小白の出現場所とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80624980",
@@ -635,40 +635,6 @@
       "source": "AppMedia",
       "summary": "",
       "publishedAt": "2026-12-12T00:59:13.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "31f72482a5bf",
-      "title": "【アズールプロミリア】ピョンルーの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80624947",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-12T00:59:10.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
-      "id": "2812ee548986",
-      "title": "【アズールプロミリア】レイニィの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80624686",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-12T00:59:10.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
       "scope": "main",
       "categories": [
@@ -781,6 +747,25 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "241f7f54274b",
+      "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593489",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-11T21:55:52.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "lan-xiangzi"
+      ],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "d2b7d3edb26c",
@@ -938,59 +923,6 @@
       ],
       "charas": [
         "pei-pei"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a018aef912c8",
-      "title": "弓を引く躍動感を立体化！APEX『アズールプロミリア シンフォーリア 1/7スケール 完成品フィギュア』",
-      "url": "https://dtimes.jp/post-1498558/",
-      "host": "dtimes.jp",
-      "source": "ライブドアニュース",
-      "summary": "",
-      "publishedAt": "2026-12-11T17:15:26.000Z",
-      "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-4d4ebfe2e4f8f1e758bdc116b6d144f2-20261211-1294bb.jpg",
-      "scope": "main",
-      "categories": [
-        "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
-      "id": "fd0deb10ecd4",
-      "title": "【アズールプロミリア】水上キボのおすすめ｜水上最速【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80587459",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-11T17:01:52.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140115_1bzch.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "9436a2ad22cf",
-      "title": "【アズールプロミリア】アニスのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593510",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-11T16:38:27.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "anais"
       ],
       "viaGoogle": false,
       "isNew": false

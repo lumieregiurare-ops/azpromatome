@@ -1,5 +1,20 @@
 [
  {
+  "id": "4432150f3e7e",
+  "title": "【アズールプロミリア】装備一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80616511",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T05:34:18.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "e9437927b3c1",
   "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593459",
@@ -95,21 +110,6 @@
   "charas": [
    "abby"
   ]
- },
- {
-  "id": "4432150f3e7e",
-  "title": "【アズールプロミリア】装備一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80616511",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T04:36:09.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "4b5a5a62eaf5",
@@ -356,6 +356,21 @@
   "charas": [
    "faridah"
   ]
+ },
+ {
+  "id": "fd0deb10ecd4",
+  "title": "【アズールプロミリア】水上キボのおすすめ｜水上最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587459",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T02:48:20.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140115_1bzch.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
  },
  {
   "id": "60fded4d4d5b",
@@ -1072,21 +1087,6 @@
   "summary": "",
   "publishedAt": "2026-12-11T17:08:17.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "fd0deb10ecd4",
-  "title": "【アズールプロミリア】水上キボのおすすめ｜水上最速【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587459",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T17:01:52.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140115_1bzch.webp",
   "scope": "main",
   "categories": [
    "guide"
