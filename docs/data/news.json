@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:00:26.666Z",
+  "updatedAt": "2026-12-12T06:30:22.517Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -50,6 +50,23 @@
     }
   ],
   "items": [
+    {
+      "id": "e2267f7e0c9b",
+      "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80614489",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-12T06:08:28.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "4432150f3e7e",
       "title": "【アズールプロミリア】装備一覧【アズプロ】",
@@ -137,6 +154,25 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "9436a2ad22cf",
+      "title": "【アズールプロミリア】アニスのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593510",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-12T04:48:29.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "anais"
+      ],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "be826a67cf1d",
@@ -363,7 +399,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6015d5e34d2c",
@@ -749,25 +785,6 @@
       "isNew": false
     },
     {
-      "id": "241f7f54274b",
-      "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593489",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-11T21:55:52.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "lan-xiangzi"
-      ],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
       "id": "d2b7d3edb26c",
       "title": "【アズールプロミリア】装備の厳選と強化・継承のやり方【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80588689",
@@ -924,24 +941,6 @@
       "charas": [
         "pei-pei"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "cfab3c93d9d6",
-      "title": "【アズールプロミリア】キボキャンプ大作戦の進め方と報酬【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80550070",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-11T15:59:56.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/114711_8pjc4.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "campaign"
-      ],
-      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
