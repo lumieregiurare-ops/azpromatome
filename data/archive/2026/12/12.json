@@ -267,6 +267,21 @@
   "charas": []
  },
  {
+  "id": "4fabdb8bb959",
+  "title": "【アズールプロミリア】課金おすすめとパック一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80559463",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T13:06:54.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/163045_4b6ue.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "03289dac406a",
   "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80576362",
@@ -275,6 +290,36 @@
   "summary": "",
   "publishedAt": "2026-12-12T13:06:53.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/214453_bf85s.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "dae90c38439a",
+  "title": "【アズールプロミリア】リリースはいつ？【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80549977",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T13:06:52.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123626_5vzqn.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "7747b2d15860",
+  "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587429",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T13:06:52.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/132203_btlzn.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -327,6 +372,23 @@
   "charas": []
  },
  {
+  "id": "10a0df7ba3a0",
+  "title": "【アズールプロミリア】ポンポンのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593492",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T13:00:46.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "pengpeng"
+  ]
+ },
+ {
   "id": "8c0acc57ce27",
   "title": "【アズールプロミリア】シンフォーリアのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593498",
@@ -338,6 +400,22 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "a82b9f942448",
+  "title": "【アズールプロミリア】ガチャスケジュール一覧とおすすめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80590888",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T12:54:45.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/124924_0s1la.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
   ],
   "charas": []
  },
@@ -682,22 +760,6 @@
   "charas": []
  },
  {
-  "id": "a82b9f942448",
-  "title": "【アズールプロミリア】ガチャスケジュール一覧とおすすめ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80590888",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T09:28:44.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/124924_0s1la.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
-  ],
-  "charas": []
- },
- {
   "id": "5255df817214",
   "title": "【アズールプロミリア】エネルギー補給の評価とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80604145",
@@ -743,21 +805,6 @@
   "charas": [
    "lan-xiangzi"
   ]
- },
- {
-  "id": "dae90c38439a",
-  "title": "【アズールプロミリア】リリースはいつ？【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80549977",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T08:53:39.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123626_5vzqn.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "cfc9754fe797",
@@ -939,23 +986,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "10a0df7ba3a0",
-  "title": "【アズールプロミリア】ポンポンのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593492",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T06:14:47.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "pengpeng"
-  ]
  },
  {
   "id": "baa8bb874d2c",
