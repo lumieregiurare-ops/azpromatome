@@ -1,5 +1,35 @@
 [
  {
+  "id": "4432150f3e7e",
+  "title": "【アズールプロミリア】装備一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80616511",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T11:24:25.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "9ef951f151d3",
+  "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80635372",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T11:09:33.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "f6706daf399a",
   "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593468",
@@ -124,21 +154,6 @@
   "charas": []
  },
  {
-  "id": "4432150f3e7e",
-  "title": "【アズールプロミリア】装備一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80616511",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T10:25:21.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "8e2916c2e7c0",
   "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593519",
@@ -248,6 +263,21 @@
   ]
  },
  {
+  "id": "c49d58ede170",
+  "title": "【アズールプロミリア】探索度の上げ方とコツ｜飛行許可の解放条件【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588725",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T09:44:07.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/151927_exvia.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "a063596a7c43",
   "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588704",
@@ -320,6 +350,51 @@
   "categories": [
    "guide",
    "gacha"
+  ],
+  "charas": []
+ },
+ {
+  "id": "8c0acc57ce27",
+  "title": "【アズールプロミリア】シンフォーリアのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593498",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T09:18:12.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "5255df817214",
+  "title": "【アズールプロミリア】エネルギー補給の評価とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604145",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T09:00:16.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "e88cbf30d8a9",
+  "title": "【アズールプロミリア】ハルシィの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80625133",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T08:56:47.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
   ],
   "charas": []
  },
@@ -403,21 +478,6 @@
   "charas": []
  },
  {
-  "id": "9ef951f151d3",
-  "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80635372",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T08:32:46.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "c3404e51a7af",
   "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80565070",
@@ -426,21 +486,6 @@
   "summary": "",
   "publishedAt": "2026-12-12T08:25:49.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "8c0acc57ce27",
-  "title": "【アズールプロミリア】シンフォーリアのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593498",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T08:22:03.000Z",
-  "image": "",
   "scope": "main",
   "categories": [
    "guide"
@@ -508,6 +553,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "e9437927b3c1",
+  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593459",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T08:02:50.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "metsa"
+  ]
  },
  {
   "id": "567cecee2efe",
@@ -771,23 +833,6 @@
   "charas": []
  },
  {
-  "id": "e9437927b3c1",
-  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593459",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T05:08:19.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "metsa"
-  ]
- },
- {
   "id": "a33027288290",
   "title": "ジャベリン、綾波、ラフィー、ニーミが魔法少女に変身！アニメ「アズールレーン びそくぜんしんっ！にっ！！」新作グッズがeeo Store onlineに登場",
   "url": "https://www.gamer.ne.jp/news/202612120015/",
@@ -921,21 +966,6 @@
   "summary": "",
   "publishedAt": "2026-12-12T01:52:16.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/103508_671fi.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "e88cbf30d8a9",
-  "title": "【アズールプロミリア】ハルシィの出現場所とスキル【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80625133",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T01:45:26.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -1379,21 +1409,6 @@
   "categories": [
    "guide",
    "campaign"
-  ],
-  "charas": []
- },
- {
-  "id": "c49d58ede170",
-  "title": "【アズールプロミリア】探索度の上げ方とコツ｜飛行許可の解放条件【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588725",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T15:56:00.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/151927_exvia.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  }
