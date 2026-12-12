@@ -1,5 +1,67 @@
 [
  {
+  "id": "4432150f3e7e",
+  "title": "【アズールプロミリア】装備一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80616511",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T16:15:46.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "8e2916c2e7c0",
+  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593519",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T16:11:44.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "tushan-xiaoyu"
+  ]
+ },
+ {
+  "id": "0edb2f77d067",
+  "title": "【アズールプロミリア】農園のキボおすすめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80636353",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T16:03:40.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185051_hboe3.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "60230435e42e",
+  "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604199",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T16:01:39.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "5e6acfb019c6",
   "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587471",
@@ -155,6 +217,21 @@
   "charas": []
  },
  {
+  "id": "d6f556383f18",
+  "title": "【アズールプロミリア】ナイトフォールの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80605969",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T15:23:30.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/192234_wb6x7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "e2267f7e0c9b",
   "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80614489",
@@ -170,14 +247,14 @@
   "charas": []
  },
  {
-  "id": "4432150f3e7e",
-  "title": "【アズールプロミリア】装備一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80616511",
+  "id": "daf0536255a6",
+  "title": "【アズールプロミリア】カタルのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593507",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-12T15:17:27.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "publishedAt": "2026-12-12T15:19:00.000Z",
+  "image": "",
   "scope": "main",
   "categories": [
    "guide"
