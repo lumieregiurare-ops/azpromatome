@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:00:20.321Z",
+  "updatedAt": "2026-12-12T00:30:23.942Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -68,6 +68,23 @@
       "isNew": false
     },
     {
+      "id": "daf0536255a6",
+      "title": "【アズールプロミリア】カタルのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593507",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-11T22:46:54.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "be826a67cf1d",
       "title": "【アズールプロミリア】シャルのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593471",
@@ -95,6 +112,23 @@
       "summary": "",
       "publishedAt": "2026-12-11T22:35:23.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "c3404e51a7af",
+      "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80565070",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-11T22:34:02.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -157,23 +191,6 @@
       "isNew": false
     },
     {
-      "id": "8c0acc57ce27",
-      "title": "【アズールプロミリア】シンフォーリアのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593498",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-11T22:15:22.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
       "id": "a133edf3ba97",
       "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593462",
@@ -224,7 +241,7 @@
         "lan-xiangzi"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "717adcd9d978",
@@ -242,6 +259,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "4748550de458",
+      "title": "【アズールプロミリア】乾坤の評価とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80605552",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-11T21:43:12.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "6015d5e34d2c",
@@ -294,7 +328,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "10a0df7ba3a0",
@@ -844,23 +878,6 @@
       "isNew": false
     },
     {
-      "id": "9d8c53b05c33",
-      "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588560",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-11T13:45:15.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "7ffd9fbac85e",
       "title": "むっちむちの着こなし！『アズレン』年末年始で「バニーガール衣装」ラッシュ―人気キャラ「セントルイス」の改造実装や新規UR艦船も【生放送まとめ】（インサイド）",
       "url": "https://news.yahoo.co.jp/articles/c26dca608a07ce9a0d621d717dd8e1bf67615a27?source=rss",
@@ -941,23 +958,6 @@
       "summary": "",
       "publishedAt": "2026-12-11T13:31:33.000Z",
       "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "c3404e51a7af",
-      "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80565070",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-11T11:59:58.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
       "scope": "main",
       "categories": [
         "guide"
