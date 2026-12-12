@@ -6,7 +6,7 @@
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
-  "publishedAt": "2026-12-11T22:45:23.000Z",
+  "publishedAt": "2026-12-11T23:43:35.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
   "scope": "main",
   "categories": [
@@ -86,6 +86,21 @@
   "source": "AppMedia",
   "summary": "",
   "publishedAt": "2026-12-11T22:19:24.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "8c0acc57ce27",
+  "title": "【アズールプロミリア】シンフォーリアのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593498",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T22:15:22.000Z",
   "image": "",
   "scope": "main",
   "categories": [
@@ -196,6 +211,21 @@
   "summary": "",
   "publishedAt": "2026-12-11T21:31:13.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "4b3dc36ed6ee",
+  "title": "【アズールプロミリア】星の意志の評価とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80605522",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T21:02:27.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -386,6 +416,21 @@
   "summary": "",
   "publishedAt": "2026-12-11T19:11:30.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "ef9376768605",
+  "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604331",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-11T18:42:37.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -679,21 +724,6 @@
   "summary": "",
   "publishedAt": "2026-12-11T15:56:00.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/151927_exvia.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "ef9376768605",
-  "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80604331",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T15:39:54.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
   "scope": "main",
   "categories": [
    "guide"
