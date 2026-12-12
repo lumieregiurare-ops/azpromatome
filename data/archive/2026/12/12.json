@@ -1,5 +1,37 @@
 [
  {
+  "id": "9ef951f151d3",
+  "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80635372",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T02:03:32.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "e9437927b3c1",
+  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593459",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T02:01:36.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "metsa"
+  ]
+ },
+ {
   "id": "f6706daf399a",
   "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593468",
@@ -202,6 +234,21 @@
   "charas": []
  },
  {
+  "id": "d689324a71c7",
+  "title": "【アズールプロミリア】チーキィの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624971",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T01:01:11.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "096f17ad828f",
   "title": "“パルワライク”が次の流行？ 新作RPG『アズールプロミリア』が導入したモンスターテイミング要素を見て（リアルサウンド）",
   "url": "https://realsound.jp/tech/2026/12/post-2611171.html",
@@ -217,6 +264,21 @@
   "charas": []
  },
  {
+  "id": "03f72b0ff170",
+  "title": "【アズールプロミリア】ブレイオスの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624842",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T00:59:14.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "3e0398aad1f9",
   "title": "【アズールプロミリア】ララティの出現場所とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80624824",
@@ -224,6 +286,66 @@
   "source": "AppMedia",
   "summary": "",
   "publishedAt": "2026-12-12T00:59:12.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "ddd212af216f",
+  "title": "【アズールプロミリア】ララッポの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624827",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T00:59:12.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "31f72482a5bf",
+  "title": "【アズールプロミリア】ピョンルーの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624947",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T00:59:10.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "2812ee548986",
+  "title": "【アズールプロミリア】レイニィの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624686",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T00:59:10.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "53e45c97e3da",
+  "title": "【アズールプロミリア】ニートミットの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624887",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T00:53:07.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
@@ -512,21 +634,6 @@
   "charas": []
  },
  {
-  "id": "9ef951f151d3",
-  "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80635372",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T19:54:58.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "bd205c2768a4",
   "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80553628",
@@ -541,23 +648,6 @@
    "gacha"
   ],
   "charas": []
- },
- {
-  "id": "e9437927b3c1",
-  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593459",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-11T19:30:56.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "metsa"
-  ]
  },
  {
   "id": "a2765cb4baa6",
