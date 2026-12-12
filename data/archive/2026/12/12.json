@@ -1,5 +1,68 @@
 [
  {
+  "id": "e9437927b3c1",
+  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593459",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T05:08:19.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "metsa"
+  ]
+ },
+ {
+  "id": "a33027288290",
+  "title": "ジャベリン、綾波、ラフィー、ニーミが魔法少女に変身！アニメ「アズールレーン びそくぜんしんっ！にっ！！」新作グッズがeeo Store onlineに登場",
+  "url": "https://www.gamer.ne.jp/news/202612120015/",
+  "host": "gamer.ne.jp",
+  "source": "Gamer",
+  "summary": "",
+  "publishedAt": "2026-12-12T05:02:40.000Z",
+  "image": "",
+  "scope": "series",
+  "categories": [
+   "event",
+   "pv"
+  ],
+  "charas": []
+ },
+ {
+  "id": "9ef951f151d3",
+  "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80635372",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T05:02:11.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "f6706daf399a",
+  "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593468",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T04:50:13.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "be826a67cf1d",
   "title": "【アズールプロミリア】シャルのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593471",
@@ -57,6 +120,21 @@
   "summary": "",
   "publishedAt": "2026-12-12T04:30:08.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "e506aab0b469",
+  "title": "【アズールプロミリア】リリィのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593495",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T04:29:54.000Z",
+  "image": "",
   "scope": "main",
   "categories": [
    "guide"
@@ -134,6 +212,21 @@
   "summary": "",
   "publishedAt": "2026-12-12T04:05:59.000Z",
   "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "4ad1732b8b70",
+  "title": "【アズールプロミリア】心得のおすすめと解放優先度【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600875",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T03:59:03.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -282,38 +375,6 @@
   ]
  },
  {
-  "id": "9ef951f151d3",
-  "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80635372",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T02:03:32.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "e9437927b3c1",
-  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593459",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T02:01:36.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "metsa"
-  ]
- },
- {
   "id": "ea90897c1f8f",
   "title": "【アズールプロミリア】御三家キボはどれがおすすめ？｜最初の3匹【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587528",
@@ -322,21 +383,6 @@
   "summary": "",
   "publishedAt": "2026-12-12T01:52:16.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/103508_671fi.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "f6706daf399a",
-  "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593468",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T01:49:24.000Z",
-  "image": "",
   "scope": "main",
   "categories": [
    "guide"
@@ -1007,9 +1053,9 @@
   "title": "弓を引く躍動感を立体化！APEX『アズールプロミリア シンフォーリア 1/7スケール 完成品フィギュア』",
   "url": "https://dtimes.jp/post-1498558/",
   "host": "dtimes.jp",
-  "source": "Dtimes",
+  "source": "ライブドアニュース",
   "summary": "",
-  "publishedAt": "2026-12-11T17:17:51.000Z",
+  "publishedAt": "2026-12-11T17:15:26.000Z",
   "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-4d4ebfe2e4f8f1e758bdc116b6d144f2-20261211-1294bb.jpg",
   "scope": "main",
   "categories": [
