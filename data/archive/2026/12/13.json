@@ -1,5 +1,20 @@
 [
  {
+  "id": "4432150f3e7e",
+  "title": "【アズールプロミリア】装備一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80616511",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T20:11:06.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "f6706daf399a",
   "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593468",
@@ -119,21 +134,6 @@
   "summary": "",
   "publishedAt": "2026-12-12T19:12:57.000Z",
   "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "4432150f3e7e",
-  "title": "【アズールプロミリア】装備一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80616511",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T19:12:56.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185726_8sahr.webp",
   "scope": "main",
   "categories": [
    "guide"
