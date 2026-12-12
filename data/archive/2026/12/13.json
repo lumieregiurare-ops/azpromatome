@@ -1,5 +1,20 @@
 [
  {
+  "id": "7ffc8a734b95",
+  "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80572825",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T17:30:31.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "4432150f3e7e",
   "title": "【アズールプロミリア】装備一覧【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80616511",
@@ -154,6 +169,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "241f7f54274b",
+  "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593489",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T16:24:13.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "lan-xiangzi"
+  ]
  },
  {
   "id": "dcedf4ea7f98",
