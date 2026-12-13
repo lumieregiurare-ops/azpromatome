@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:30:28.209Z",
+  "updatedAt": "2026-12-13T22:00:19.491Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -1065,23 +1065,6 @@
       "isNew": false
     },
     {
-      "id": "54fe7be9ea98",
-      "title": "【アズールプロミリア】スノボウの入手方法とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80625184",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-13T04:51:51.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
       "id": "c60f9e11904f",
       "title": "『アズールレーン』前哨戦イベント「作戦準備 黒陽」開催！「META戦」に新規艦船「ル・テリブル(META)」が出現！",
       "url": "http://www.akiba-plus.com/?p=159831",
@@ -1097,6 +1080,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "17baecec1404",
+      "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600710",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "a33027288290",
@@ -1190,9 +1190,9 @@
       "title": "アニメ「アズレン びそくぜんしんっ！にっ！！」ジャベリン、綾波、ラフィー、ニーミが魔法少女に変身！描き下ろしイラストを使用した新作グッズが可愛い",
       "url": "https://news.yahoo.co.jp/articles/7b11a21aa93155fbb6c52009abfb8640b9f682ab",
       "host": "news.yahoo.co.jp",
-      "source": "インサイド",
+      "source": "Excite エキサイト",
       "summary": "",
-      "publishedAt": "2026-12-11T08:30:03.000Z",
+      "publishedAt": "2026-12-11T09:23:06.000Z",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000063-isd-000-1-view.jpg?exp=10800",
       "scope": "series",
       "categories": [
