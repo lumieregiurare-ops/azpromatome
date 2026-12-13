@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-13T20:30:21.985Z",
+  "updatedAt": "2026-12-13T21:00:20.765Z",
   "updateGapMin": 30,
   "topics": [
     {
-      "id": "d2d7bac68ad8",
-      "key": "2783744d9016",
-      "firstAt": "2026-12-11T07:10:02.000Z",
+      "id": "2783744d9016",
+      "key": "d2d7bac68ad8",
+      "firstAt": "2026-12-11T09:50:03.000Z",
       "charas": [],
       "members": [
+        {
+          "title": "ファンタジーワールドRPG『アズールプロミリア』より、「シンフォーリア」がフィギュアで登場。あみあみにて予約受付中。",
+          "url": "https://prtimes.jp/main/html/rd/p/000004054.000025615.html",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-12-11T17:15:30.000Z",
+          "image": "https://prcdn.freetls.fastly.net/release_image/25615/4054/25615-4054-fb6a46d5366dd8347a0332e1a7f17b4b-534x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+        },
         {
           "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
           "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
           "source": "ｄメニューニュース",
           "publishedAt": "2026-12-11T09:50:03.000Z",
           "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800"
-        },
-        {
-          "title": "ファンタジーワールドRPG『アズールプロミリア』より、「シンフォーリア」がフィギュアで登場。あみあみにて予約受付中。",
-          "url": "https://prtimes.jp/main/html/rd/p/000004054.000025615.html",
-          "source": "PR TIMES",
-          "publishedAt": "2026-12-11T07:10:02.000Z",
-          "image": "https://prcdn.freetls.fastly.net/release_image/25615/4054/25615-4054-fb6a46d5366dd8347a0332e1a7f17b4b-534x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
         }
       ],
-      "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
+      "title": "ファンタジーワールドRPG『アズールプロミリア』より、「シンフォーリア」がフィギュアで登場。あみあみにて予約受付中。",
       "summary": "",
-      "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800",
-      "leadSource": "ｄメニューニュース",
-      "publishedAt": "2026-12-11T09:50:03.000Z",
+      "url": "https://prtimes.jp/main/html/rd/p/000004054.000025615.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/25615/4054/25615-4054-fb6a46d5366dd8347a0332e1a7f17b4b-534x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "leadSource": "ニコニコニュース",
+      "publishedAt": "2026-12-11T17:15:30.000Z",
       "sourceCount": 2,
       "articleCount": 2,
       "categories": [
@@ -40,10 +40,10 @@
       ],
       "articles": [
         {
-          "title": "ファンタジーワールドRPG『アズールプロミリア』より、「シンフォーリア」がフィギュアで登場。あみあみにて予約受付中。",
-          "url": "https://prtimes.jp/main/html/rd/p/000004054.000025615.html",
-          "source": "PR TIMES",
-          "publishedAt": "2026-12-11T07:10:02.000Z",
+          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
+          "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
+          "source": "ｄメニューニュース",
+          "publishedAt": "2026-12-11T09:50:03.000Z",
           "isPR": false
         }
       ]
@@ -155,7 +155,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a063596a7c43",
@@ -245,9 +245,9 @@
       "isNew": false
     },
     {
-      "id": "d655fc817605",
-      "title": "【アズールプロミリア】熱気あふれるの評価とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80604163",
+      "id": "4b3dc36ed6ee",
+      "title": "【アズールプロミリア】星の意志の評価とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80605522",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
@@ -749,7 +749,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "daf0536255a6",
@@ -1065,23 +1065,6 @@
       "isNew": false
     },
     {
-      "id": "54fe7be9ea98",
-      "title": "【アズールプロミリア】スノボウの入手方法とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80625184",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-13T04:51:51.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "c60f9e11904f",
       "title": "『アズールレーン』前哨戦イベント「作戦準備 黒陽」開催！「META戦」に新規艦船「ル・テリブル(META)」が出現！",
       "url": "http://www.akiba-plus.com/?p=159831",
@@ -1099,13 +1082,30 @@
       "isNew": false
     },
     {
+      "id": "17baecec1404",
+      "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600710",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "a33027288290",
       "title": "ジャベリン、綾波、ラフィー、ニーミが魔法少女に変身！アニメ「アズールレーン びそくぜんしんっ！にっ！！」新作グッズがeeo Store onlineに登場",
       "url": "https://www.gamer.ne.jp/news/202612120015/",
       "host": "gamer.ne.jp",
       "source": "Gamer",
       "summary": "",
-      "publishedAt": "2026-12-12T05:02:40.000Z",
+      "publishedAt": "2026-12-12T04:57:00.000Z",
       "image": "",
       "scope": "series",
       "categories": [
@@ -1125,6 +1125,23 @@
       "summary": "",
       "publishedAt": "2026-12-12T01:01:02.000Z",
       "image": "https://realsound.jp/wp-content/uploads/2026/12/20261213-azupuro-99.jpg",
+      "scope": "main",
+      "categories": [
+        "news"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "2783744d9016",
+      "title": "ファンタジーワールドRPG『アズールプロミリア』より、「シンフォーリア」がフィギュアで登場。あみあみにて予約受付中。",
+      "url": "https://prtimes.jp/main/html/rd/p/000004054.000025615.html",
+      "host": "prtimes.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-11T17:15:30.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/25615/4054/25615-4054-fb6a46d5366dd8347a0332e1a7f17b4b-534x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "scope": "main",
       "categories": [
         "news"
@@ -1190,31 +1207,14 @@
       "title": "アニメ「アズレン びそくぜんしんっ！にっ！！」ジャベリン、綾波、ラフィー、ニーミが魔法少女に変身！描き下ろしイラストを使用した新作グッズが可愛い",
       "url": "https://news.yahoo.co.jp/articles/7b11a21aa93155fbb6c52009abfb8640b9f682ab",
       "host": "news.yahoo.co.jp",
-      "source": "ｄメニューニュース",
+      "source": "インサイド",
       "summary": "",
-      "publishedAt": "2026-12-11T08:30:00.000Z",
+      "publishedAt": "2026-12-11T08:30:03.000Z",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000063-isd-000-1-view.jpg?exp=10800",
       "scope": "series",
       "categories": [
         "event",
         "pv"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "2783744d9016",
-      "title": "ファンタジーワールドRPG『アズールプロミリア』より、「シンフォーリア」がフィギュアで登場。あみあみにて予約受付中。",
-      "url": "https://prtimes.jp/main/html/rd/p/000004054.000025615.html",
-      "host": "prtimes.jp",
-      "source": "PR TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-11T07:10:02.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/25615/4054/25615-4054-fb6a46d5366dd8347a0332e1a7f17b4b-534x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "scope": "main",
-      "categories": [
-        "news"
       ],
       "charas": [],
       "viaGoogle": false,
