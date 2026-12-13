@@ -1,5 +1,50 @@
 [
  {
+  "id": "60230435e42e",
+  "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604199",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T04:13:25.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "c60f9e11904f",
+  "title": "『アズールレーン』前哨戦イベント「作戦準備 黒陽」開催！「META戦」に新規艦船「ル・テリブル(META)」が出現！",
+  "url": "http://www.akiba-plus.com/?p=159831",
+  "host": "akiba-plus.com",
+  "source": "秋葉原ＰＬＵＳ",
+  "summary": "",
+  "publishedAt": "2026-12-13T04:13:05.000Z",
+  "image": "http://www.akiba-plus.com/wp-content/uploads/2026/12/zp_1-1.jpg",
+  "scope": "series",
+  "categories": [
+   "event"
+  ],
+  "charas": []
+ },
+ {
+  "id": "5e6acfb019c6",
+  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T04:08:53.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "6015d5e34d2c",
   "title": "【アズールプロミリア】キャスベルのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593483",
@@ -25,6 +70,21 @@
   "summary": "",
   "publishedAt": "2026-12-13T03:52:52.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "4748550de458",
+  "title": "【アズールプロミリア】乾坤の評価とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80605552",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T03:52:08.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -311,21 +371,6 @@
   "charas": [
    "tushan-xiaoyu"
   ]
- },
- {
-  "id": "5e6acfb019c6",
-  "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587471",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T01:06:15.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "ef9376768605",
@@ -786,21 +831,6 @@
   "summary": "",
   "publishedAt": "2026-12-12T16:03:40.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/185051_hboe3.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "60230435e42e",
-  "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80604199",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T16:01:39.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/134037_f2iwy.webp",
   "scope": "main",
   "categories": [
    "guide"
