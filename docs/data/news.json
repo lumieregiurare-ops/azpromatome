@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:00:22.828Z",
+  "updatedAt": "2026-12-13T03:30:23.272Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -16,9 +16,9 @@
           "image": "https://prcdn.freetls.fastly.net/release_image/25615/4054/25615-4054-fb6a46d5366dd8347a0332e1a7f17b4b-534x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
         },
         {
-          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える 2枚目の写真・画像",
+          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
           "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
-          "source": "インサイド",
+          "source": "ｄメニューニュース",
           "publishedAt": "2026-12-11T09:50:03.000Z",
           "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800"
         }
@@ -40,9 +40,9 @@
       ],
       "articles": [
         {
-          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える 2枚目の写真・画像",
+          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
           "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
-          "source": "インサイド",
+          "source": "ｄメニューニュース",
           "publishedAt": "2026-12-11T09:50:03.000Z",
           "isPR": false
         }
@@ -50,6 +50,42 @@
     }
   ],
   "items": [
+    {
+      "id": "8b3ec49f58dc",
+      "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593474",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-13T03:16:49.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "abby"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "4b5a5a62eaf5",
+      "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80597518",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-13T03:06:42.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "a133edf3ba97",
       "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
@@ -116,6 +152,25 @@
         "gacha"
       ],
       "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "60fded4d4d5b",
+      "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593501",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-13T02:05:09.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "terara"
+      ],
       "viaGoogle": false,
       "isNew": false
     },
@@ -312,7 +367,7 @@
         "pengpeng"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cb20c5ab17b5",
@@ -519,42 +574,6 @@
       "charas": [
         "metsa"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "8b3ec49f58dc",
-      "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593474",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-12T19:53:05.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "abby"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "4b5a5a62eaf5",
-      "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80597518",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-12T19:37:05.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -895,25 +914,6 @@
       "isNew": false
     },
     {
-      "id": "60fded4d4d5b",
-      "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593501",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-12T12:37:52.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "terara"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "15ee3daf0b92",
       "title": "【アズールプロミリア】チェシャバットの出現場所とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80624977",
@@ -1070,10 +1070,10 @@
     },
     {
       "id": "d2d7bac68ad8",
-      "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える 2枚目の写真・画像",
+      "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
       "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
       "host": "news.yahoo.co.jp",
-      "source": "インサイド",
+      "source": "ｄメニューニュース",
       "summary": "",
       "publishedAt": "2026-12-11T09:50:03.000Z",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800",
