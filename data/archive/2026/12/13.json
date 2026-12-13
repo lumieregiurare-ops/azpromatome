@@ -1,5 +1,35 @@
 [
  {
+  "id": "6414cbefa3a1",
+  "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600764",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T05:36:50.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "f52b105848db",
+  "title": "【アズールプロミリア】蘭香子のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593480",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T05:30:48.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "9ef951f151d3",
   "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80635372",
@@ -23,6 +53,21 @@
   "summary": "",
   "publishedAt": "2026-12-13T05:02:26.000Z",
   "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "5255df817214",
+  "title": "【アズールプロミリア】エネルギー補給の評価とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604145",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T05:00:55.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -55,6 +100,21 @@
   "summary": "",
   "publishedAt": "2026-12-13T04:52:24.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/185051_hboe3.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "54fe7be9ea98",
+  "title": "【アズールプロミリア】スノボウの入手方法とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80625184",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T04:51:51.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -353,21 +413,6 @@
   "charas": [
    "lan-xiangzi"
   ]
- },
- {
-  "id": "f52b105848db",
-  "title": "【アズールプロミリア】蘭香子のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593480",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T02:28:33.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "bd205c2768a4",
@@ -708,21 +753,6 @@
   "categories": [
    "guide",
    "gacha"
-  ],
-  "charas": []
- },
- {
-  "id": "6414cbefa3a1",
-  "title": "【アズールプロミリア】パンツ一覧と撮り方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600764",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T18:40:49.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190541_0bpry.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  },
