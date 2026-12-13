@@ -1,5 +1,68 @@
 [
  {
+  "id": "bd205c2768a4",
+  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80553628",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T11:23:32.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
+  ],
+  "charas": []
+ },
+ {
+  "id": "f6706daf399a",
+  "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593468",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T11:09:32.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "be826a67cf1d",
+  "title": "【アズールプロミリア】シャルのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T11:03:31.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "shalle"
+  ]
+ },
+ {
+  "id": "a133edf3ba97",
+  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593462",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T11:00:51.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "0edb2f77d067",
   "title": "【アズールプロミリア】農園のキボおすすめ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80636353",
@@ -94,21 +157,6 @@
   ]
  },
  {
-  "id": "baa8bb874d2c",
-  "title": "【アズールプロミリア】デイリーの更新時間と解放条件【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80600914",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T10:23:07.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/113704_03hm9.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "60230435e42e",
   "title": "【アズールプロミリア】恒常星5アニマ交換はどれがおすすめ？【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80604199",
@@ -141,6 +189,23 @@
   ]
  },
  {
+  "id": "241f7f54274b",
+  "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593489",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T10:13:28.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "lan-xiangzi"
+  ]
+ },
+ {
   "id": "5e6acfb019c6",
   "title": "【アズールプロミリア】マウントおすすめキボ｜移動最速キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587471",
@@ -154,6 +219,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "60fded4d4d5b",
+  "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593501",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T10:06:02.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "terara"
+  ]
  },
  {
   "id": "6015d5e34d2c",
@@ -213,6 +295,21 @@
   "summary": "",
   "publishedAt": "2026-12-13T09:55:22.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "567cecee2efe",
+  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587363",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T09:51:33.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -297,6 +394,21 @@
   ]
  },
  {
+  "id": "efdba8bed329",
+  "title": "【アズールプロミリア】支援のキャラ評価一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80574721",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T09:18:27.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "4b5a5a62eaf5",
   "title": "【アズールプロミリア】恒常星5キャラ交換は誰がおすすめ？【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80597518",
@@ -342,21 +454,6 @@
   "charas": [
    "pengpeng"
   ]
- },
- {
-  "id": "a133edf3ba97",
-  "title": "【アズールプロミリア】モーレンのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593462",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T08:44:14.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "6414cbefa3a1",
@@ -478,38 +575,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "f6706daf399a",
-  "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593468",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T08:05:54.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "be826a67cf1d",
-  "title": "【アズールプロミリア】シャルのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593471",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T08:01:24.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "shalle"
-  ]
  },
  {
   "id": "8c0acc57ce27",
@@ -788,21 +853,6 @@
   "charas": []
  },
  {
-  "id": "567cecee2efe",
-  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587363",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T03:36:32.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "a2765cb4baa6",
   "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80576284",
@@ -832,56 +882,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "241f7f54274b",
-  "title": "【アズールプロミリア】寒悠悠のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593489",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T02:32:01.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "lan-xiangzi"
-  ]
- },
- {
-  "id": "bd205c2768a4",
-  "title": "【アズールプロミリア】リセマラ当たりランキング【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80553628",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T02:08:26.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
-  "scope": "main",
-  "categories": [
-   "guide",
-   "gacha"
-  ],
-  "charas": []
- },
- {
-  "id": "60fded4d4d5b",
-  "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593501",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T02:05:09.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "terara"
-  ]
  },
  {
   "id": "7867da9123ea",
@@ -984,6 +984,21 @@
   "summary": "",
   "publishedAt": "2026-12-12T21:16:54.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "baa8bb874d2c",
+  "title": "【アズールプロミリア】デイリーの更新時間と解放条件【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600914",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-12T20:36:33.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/113704_03hm9.webp",
   "scope": "main",
   "categories": [
    "guide"
