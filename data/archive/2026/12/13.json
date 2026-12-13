@@ -47,6 +47,21 @@
   "charas": []
  },
  {
+  "id": "9d8c53b05c33",
+  "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588560",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T14:46:34.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "7747b2d15860",
   "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587429",
@@ -160,6 +175,21 @@
   "summary": "",
   "publishedAt": "2026-12-13T14:29:53.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/125743_tlh2s.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "cd8d1595668e",
+  "title": "【アズールプロミリア】モフリーネの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80610340",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T14:29:52.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190428_sel6t.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -441,6 +471,21 @@
   "summary": "",
   "publishedAt": "2026-12-13T13:27:45.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "cb20c5ab17b5",
+  "title": "【アズールプロミリア】ノノのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593513",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-13T13:27:42.000Z",
+  "image": "",
   "scope": "main",
   "categories": [
    "guide"
@@ -883,36 +928,6 @@
   "charas": []
  },
  {
-  "id": "cb20c5ab17b5",
-  "title": "【アズールプロミリア】ノノのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593513",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T10:41:00.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "cd8d1595668e",
-  "title": "【アズールプロミリア】モフリーネの出現場所とスキル【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80610340",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T10:40:29.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/190428_sel6t.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "60fded4d4d5b",
   "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593501",
@@ -1285,21 +1300,6 @@
   "summary": "",
   "publishedAt": "2026-12-12T16:50:27.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "9d8c53b05c33",
-  "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588560",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-12T15:41:57.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/175326_lgtpy.webp",
   "scope": "main",
   "categories": [
    "guide"
