@@ -1,5 +1,22 @@
 [
  {
+  "id": "8e2916c2e7c0",
+  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593519",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T22:54:30.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "tushan-xiaoyu"
+  ]
+ },
+ {
   "id": "f6706daf399a",
   "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593468",
@@ -8,6 +25,36 @@
   "summary": "",
   "publishedAt": "2026-12-14T22:16:19.000Z",
   "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "142f4bfc8768",
+  "title": "【コスプレ】スタイル抜群なピチテカ黒ストッキングで魅せる艶っぽい姿に見惚れる！『アズレン』近江は妖艶な表情もたまらない【写真8枚】",
+  "url": "https://news.infoseek.co.jp/article/inside_192690/",
+  "host": "news.infoseek.co.jp",
+  "source": "Infoseek",
+  "summary": "",
+  "publishedAt": "2026-12-14T22:00:03.000Z",
+  "image": "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_192690_0-enlarge.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
+  "id": "735ba12a9c9b",
+  "title": "【アズールプロミリア】イエローアルビの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80625028",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T20:51:04.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -88,23 +135,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "8e2916c2e7c0",
-  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593519",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T19:53:21.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "tushan-xiaoyu"
-  ]
  },
  {
   "id": "dcedf4ea7f98",
@@ -192,6 +222,21 @@
   "summary": "",
   "publishedAt": "2026-12-14T18:51:34.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "717adcd9d978",
+  "title": "【アズールプロミリア】漫遊記アニマの交換おすすめ｜買うべき？【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80639464",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T18:47:29.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/173005_tq2ws.webp",
   "scope": "main",
   "categories": [
    "guide"
