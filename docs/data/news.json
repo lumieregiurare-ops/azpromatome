@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:30:22.230Z",
+  "updatedAt": "2026-12-14T19:00:24.246Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -21,14 +21,14 @@
       "isNew": false
     },
     {
-      "id": "e2267f7e0c9b",
-      "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80614489",
+      "id": "9ef951f151d3",
+      "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80635372",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-14T17:49:10.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
+      "publishedAt": "2026-12-14T18:04:04.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -38,14 +38,14 @@
       "isNew": false
     },
     {
-      "id": "9ef951f151d3",
-      "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80635372",
+      "id": "e2267f7e0c9b",
+      "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80614489",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
       "publishedAt": "2026-12-14T17:49:10.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -89,6 +89,25 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "9436a2ad22cf",
+      "title": "【アズールプロミリア】アニスのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593510",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-14T17:31:20.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "anais"
+      ],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "f52b105848db",
@@ -192,7 +211,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5e6acfb019c6",
@@ -299,13 +318,30 @@
       "isNew": false
     },
     {
-      "id": "bd520749290a",
-      "title": "【アズールプロミリア】桃花の御札の評価とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80605516",
+      "id": "e90d12eeb2ee",
+      "title": "【アズールプロミリア】五穀豊穣の評価とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80605534",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
       "publishedAt": "2026-12-14T15:46:10.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "466075cf0e62",
+      "title": "【アズールプロミリア】霊の呼び声の評価とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80604139",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-14T15:46:09.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
       "scope": "main",
       "categories": [
@@ -431,6 +467,24 @@
       "scope": "main",
       "categories": [
         "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "a2765cb4baa6",
+      "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80576284",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-14T14:54:30.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
+      "scope": "main",
+      "categories": [
+        "guide",
+        "gacha"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -763,7 +817,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "241f7f54274b",
@@ -849,41 +903,6 @@
       "scope": "series",
       "categories": [
         "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a2765cb4baa6",
-      "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80576284",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-14T06:54:22.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "gacha"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "8c0acc57ce27",
-      "title": "【アズールプロミリア】シンフォーリアのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593498",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-14T06:49:55.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
       ],
       "charas": [],
       "viaGoogle": false,

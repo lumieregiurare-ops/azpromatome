@@ -15,6 +15,21 @@
   "charas": []
  },
  {
+  "id": "9ef951f151d3",
+  "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80635372",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T18:04:04.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "e2267f7e0c9b",
   "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80614489",
@@ -23,21 +38,6 @@
   "summary": "",
   "publishedAt": "2026-12-14T17:49:10.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "9ef951f151d3",
-  "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80635372",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T17:49:10.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -75,6 +75,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "9436a2ad22cf",
+  "title": "【アズールプロミリア】アニスのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593510",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T17:31:20.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "anais"
+  ]
  },
  {
   "id": "f52b105848db",
@@ -279,6 +296,21 @@
   "id": "bd520749290a",
   "title": "【アズールプロミリア】桃花の御札の評価とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80605516",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T15:46:10.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "e90d12eeb2ee",
+  "title": "【アズールプロミリア】五穀豊穣の評価とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80605534",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
