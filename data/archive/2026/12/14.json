@@ -1,5 +1,52 @@
 [
  {
+  "id": "f6706daf399a",
+  "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593468",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T11:58:06.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "d73e1cae70d9",
+  "title": "「はみ肉ってレベルじゃねーぞ」「新しい服用意してあげて」―『アズレン』改造される「セントルイス」の変化が話題に、9年間で積み重なった“肉感のインフレ”（インサイド）",
+  "url": "https://news.yahoo.co.jp/articles/d5307bd693a045b45546ea478729b222100d2d49",
+  "host": "news.yahoo.co.jp",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-14T11:30:03.000Z",
+  "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000063-isd-000-1-view.jpg?exp=10800",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
+  "id": "8b3ec49f58dc",
+  "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593474",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T11:13:26.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "abby"
+  ]
+ },
+ {
   "id": "9698c08152b3",
   "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593477",
@@ -85,6 +132,21 @@
   "summary": "",
   "publishedAt": "2026-12-14T10:01:41.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "7ffc8a734b95",
+  "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80572825",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T09:33:11.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -731,23 +793,6 @@
   "charas": []
  },
  {
-  "id": "8b3ec49f58dc",
-  "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593474",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T00:22:04.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "abby"
-  ]
- },
- {
   "id": "9436a2ad22cf",
   "title": "【アズールプロミリア】アニスのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593510",
@@ -992,21 +1037,6 @@
   "charas": []
  },
  {
-  "id": "f6706daf399a",
-  "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593468",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T17:10:12.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "0edb2f77d067",
   "title": "【アズールプロミリア】農園のキボおすすめ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80636353",
@@ -1060,21 +1090,6 @@
   "summary": "",
   "publishedAt": "2026-12-13T15:56:02.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "7ffc8a734b95",
-  "title": "【アズールプロミリア】キャラ一覧と立ち絵【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80572825",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-13T15:54:00.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
   "scope": "main",
   "categories": [
    "guide"
