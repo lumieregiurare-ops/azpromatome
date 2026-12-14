@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:00:23.804Z",
+  "updatedAt": "2026-12-14T03:30:21.412Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -51,6 +51,23 @@
   ],
   "items": [
     {
+      "id": "ff4ede01793b",
+      "title": "【アズールプロミリア】宵祭りの評価とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80605540",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-14T02:10:12.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "9698c08152b3",
       "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593477",
@@ -83,23 +100,6 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
-    },
-    {
-      "id": "ff4ede01793b",
-      "title": "【アズールプロミリア】宵祭りの評価とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80605540",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-14T01:41:05.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
     },
     {
       "id": "8e2916c2e7c0",
@@ -346,23 +346,6 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
-    },
-    {
-      "id": "d72d97de954f",
-      "title": "【アズールプロミリア】スタミナの消費おすすめと回復方法【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80588386",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-13T21:00:47.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191943_78tuc.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
     },
     {
       "id": "600657251a2f",
@@ -701,6 +684,23 @@
       "isNew": false
     },
     {
+      "id": "0edb2f77d067",
+      "title": "【アズールプロミリア】農園のキボおすすめ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80636353",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-13T16:58:11.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/185051_hboe3.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "e2267f7e0c9b",
       "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80614489",
@@ -788,6 +788,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "5255df817214",
+      "title": "【アズールプロミリア】エネルギー補給の評価とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80604145",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-13T15:52:11.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "b925e73597e6",
@@ -961,6 +978,23 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "efdba8bed329",
+      "title": "【アズールプロミリア】支援のキャラ評価一覧【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80574721",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-13T13:27:45.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "4432150f3e7e",
@@ -1206,6 +1240,24 @@
       "isNew": false
     },
     {
+      "id": "99d654e68ad0",
+      "title": "『アズールレーン』前哨戦イベント「作戦準備 黒陽」開催！",
+      "url": "https://gamewith.jp/gamedb/2353/articles/67141",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-11T04:12:38.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/2353/rectangle/67141.png?t=1796966427",
+      "scope": "series",
+      "categories": [
+        "guide",
+        "event"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "821144607e15",
       "title": "グッドスマイルアーツ上海『アズールレーン』カウペンス ミルキィケアVer. 1/7スケールフィギュアが登場！指揮官、栄養補給はいかが？",
       "url": "https://www.toy-people.com/jp/?p=117637",
@@ -1214,23 +1266,6 @@
       "summary": "",
       "publishedAt": "2026-12-11T03:50:12.000Z",
       "image": "",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "ac2e30c3470a",
-      "title": "「アズールレーン」より「カウペンス ミルキィケアVer.」が2028年2月に発売",
-      "url": "https://hobby.watch.impress.co.jp/docs/news/2163999.html",
-      "host": "hobby.watch.impress.co.jp",
-      "source": "hobby Watch",
-      "summary": "",
-      "publishedAt": "2026-12-11T03:27:46.000Z",
-      "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2163/999/main.jpg",
       "scope": "series",
       "categories": [
         "news"
