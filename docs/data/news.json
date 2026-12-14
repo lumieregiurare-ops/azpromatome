@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T08:00:20.686Z",
+  "updatedAt": "2026-12-14T08:30:30.739Z",
   "updateGapMin": 30,
   "topics": [
     {
       "id": "2783744d9016",
-      "key": "a018aef912c8",
-      "firstAt": "2026-12-11T17:15:26.000Z",
+      "key": "d2d7bac68ad8",
+      "firstAt": "2026-12-11T09:50:03.000Z",
       "charas": [],
       "members": [
         {
@@ -16,11 +16,11 @@
           "image": "https://prcdn.freetls.fastly.net/release_image/25615/4054/25615-4054-fb6a46d5366dd8347a0332e1a7f17b4b-534x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
         },
         {
-          "title": "弓を引く躍動感を立体化！APEX『アズールプロミリア シンフォーリア 1/7スケール 完成品フィギュア』 (2026年12月12日掲載)",
-          "url": "https://dtimes.jp/post-1498558/",
-          "source": "ライブドアニュース",
-          "publishedAt": "2026-12-11T17:15:26.000Z",
-          "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-4d4ebfe2e4f8f1e758bdc116b6d144f2-20261211-1294bb.jpg"
+          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
+          "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
+          "source": "ｄメニューニュース",
+          "publishedAt": "2026-12-11T09:50:03.000Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800"
         }
       ],
       "title": "ファンタジーワールドRPG『アズールプロミリア』より、「シンフォーリア」がフィギュアで登場。あみあみにて予約受付中。",
@@ -40,16 +40,33 @@
       ],
       "articles": [
         {
-          "title": "弓を引く躍動感を立体化！APEX『アズールプロミリア シンフォーリア 1/7スケール 完成品フィギュア』 (2026年12月12日掲載)",
-          "url": "https://dtimes.jp/post-1498558/",
-          "source": "ライブドアニュース",
-          "publishedAt": "2026-12-11T17:15:26.000Z",
+          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
+          "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
+          "source": "ｄメニューニュース",
+          "publishedAt": "2026-12-11T09:50:03.000Z",
           "isPR": false
         }
       ]
     }
   ],
   "items": [
+    {
+      "id": "9698c08152b3",
+      "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593477",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:03:14.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "a9f65550716c",
       "title": "【アズールプロミリア】最強キャラランキング・Tier表【アズプロ】",
@@ -104,6 +121,23 @@
       "isNew": false
     },
     {
+      "id": "d72d97de954f",
+      "title": "【アズールプロミリア】スタミナの消費おすすめと回復方法【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80588386",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-14T07:12:22.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191943_78tuc.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "83237b14b178",
       "title": "【アズールプロミリア】最強編成とおすすめパーティ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80600566",
@@ -132,6 +166,24 @@
       "scope": "main",
       "categories": [
         "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "a2765cb4baa6",
+      "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80576284",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-14T06:54:22.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
+      "scope": "main",
+      "categories": [
+        "guide",
+        "gacha"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -172,6 +224,23 @@
       "isNew": false
     },
     {
+      "id": "daf0536255a6",
+      "title": "【アズールプロミリア】カタルのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593507",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-14T06:36:27.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "2afa2e2eb16c",
       "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593465",
@@ -191,31 +260,14 @@
       "isNew": false
     },
     {
-      "id": "735ba12a9c9b",
-      "title": "【アズールプロミリア】イエローアルビの出現場所とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80625028",
+      "id": "baa8bb874d2c",
+      "title": "【アズールプロミリア】デイリーの更新時間と解放条件【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600914",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-14T06:25:18.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
-      "id": "dae90c38439a",
-      "title": "【アズールプロミリア】リリースはいつ？【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80549977",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-14T06:08:30.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123626_5vzqn.webp",
+      "publishedAt": "2026-12-14T06:20:44.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/113704_03hm9.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -267,23 +319,6 @@
       "summary": "",
       "publishedAt": "2026-12-14T05:11:10.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "9698c08152b3",
-      "title": "【アズールプロミリア】ルビーナのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593477",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-14T05:02:49.000Z",
-      "image": "",
       "scope": "main",
       "categories": [
         "guide"
@@ -707,59 +742,6 @@
       "isNew": false
     },
     {
-      "id": "a2765cb4baa6",
-      "title": "【アズールプロミリア】ガチャの天井とすり抜け・引き継ぎ｜排出確率まとめ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80576284",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-13T23:03:47.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/154437_1c2jy.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "gacha"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "daf0536255a6",
-      "title": "【アズールプロミリア】カタルのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593507",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-13T22:43:10.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "cfab3c93d9d6",
-      "title": "【アズールプロミリア】キボキャンプ大作戦の進め方と報酬【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80550070",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-13T22:37:18.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/114711_8pjc4.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "campaign"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
       "id": "dcedf4ea7f98",
       "title": "【アズールプロミリア】撮影スポットの場所一覧【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80636557",
@@ -950,21 +932,21 @@
       "isNew": false
     },
     {
-      "id": "baa8bb874d2c",
-      "title": "【アズールプロミリア】デイリーの更新時間と解放条件【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80600914",
+      "id": "4ad1732b8b70",
+      "title": "【アズールプロミリア】心得のおすすめと解放優先度【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80600875",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-13T13:27:55.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/113704_03hm9.webp",
+      "publishedAt": "2026-12-13T13:27:45.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
       "scope": "main",
       "categories": [
         "guide"
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "4432150f3e7e",
@@ -1070,23 +1052,6 @@
       "isNew": false
     },
     {
-      "id": "a018aef912c8",
-      "title": "弓を引く躍動感を立体化！APEX『アズールプロミリア シンフォーリア 1/7スケール 完成品フィギュア』 (2026年12月12日掲載)",
-      "url": "https://dtimes.jp/post-1498558/",
-      "host": "dtimes.jp",
-      "source": "ライブドアニュース",
-      "summary": "",
-      "publishedAt": "2026-12-11T17:15:26.000Z",
-      "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-4d4ebfe2e4f8f1e758bdc116b6d144f2-20261211-1294bb.jpg",
-      "scope": "main",
-      "categories": [
-        "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
       "id": "7ffd9fbac85e",
       "title": "むっちむちの着こなし！『アズレン』年末年始で「バニーガール衣装」ラッシュ―人気キャラ「セントルイス」の改造実装や新規UR艦船も【生放送まとめ】｜Infoseekニュース",
       "url": "https://news.yahoo.co.jp/articles/c26dca608a07ce9a0d621d717dd8e1bf67615a27?source=rss",
@@ -1123,10 +1088,10 @@
     },
     {
       "id": "d2d7bac68ad8",
-      "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える 2枚目の写真・画像",
+      "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える（インサイド）",
       "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
       "host": "news.yahoo.co.jp",
-      "source": "インサイド",
+      "source": "ｄメニューニュース",
       "summary": "",
       "publishedAt": "2026-12-11T09:50:03.000Z",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800",
@@ -1143,9 +1108,9 @@
       "title": "アニメ「アズレン びそくぜんしんっ！にっ！！」ジャベリン、綾波、ラフィー、ニーミが魔法少女に変身！描き下ろしイラストを使用した新作グッズが可愛い",
       "url": "https://news.yahoo.co.jp/articles/7b11a21aa93155fbb6c52009abfb8640b9f682ab",
       "host": "news.yahoo.co.jp",
-      "source": "インサイド",
+      "source": "Excite エキサイト",
       "summary": "",
-      "publishedAt": "2026-12-11T08:30:03.000Z",
+      "publishedAt": "2026-12-11T09:23:06.000Z",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000063-isd-000-1-view.jpg?exp=10800",
       "scope": "series",
       "categories": [
