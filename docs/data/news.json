@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:30:19.705Z",
+  "updatedAt": "2026-12-14T07:00:23.382Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -50,6 +50,25 @@
     }
   ],
   "items": [
+    {
+      "id": "2afa2e2eb16c",
+      "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80593465",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-14T06:27:51.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "faridah"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "9ef951f151d3",
       "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
@@ -211,6 +230,23 @@
       ],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "efdba8bed329",
+      "title": "【アズールプロミリア】支援のキャラ評価一覧【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80574721",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-14T04:13:40.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "8e2916c2e7c0",
@@ -423,23 +459,6 @@
       "charas": [
         "terara"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "ff4ede01793b",
-      "title": "【アズールプロミリア】宵祭りの評価とスキル【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80605540",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-14T02:10:12.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -685,7 +704,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dcedf4ea7f98",
@@ -802,23 +821,6 @@
       "categories": [
         "guide",
         "gacha"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "f6706daf399a",
-      "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593468",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-13T17:10:12.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
       ],
       "charas": [],
       "viaGoogle": false,
@@ -1072,7 +1074,7 @@
       "title": "“パルワライク”が次の流行？ 新作RPG『アズールプロミリア』が導入したモンスターテイミング要素を見て（リアルサウンド）",
       "url": "https://realsound.jp/tech/2026/12/post-2611171.html",
       "host": "realsound.jp",
-      "source": "リアルサウンド",
+      "source": "ニコニコニュース",
       "summary": "",
       "publishedAt": "2026-12-12T01:01:02.000Z",
       "image": "https://realsound.jp/wp-content/uploads/2026/12/20261213-azupuro-99.jpg",
@@ -1141,9 +1143,9 @@
       "title": "アニメ「アズレン びそくぜんしんっ！にっ！！」ジャベリン、綾波、ラフィー、ニーミが魔法少女に変身！描き下ろしイラストを使用した新作グッズが可愛い",
       "url": "https://news.yahoo.co.jp/articles/7b11a21aa93155fbb6c52009abfb8640b9f682ab",
       "host": "news.yahoo.co.jp",
-      "source": "ｄメニューニュース",
+      "source": "インサイド",
       "summary": "",
-      "publishedAt": "2026-12-11T08:30:00.000Z",
+      "publishedAt": "2026-12-11T08:30:03.000Z",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000063-isd-000-1-view.jpg?exp=10800",
       "scope": "series",
       "categories": [
