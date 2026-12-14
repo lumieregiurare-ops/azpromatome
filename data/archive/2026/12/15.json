@@ -1,5 +1,67 @@
 [
  {
+  "id": "e2267f7e0c9b",
+  "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80614489",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T17:49:10.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "9ef951f151d3",
+  "title": "【アズールプロミリア】異彩・星彩キボの捕まえ方と違い【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80635372",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T17:49:10.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "8e2916c2e7c0",
+  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593519",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T17:47:52.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "tushan-xiaoyu"
+  ]
+ },
+ {
+  "id": "ef9376768605",
+  "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604331",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T17:45:09.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "f52b105848db",
   "title": "【アズールプロミリア】蘭香子のおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593480",
@@ -58,23 +120,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "8e2916c2e7c0",
-  "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593519",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T16:55:07.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "tushan-xiaoyu"
-  ]
  },
  {
   "id": "6015d5e34d2c",
@@ -156,6 +201,21 @@
   "charas": []
  },
  {
+  "id": "17baecec1404",
+  "title": "【アズールプロミリア】村長ショップのおすすめと精巧な貝殻の入手方法【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80600710",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T16:07:46.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/120807_b459x.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "a063596a7c43",
   "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588704",
@@ -164,6 +224,21 @@
   "summary": "",
   "publishedAt": "2026-12-14T16:02:12.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/191802_qlj61.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "4748550de458",
+  "title": "【アズールプロミリア】乾坤の評価とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80605552",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T15:46:10.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -226,6 +301,21 @@
   "summary": "",
   "publishedAt": "2026-12-14T15:40:09.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "15ee3daf0b92",
+  "title": "【アズールプロミリア】チェシャバットの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624977",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T15:36:08.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
