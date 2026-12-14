@@ -1156,21 +1156,6 @@
   "charas": []
  },
  {
-  "id": "096f17ad828f",
-  "title": "“パルワライク”が次の流行？ 新作RPG『アズールプロミリア』が導入したモンスターテイミング要素を見て",
-  "url": "https://realsound.jp/tech/2026/12/post-2611171.html",
-  "host": "realsound.jp",
-  "source": "ニコニコニュース",
-  "summary": "",
-  "publishedAt": "2026-12-12T02:57:20.000Z",
-  "image": "https://realsound.jp/wp-content/uploads/2026/12/20261213-azupuro-99.jpg",
-  "scope": "main",
-  "categories": [
-   "news"
-  ],
-  "charas": []
- },
- {
   "id": "47fa1628f7bf",
   "title": "【アズールプロミリア】夜梟のトーテムの評価とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80605579",
@@ -1228,6 +1213,21 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "096f17ad828f",
+  "title": "“パルワライク”が次の流行？ 新作RPG『アズールプロミリア』が導入したモンスターテイミング要素を見て（リアルサウンド）",
+  "url": "https://realsound.jp/tech/2026/12/post-2611171.html",
+  "host": "realsound.jp",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-12T01:01:02.000Z",
+  "image": "https://realsound.jp/wp-content/uploads/2026/12/20261213-azupuro-99.jpg",
+  "scope": "main",
+  "categories": [
+   "news"
   ],
   "charas": []
  },
