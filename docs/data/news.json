@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T09:30:22.661Z",
+  "updatedAt": "2026-12-14T10:00:20.138Z",
   "updateGapMin": 30,
   "topics": [
     {
       "id": "2783744d9016",
       "key": "d2d7bac68ad8",
-      "firstAt": "2026-12-11T09:50:03.000Z",
+      "firstAt": "2026-12-11T11:07:50.000Z",
       "charas": [],
       "members": [
         {
@@ -16,10 +16,10 @@
           "image": "https://prcdn.freetls.fastly.net/release_image/25615/4054/25615-4054-fb6a46d5366dd8347a0332e1a7f17b4b-534x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
         },
         {
-          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える 2枚目の写真・画像",
+          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える",
           "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
-          "source": "インサイド",
-          "publishedAt": "2026-12-11T09:50:03.000Z",
+          "source": "Excite エキサイト",
+          "publishedAt": "2026-12-11T11:07:50.000Z",
           "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800"
         }
       ],
@@ -40,10 +40,10 @@
       ],
       "articles": [
         {
-          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える 2枚目の写真・画像",
+          "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える",
           "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
-          "source": "インサイド",
-          "publishedAt": "2026-12-11T09:50:03.000Z",
+          "source": "Excite エキサイト",
+          "publishedAt": "2026-12-11T11:07:50.000Z",
           "isPR": false
         }
       ]
@@ -135,7 +135,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b4cdea163f39",
@@ -152,7 +152,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "83237b14b178",
@@ -291,7 +291,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "baa8bb874d2c",
@@ -668,6 +668,23 @@
       "isNew": false
     },
     {
+      "id": "d6f556383f18",
+      "title": "【アズールプロミリア】ナイトフォールの出現場所とスキル【アズプロ】",
+      "url": "https://appmedia.jp/azurpromilia/80605969",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-14T02:31:51.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/192234_wb6x7.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "e506aab0b469",
       "title": "【アズールプロミリア】リリィのおすすめ編成と装備・キボ【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80593495",
@@ -897,23 +914,6 @@
       "isNew": false
     },
     {
-      "id": "f6706daf399a",
-      "title": "【アズールプロミリア】ルルカのおすすめ編成と装備・キボ【アズプロ】",
-      "url": "https://appmedia.jp/azurpromilia/80593468",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-13T17:10:12.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
       "id": "ef9376768605",
       "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
       "url": "https://appmedia.jp/azurpromilia/80604331",
@@ -1140,12 +1140,12 @@
     },
     {
       "id": "d2d7bac68ad8",
-      "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える 2枚目の写真・画像",
+      "title": "後ろ姿も必見！『アズールプロミリア』ウッドエルフの少女「シンフォーリア」がフィギュア化ー金色のロングヘアをなびかせ、凛々しく弓を構える",
       "url": "https://news.yahoo.co.jp/articles/be6e66ffca0b2493e5b5663dc1538256d5111677",
       "host": "news.yahoo.co.jp",
-      "source": "インサイド",
+      "source": "Excite エキサイト",
       "summary": "",
-      "publishedAt": "2026-12-11T09:50:03.000Z",
+      "publishedAt": "2026-12-11T11:07:50.000Z",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000068-isd-000-1-view.jpg?exp=10800",
       "scope": "main",
       "categories": [
