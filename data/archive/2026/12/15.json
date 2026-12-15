@@ -47,6 +47,21 @@
   "charas": []
  },
  {
+  "id": "7975d8bc0c6c",
+  "title": "【アズールプロミリア】PS5版やPC版はある？対応機種まとめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80565607",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T08:05:06.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "8e2916c2e7c0",
   "title": "【アズールプロミリア】塗山小玉のおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593519",
@@ -142,6 +157,21 @@
   "charas": []
  },
  {
+  "id": "69f2cb4b6f19",
+  "title": "Azur Lane: Full Speed Ahead! Store Event in Akihabara on December 23! – Collabo Cafe",
+  "url": "https://collabo-cafe.com/en/events/collabo/azurlane-bisoku-water-sabage-popup-gamers-akihabara-2026/",
+  "host": "collabo-cafe.com",
+  "source": "コラボカフェ",
+  "summary": "",
+  "publishedAt": "2026-12-15T07:13:36.000Z",
+  "image": "https://collabo-cafe.com/wp-content/uploads/azurlane-bisoku-water-sabage-popup-eyecatch.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
   "id": "e5cf229ea58b",
   "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80592241",
@@ -170,6 +200,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "60fded4d4d5b",
+  "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593501",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T07:09:34.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "terara"
+  ]
  },
  {
   "id": "e9437927b3c1",
@@ -218,6 +265,23 @@
    "update"
   ],
   "charas": []
+ },
+ {
+  "id": "2afa2e2eb16c",
+  "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593465",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T06:15:18.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "faridah"
+  ]
  },
  {
   "id": "daf0536255a6",
@@ -679,23 +743,6 @@
   "charas": []
  },
  {
-  "id": "2afa2e2eb16c",
-  "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593465",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T22:14:10.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "faridah"
-  ]
- },
- {
   "id": "c3404e51a7af",
   "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80565070",
@@ -709,23 +756,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "60fded4d4d5b",
-  "title": "【アズールプロミリア】テララのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593501",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T22:01:51.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "terara"
-  ]
  },
  {
   "id": "142f4bfc8768",
@@ -895,21 +925,6 @@
   "charas": [
    "cathbelle"
   ]
- },
- {
-  "id": "7975d8bc0c6c",
-  "title": "【アズールプロミリア】PS5版やPC版はある？対応機種まとめ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80565607",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T18:51:34.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "717adcd9d978",
