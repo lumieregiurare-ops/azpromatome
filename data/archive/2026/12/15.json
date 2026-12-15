@@ -1,5 +1,67 @@
 [
  {
+  "id": "e2267f7e0c9b",
+  "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80614489",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T12:25:23.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "2afa2e2eb16c",
+  "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593465",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T12:11:19.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "faridah"
+  ]
+ },
+ {
+  "id": "0edb2f77d067",
+  "title": "【アズールプロミリア】農園のキボおすすめ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80636353",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T12:03:49.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185051_hboe3.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "cd9c0acbdb71",
+  "title": "アズールレーン びそくぜんしんっ! ストア in 秋葉原 12月23日開催!",
+  "url": "https://collabo-cafe.com/events/collabo/azurlane-bisoku-water-sabage-popup-gamers-akihabara-2026/",
+  "host": "collabo-cafe.com",
+  "source": "コラボカフェ",
+  "summary": "",
+  "publishedAt": "2026-12-15T11:42:57.000Z",
+  "image": "https://collabo-cafe.com/wp-content/uploads/azurlane-bisoku-water-sabage-popup-eyecatch.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
   "id": "5983869cfecd",
   "title": "【アズールプロミリア】メイプルのおすすめ編成と装備・キボ【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80593516",
@@ -25,6 +87,21 @@
   "summary": "",
   "publishedAt": "2026-12-15T11:29:04.000Z",
   "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "d2b7d3edb26c",
+  "title": "【アズールプロミリア】装備の厳選と強化・継承のやり方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588689",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T11:25:40.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/125743_tlh2s.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -94,6 +171,23 @@
    "guide"
   ],
   "charas": []
+ },
+ {
+  "id": "8b3ec49f58dc",
+  "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593474",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T10:22:48.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "abby"
+  ]
  },
  {
   "id": "83237b14b178",
@@ -362,21 +456,6 @@
   ]
  },
  {
-  "id": "cd9c0acbdb71",
-  "title": "アズールレーン びそくぜんしんっ! ストア in 秋葉原 12月23日開催!",
-  "url": "https://collabo-cafe.com/events/collabo/azurlane-bisoku-water-sabage-popup-gamers-akihabara-2026/",
-  "host": "collabo-cafe.com",
-  "source": "コラボカフェ",
-  "summary": "",
-  "publishedAt": "2026-12-15T07:16:09.000Z",
-  "image": "https://collabo-cafe.com/wp-content/uploads/azurlane-bisoku-water-sabage-popup-eyecatch.jpg",
-  "scope": "series",
-  "categories": [
-   "news"
-  ],
-  "charas": []
- },
- {
   "id": "69f2cb4b6f19",
   "title": "Azur Lane: Full Speed Ahead! Store Event in Akihabara on December 23! – Collabo Cafe",
   "url": "https://collabo-cafe.com/en/events/collabo/azurlane-bisoku-water-sabage-popup-gamers-akihabara-2026/",
@@ -470,23 +549,6 @@
    "update"
   ],
   "charas": []
- },
- {
-  "id": "2afa2e2eb16c",
-  "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593465",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-15T06:15:18.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "faridah"
-  ]
  },
  {
   "id": "4b5a5a62eaf5",
@@ -624,6 +686,21 @@
   "charas": []
  },
  {
+  "id": "fbd3b2053cfc",
+  "title": "【アズールプロミリア】カラベッコの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624632",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T03:41:47.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "8befaef0f71b",
   "title": "【アズールプロミリア】スピークルの出現場所とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80624797",
@@ -684,6 +761,21 @@
   "charas": []
  },
  {
+  "id": "387ee14ab40d",
+  "title": "【アズールプロミリア】黒白無安の出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80624986",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T03:41:45.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "b79cb27b881d",
   "title": "【アズールプロミリア】スカイホークの出現場所とスキル【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80624755",
@@ -726,21 +818,6 @@
   "categories": [
    "guide",
    "gacha"
-  ],
-  "charas": []
- },
- {
-  "id": "e2267f7e0c9b",
-  "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80614489",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-15T03:13:27.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
   ],
   "charas": []
  },
@@ -806,23 +883,6 @@
   ],
   "charas": [
    "pengpeng"
-  ]
- },
- {
-  "id": "8b3ec49f58dc",
-  "title": "【アズールプロミリア】アビィのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593474",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-15T01:31:19.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "abby"
   ]
  },
  {
@@ -992,21 +1052,6 @@
   "charas": []
  },
  {
-  "id": "387ee14ab40d",
-  "title": "【アズールプロミリア】黒白無安の出現場所とスキル【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80624986",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T20:36:04.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "9d8c53b05c33",
   "title": "【アズールプロミリア】キャラの育成要素まとめ｜戦力の上げ方【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588560",
@@ -1124,21 +1169,6 @@
   "summary": "",
   "publishedAt": "2026-12-14T18:25:57.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "0edb2f77d067",
-  "title": "【アズールプロミリア】農園のキボおすすめ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80636353",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T18:18:04.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/185051_hboe3.webp",
   "scope": "main",
   "categories": [
    "guide"
