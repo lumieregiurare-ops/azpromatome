@@ -142,6 +142,53 @@
   "charas": []
  },
  {
+  "id": "e5cf229ea58b",
+  "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80592241",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T07:13:34.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "efdba8bed329",
+  "title": "【アズールプロミリア】支援のキャラ評価一覧【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80574721",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T07:12:27.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "e9437927b3c1",
+  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593459",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T07:09:01.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "metsa"
+  ]
+ },
+ {
   "id": "a063596a7c43",
   "title": "【アズールプロミリア】キボの育成要素まとめと優先度｜潜在能力・因子・源脈【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80588704",
@@ -171,23 +218,6 @@
    "update"
   ],
   "charas": []
- },
- {
-  "id": "2afa2e2eb16c",
-  "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593465",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-15T06:15:18.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "faridah"
-  ]
  },
  {
   "id": "daf0536255a6",
@@ -649,6 +679,23 @@
   "charas": []
  },
  {
+  "id": "2afa2e2eb16c",
+  "title": "【アズールプロミリア】ファランタのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593465",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-14T22:14:10.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "faridah"
+  ]
+ },
+ {
   "id": "c3404e51a7af",
   "title": "【アズールプロミリア】必要容量と推奨スペック【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80565070",
@@ -940,21 +987,6 @@
   "charas": []
  },
  {
-  "id": "e5cf229ea58b",
-  "title": "【アズールプロミリア】牧場の産出アイテム一覧とおすすめキボ配置【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80592241",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T17:34:37.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "7747b2d15860",
   "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587429",
@@ -1214,23 +1246,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "e9437927b3c1",
-  "title": "【アズールプロミリア】メーツァのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593459",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T15:17:48.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "metsa"
-  ]
  },
  {
   "id": "6414cbefa3a1",
