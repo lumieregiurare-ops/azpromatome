@@ -1,5 +1,65 @@
 [
  {
+  "id": "03289dac406a",
+  "title": "【アズールプロミリア】序盤の効率的な進め方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80576362",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T14:36:32.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/214453_bf85s.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "d2b7d3edb26c",
+  "title": "【アズールプロミリア】装備の厳選と強化・継承のやり方【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80588689",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T14:19:37.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/125743_tlh2s.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "ef9376768605",
+  "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80604331",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T13:53:36.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "f2c4df2f43ee",
+  "title": "今週発売の新作ゲーム『アズールプロミリア』『Arkheron（アーケロン）』『タクシー・カオス2』他",
+  "url": "https://www.gamespark.jp/article/2026/11/22/175173.html",
+  "host": "gamespark.jp",
+  "source": "ｄメニューニュース",
+  "summary": "",
+  "publishedAt": "2026-12-15T13:01:59.000Z",
+  "image": "https://www.gamespark.jp/imgs/ogp_f/1222175.jpg",
+  "scope": "main",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
   "id": "e2267f7e0c9b",
   "title": "【アズールプロミリア】装備のキャラ別おすすめ一覧【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80614489",
@@ -47,6 +107,38 @@
   "charas": []
  },
  {
+  "id": "10a0df7ba3a0",
+  "title": "【アズールプロミリア】ポンポンのおすすめ編成と装備・キボ【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80593492",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T11:52:46.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "pengpeng"
+  ]
+ },
+ {
+  "id": "567cecee2efe",
+  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
+  "url": "https://appmedia.jp/azurpromilia/80587363",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-15T11:43:01.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "cd9c0acbdb71",
   "title": "アズールレーン びそくぜんしんっ! ストア in 秋葉原 12月23日開催!",
   "url": "https://collabo-cafe.com/events/collabo/azurlane-bisoku-water-sabage-popup-gamers-akihabara-2026/",
@@ -87,21 +179,6 @@
   "summary": "",
   "publishedAt": "2026-12-15T11:29:04.000Z",
   "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "d2b7d3edb26c",
-  "title": "【アズールプロミリア】装備の厳選と強化・継承のやり方【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80588689",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-15T11:25:40.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/125743_tlh2s.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -457,7 +534,7 @@
  },
  {
   "id": "69f2cb4b6f19",
-  "title": "Azur Lane: Full Speed Ahead! Store Event in Akihabara on December 23! – Collabo Cafe",
+  "title": "Azur Lane: Full Speed Ahead! Store Event in Akihabara on December 23!",
   "url": "https://collabo-cafe.com/en/events/collabo/azurlane-bisoku-water-sabage-popup-gamers-akihabara-2026/",
   "host": "collabo-cafe.com",
   "source": "コラボカフェ",
@@ -577,21 +654,6 @@
   "scope": "main",
   "categories": [
    "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "f2c4df2f43ee",
-  "title": "今週発売の新作ゲーム『アズールプロミリア』『Arkheron（アーケロン）』『タクシー・カオス2』他",
-  "url": "https://www.gamespark.jp/article/2026/11/22/175173.html",
-  "host": "gamespark.jp",
-  "source": "ｄメニューニュース",
-  "summary": "",
-  "publishedAt": "2026-12-15T05:54:19.000Z",
-  "image": "https://www.gamespark.jp/imgs/ogp_f/1222175.jpg",
-  "scope": "main",
-  "categories": [
-   "news"
   ],
   "charas": []
  },
@@ -867,23 +929,6 @@
    "guide"
   ],
   "charas": []
- },
- {
-  "id": "10a0df7ba3a0",
-  "title": "【アズールプロミリア】ポンポンのおすすめ編成と装備・キボ【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80593492",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-15T01:36:45.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "pengpeng"
-  ]
  },
  {
   "id": "60230435e42e",
@@ -1191,21 +1236,6 @@
   "charas": []
  },
  {
-  "id": "ef9376768605",
-  "title": "【アズールプロミリア】モルフォーレの出現場所とスキル【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80604331",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T17:45:09.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
   "id": "7747b2d15860",
   "title": "【アズールプロミリア】陸上キボのおすすめ｜陸上最速【アズプロ】",
   "url": "https://appmedia.jp/azurpromilia/80587429",
@@ -1259,21 +1289,6 @@
   "summary": "",
   "publishedAt": "2026-12-14T16:28:18.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "567cecee2efe",
-  "title": "【アズールプロミリア】飛行キボのおすすめ｜飛行最速【アズプロ】",
-  "url": "https://appmedia.jp/azurpromilia/80587363",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-14T16:14:36.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
   "scope": "main",
   "categories": [
    "guide"
