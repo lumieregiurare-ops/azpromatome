@@ -17,6 +17,21 @@
   ]
  },
  {
+  "id": "20bccc29d877",
+  "title": "【アズプロ】御三家キボはどれがおすすめ？｜最初の3匹【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80587528",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-18T14:54:00.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/103508_671fi.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "33f561876330",
   "title": "【アズプロ】最強キャラランキング・Tier表【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80549752",
@@ -25,6 +40,21 @@
   "summary": "",
   "publishedAt": "2026-12-18T14:49:40.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "3b81ed144012",
+  "title": "【アズプロ】黒白無安の出現場所とスキル【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80624986",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-18T14:41:13.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
   "scope": "main",
   "categories": [
    "guide"
@@ -64,6 +94,21 @@
   "charas": []
  },
  {
+  "id": "2cdf7d0a89e9",
+  "title": "【アズプロ】ハルシィの出現場所とスキル【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80625133",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-18T14:15:36.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "9342ebe350c4",
   "title": "【アズプロ】最強編成とおすすめパーティ【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80600566",
@@ -72,6 +117,21 @@
   "summary": "",
   "publishedAt": "2026-12-18T14:11:06.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "5655ef26f880",
+  "title": "【アズプロ】牧場の産出アイテム一覧とおすすめキボ配置【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80592241",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-18T14:09:04.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -120,6 +180,39 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "46624d81ca9b",
+  "title": "【アズプロ】メーツァのおすすめ編成と装備・キボ【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80593459",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-18T13:46:30.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "metsa"
+  ]
+ },
+ {
+  "id": "d1986ecffd61",
+  "title": "【アズプロ】ガチャスケジュール一覧とおすすめ【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80590888",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-18T13:43:01.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/124924_0s1la.webp",
+  "scope": "main",
+  "categories": [
+   "guide",
+   "gacha"
   ],
   "charas": []
  },
@@ -201,31 +294,14 @@
   "charas": []
  },
  {
-  "id": "46624d81ca9b",
-  "title": "【アズプロ】メーツァのおすすめ編成と装備・キボ【アズールプロミリア】",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lYWctR1VPNGU5cFYzZUR0VzNhZWxOUnp6eWR0S1FNd0F6aGhFN3liT1hWbG5XUW5VQXV4RngtbGZ6M29wVHdqTElFYUdDVVpBRmNN?oc=5",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-18T13:22:56.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "metsa"
-  ]
- },
- {
   "id": "c7718f5d65aa",
   "title": "【アズプロ】ネビュリオンの出現場所とスキル【アズールプロミリア】",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nWm03cjNieDBRLS15OFF5dU51NlQ4ODJGYzk3dEYxM1JjX0FDNG9PQThETlRXOGxiQUtBeVNXLTFEaWJxZVczVV8yVHp0TkJNeVFF?oc=5",
+  "url": "https://appmedia.jp/azurpromilia/80610046",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
   "publishedAt": "2026-12-18T13:13:09.000Z",
-  "image": "",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/185913_57z2u.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -424,12 +500,12 @@
  {
   "id": "efdb3e395963",
   "title": "【アズプロ】スタミナの消費おすすめと回復方法【アズールプロミリア】",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmUy1ONXFyaVo3X3pxTGg3U2dFRFUycW53RWstWXpSSlNZaEM4eHVDV0d2dFVHMEV2Q1lHTG04QmxyNXNPejB1Z0dnR1dnNF9EZllz?oc=5",
+  "url": "https://appmedia.jp/azurpromilia/80588386",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
   "publishedAt": "2026-12-18T11:08:10.000Z",
-  "image": "",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/191943_78tuc.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -453,13 +529,13 @@
  },
  {
   "id": "1540ed74dcc0",
-  "title": "【コスプレ】透け感抜群のドレスとニーハイで魅せる大胆なポーズにドキッ！『アズレン』フォーミダブルのS字カーブがすごい美女レイヤー【写真6枚】 1枚目の写真・画像",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iZl9lVlJOYWpZT1Fnd0R2U1pnby01bGNfclNYNUZQSUU5WE9rVVhTMnNSYktuVDg4dm4yamhLYWJnNHpMVDJVZEVhVWM4dVpLR1c1YnA4ODdSUDhZNmNVR0NnLUgxR0J0a090SnBXY29OMFhWWkZ3?oc=5",
+  "title": "【コスプレ】透け感抜群のドレスとニーハイで魅せる大胆なポーズにドキッ！『アズレン』フォーミダブルのS字カーブがすごい美女レイヤー【写真6枚】（インサイド）",
+  "url": "https://s.inside-games.jp/article/img/2026/12/18/192954/1815424.html",
   "host": "s.inside-games.jp",
   "source": "インサイド",
   "summary": "",
   "publishedAt": "2026-12-18T11:00:04.000Z",
-  "image": "",
+  "image": "https://www.inside-games.jp/imgs/ogp_f/1815424.jpg",
   "scope": "series",
   "categories": [
    "news"
@@ -499,12 +575,12 @@
  {
   "id": "86eb20a402f2",
   "title": "【アズプロ】PS5版やPC版はある？対応機種まとめ【アズールプロミリア】",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0UGgzaUZFTE1nQXhlb0ZNZnVKTFZqdVozdHhUUUJLaXN6NUptMU44ZHF2XzJuN0J4QzBFY1lRWmtnczFvaWpDeTJfUmRhaV85MVZz?oc=5",
+  "url": "https://appmedia.jp/azurpromilia/80565607",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
   "publishedAt": "2026-12-18T10:48:15.000Z",
-  "image": "",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -578,12 +654,12 @@
  {
   "id": "fb780e494a5b",
   "title": "【アズプロ】高速リセマラのやり方【アズールプロミリア】",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Hb3pTQ1dqX2FCaXpOdnNzdnFHRlAwd01FYXNtUFFJY05JMHU1Z2RfQi15U0FPeTFsdkZOTUZIQ2dLVGlvOExZelZkZ01ZampnaFUw?oc=5",
+  "url": "https://appmedia.jp/azurpromilia/80596903",
   "host": "appmedia.jp",
   "source": "AppMedia",
   "summary": "",
   "publishedAt": "2026-12-18T10:02:48.000Z",
-  "image": "",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/223012_z62v9.webp",
   "scope": "main",
   "categories": [
    "guide",
