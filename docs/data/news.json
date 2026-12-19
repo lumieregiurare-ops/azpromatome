@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T13:45:45.737Z",
-  "updateGapMin": 273,
+  "updatedAt": "2026-12-19T17:56:29.918Z",
+  "updateGapMin": 251,
   "topics": [
     {
-      "id": "7810c1b3356f",
+      "id": "9ddc7b1f03bf",
       "key": "608e65ca360d",
       "firstAt": "2026-12-17T06:40:24.000Z",
       "charas": [
@@ -11,18 +11,18 @@
       ],
       "members": [
         {
-          "title": "「アズールプロミリア」★5キャラクター「源千代」がピックアップガチャに登場！ストーリーイベント「刃鳴散る！狩猟の祭典」も開催中",
-          "url": "https://www.gamer.ne.jp/news/202612170048/",
-          "source": "Gamer",
-          "publishedAt": "2026-12-17T09:07:22.000Z",
-          "image": ""
-        },
-        {
           "title": "さすらいの武士少女、アズールプロミリア「源千代」が合流",
           "url": "https://www.gamemeca.com/ja/view.php?gid=1785839",
           "source": "게임메카",
           "publishedAt": "2026-12-17T08:26:47.000Z",
           "image": "https://cdn.gamemeca.com/gmdata/0001/785/839/gm581157_thumb____.webp"
+        },
+        {
+          "title": "「アズールプロミリア」★5キャラクター「源千代」がピックアップガチャに登場！ストーリーイベント「刃鳴散る！狩猟の祭典」も開催中",
+          "url": "https://www.gamer.ne.jp/news/202612170048/",
+          "source": "Gamer",
+          "publishedAt": "2026-12-17T07:11:00.000Z",
+          "image": ""
         },
         {
           "title": "『アズールプロミリア』新規限定★5キャラクター「源千代」が登場するピックアップガチャ開催！",
@@ -32,17 +32,17 @@
           "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/10871/rectangle/67505.png?t=1797489629"
         }
       ],
-      "title": "「アズールプロミリア」★5キャラクター「源千代」がピックアップガチャに登場！ストーリーイベント「刃鳴散る！狩猟の祭典」も開催中",
+      "title": "さすらいの武士少女、アズールプロミリア「源千代」が合流",
       "summary": "",
-      "url": "https://www.gamer.ne.jp/news/202612170048/",
+      "url": "https://www.gamemeca.com/ja/view.php?gid=1785839",
       "image": "https://cdn.gamemeca.com/gmdata/0001/785/839/gm581157_thumb____.webp",
-      "leadSource": "Gamer",
-      "publishedAt": "2026-12-17T09:07:22.000Z",
+      "leadSource": "게임메카",
+      "publishedAt": "2026-12-17T08:26:47.000Z",
       "sourceCount": 3,
       "articleCount": 3,
       "categories": [
-        "gacha",
-        "event"
+        "news",
+        "gacha"
       ],
       "keywords": [
         "源千代",
@@ -51,10 +51,10 @@
       ],
       "articles": [
         {
-          "title": "さすらいの武士少女、アズールプロミリア「源千代」が合流",
-          "url": "https://www.gamemeca.com/ja/view.php?gid=1785839",
-          "source": "게임메카",
-          "publishedAt": "2026-12-17T08:26:47.000Z",
+          "title": "「アズールプロミリア」★5キャラクター「源千代」がピックアップガチャに登場！ストーリーイベント「刃鳴散る！狩猟の祭典」も開催中",
+          "url": "https://www.gamer.ne.jp/news/202612170048/",
+          "source": "Gamer",
+          "publishedAt": "2026-12-17T07:11:00.000Z",
           "isPR": false
         },
         {
@@ -116,13 +116,66 @@
   ],
   "items": [
     {
+      "id": "87b6219ce43c",
+      "title": "【アズプロ】主人公のおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593456",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T17:44:40.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "9342ebe350c4",
+      "title": "【アズプロ】最強編成とおすすめパーティ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80600566",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T17:30:38.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "5f8d2bb0b340",
+      "title": "【アズプロ】ペイペイのおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593486",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T16:44:31.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "pei-pei"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "8f9aa8d2a822",
       "title": "【アズプロ】装備のキャラ別おすすめ一覧【アズールプロミリア】",
       "url": "https://appmedia.jp/azurpromilia/80614489",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-19T13:32:09.000Z",
+      "publishedAt": "2026-12-19T16:34:30.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/12/164950_3rfd1.webp",
       "scope": "main",
       "categories": [
@@ -139,7 +192,7 @@
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-19T13:18:20.000Z",
+      "publishedAt": "2026-12-19T16:20:25.000Z",
       "image": "",
       "scope": "main",
       "categories": [
@@ -150,6 +203,562 @@
       ],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "2c7706860864",
+      "title": "【アズプロ】レオバーンドの出現場所とスキル【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80624995",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T16:13:36.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "c1319996bb89",
+      "title": "【アズプロ】シャルのおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593471",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:54:22.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "shalle"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "65737d297fc2",
+      "title": "【アズプロ】撮影スポットの場所一覧【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80636557",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:50:24.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/190754_8mbc1.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "b348f8039b58",
+      "title": "【アズプロ】アニマ一覧【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80604448",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:32:26.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/163345_79eyn.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "0254025baa29",
+      "title": "【アズプロ】ポンポンのおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593492",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:31:02.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "pengpeng"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "3b4c23eb4a28",
+      "title": "【アズプロ】ルルカのおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593468",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:24:23.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "d426e8c4da33",
+      "title": "【アズプロ】マウントおすすめキボ｜移動最速キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80587471",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:22:35.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "b457d1d42992",
+      "title": "【アズプロ】ノノのおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593513",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:21:49.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "1e121db055aa",
+      "title": "【アズプロ】ルビーナのおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593477",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:16:16.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "03e3fd84eaac",
+      "title": "【アズプロ】モルフォーレの出現場所とスキル【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80604331",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:14:27.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "fd26a8b455d8",
+      "title": "【アズプロ】モーレンのおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593462",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:14:16.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "f842abcc7b42",
+      "title": "【アズプロ】塗山小玉のおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593519",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:10:17.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "tushan-xiaoyu"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "0c025804284a",
+      "title": "【アズプロ】シュネルフの出現場所とスキル【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80624764",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:08:16.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "14f86b6433e8",
+      "title": "【アズプロ】恒常星5キャラ交換は誰がおすすめ？【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80597518",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:04:17.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/121537_c9bm3.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "33f561876330",
+      "title": "【アズプロ】最強キャラランキング・Tier表【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80549752",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:02:18.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "d32f4d017fbf",
+      "title": "風をまといながら弓を引く！「アズールプロミリア シンフォーリア」【あみあみ展示撮り下ろし】 ウッドエルフの少女をフィギュア化",
+      "url": "https://hobby.watch.impress.co.jp/docs/special/2165701.html",
+      "host": "hobby.watch.impress.co.jp",
+      "source": "hobby Watch",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/701/1.jpg",
+      "scope": "main",
+      "categories": [
+        "news"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "4538e81441d4",
+      "title": "【アズプロ】蘭香子のおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593480",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T14:56:17.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "788c53d1324e",
+      "title": "【アズプロ】ミィティのおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593504",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T14:45:34.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "mitty"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "5dd5558fde55",
+      "title": "【アズプロ】伝承の評価とスキル【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80605549",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T14:43:07.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "1bdd0e60de0a",
+      "title": "【アズプロ】スピークルの出現場所とスキル【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80624797",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T14:39:26.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "29770534ef48",
+      "title": "【アズプロ】リセマラ当たりランキング【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80553628",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T14:36:14.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
+      "scope": "main",
+      "categories": [
+        "guide",
+        "gacha"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "e7921aadfe2b",
+      "title": "【アズプロ】キャバードの出現場所とスキル【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80624626",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T14:35:44.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "2a18a1ab768b",
+      "title": "【アズプロ】キボキャンプ大作戦の進め方と報酬【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80550070",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T14:30:26.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/114711_8pjc4.webp",
+      "scope": "main",
+      "categories": [
+        "guide",
+        "campaign"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "2ec9fc2da81b",
+      "title": "【アズプロ】キャラ一覧と立ち絵【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80572825",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T14:28:15.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "c7718f5d65aa",
+      "title": "【アズプロ】ネビュリオンの出現場所とスキル【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80610046",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T14:24:13.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/185913_57z2u.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "d6418f4db21d",
+      "title": "【アズプロ】水上キボのおすすめ｜水上最速【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80587459",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T14:15:00.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140115_1bzch.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "46580ec7166b",
+      "title": "【アズプロ】リリースはいつ？【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80549977",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T13:55:22.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/123626_5vzqn.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "914de1ade6ac",
+      "title": "【アズプロ】寒悠悠のおすすめ編成と装備・キボ【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80593489",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T13:53:19.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [
+        "lan-xiangzi"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "e8bd13e7f5ce",
+      "title": "【アズプロ】フログレーミの出現場所とスキル【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80604403",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T13:27:12.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/120110_k5gux.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "d3cd5d1906a4",
+      "title": "【アズプロ】ナイトフォールの出現場所とスキル【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80605969",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T13:25:11.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/192234_wb6x7.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "51fd1eeef235",
+      "title": "【アズプロ】デイリーの更新時間と解放条件【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80600914",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T13:17:16.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/113704_03hm9.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "5655ef26f880",
+      "title": "【アズプロ】牧場の産出アイテム一覧とおすすめキボ配置【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80592241",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-19T13:07:23.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/175139_mjsaw.webp",
+      "scope": "main",
+      "categories": [
+        "guide"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "2ebb889f9dd3",
@@ -167,163 +776,6 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
-    },
-    {
-      "id": "c1319996bb89",
-      "title": "【アズプロ】シャルのおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593471",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T12:50:05.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "shalle"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "3b4c23eb4a28",
-      "title": "【アズプロ】ルルカのおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593468",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T12:40:02.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
-      "id": "d426e8c4da33",
-      "title": "【アズプロ】マウントおすすめキボ｜移動最速キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80587471",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T12:38:02.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "1e121db055aa",
-      "title": "【アズプロ】ルビーナのおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593477",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T12:15:59.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "fd26a8b455d8",
-      "title": "【アズプロ】モーレンのおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593462",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T12:11:58.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
-      "id": "f842abcc7b42",
-      "title": "【アズプロ】塗山小玉のおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593519",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T12:07:32.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "tushan-xiaoyu"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "33f561876330",
-      "title": "【アズプロ】最強キャラランキング・Tier表【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80549752",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T11:57:36.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/141531_zap0l.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "4538e81441d4",
-      "title": "【アズプロ】蘭香子のおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593480",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T11:53:35.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "6b4bd1ebb3d5",
-      "title": "【アズプロ】トリマンダの出現場所とスキル【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80625106",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T11:42:44.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
     },
     {
       "id": "9497fdffc048",
@@ -344,49 +796,14 @@
       "isNew": false
     },
     {
-      "id": "29770534ef48",
-      "title": "【アズプロ】リセマラ当たりランキング【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80553628",
+      "id": "059146b6e650",
+      "title": "【アズプロ】飛行キボのおすすめ｜飛行最速【アズールプロミリア】",
+      "url": "https://appmedia.jp/azurpromilia/80587363",
       "host": "appmedia.jp",
       "source": "AppMedia",
       "summary": "",
-      "publishedAt": "2026-12-19T11:33:31.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/165235_9p1wk.webp",
-      "scope": "main",
-      "categories": [
-        "guide",
-        "gacha"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
-      "id": "2ec9fc2da81b",
-      "title": "【アズプロ】キャラ一覧と立ち絵【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80572825",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T11:27:29.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/110949_94zlx.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "9342ebe350c4",
-      "title": "【アズプロ】最強編成とおすすめパーティ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80600566",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T11:27:27.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/111020_104ka.webp",
+      "publishedAt": "2026-12-19T11:35:38.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -415,23 +832,6 @@
       "isNew": false
     },
     {
-      "id": "87b6219ce43c",
-      "title": "【アズプロ】主人公のおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593456",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T11:16:08.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "e2432defa0b4",
       "title": "【アズプロ】リリィのおすすめ編成と装備・キボ【アズールプロミリア】",
       "url": "https://appmedia.jp/azurpromilia/80593495",
@@ -447,93 +847,6 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
-    },
-    {
-      "id": "21b73e57125d",
-      "title": "【アズプロ】キラミィの出現場所とスキル【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80624956",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T10:58:16.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
-      "id": "3b81ed144012",
-      "title": "【アズプロ】黒白無安の出現場所とスキル【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80624986",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T10:51:24.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
-      "id": "059146b6e650",
-      "title": "【アズプロ】飛行キボのおすすめ｜飛行最速【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80587363",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T10:25:55.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/130342_18bwx.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "801899ca9361",
-      "title": "【アズプロ】アビィのおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593474",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T10:09:15.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "abby"
-      ],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
-      "id": "fc9b82bbff9c",
-      "title": "【アズプロ】積み重ねる努力の評価とスキル【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80604166",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T10:06:59.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
     },
     {
       "id": "d1986ecffd61",
@@ -554,25 +867,6 @@
       "isNew": false
     },
     {
-      "id": "6adbba9f3d53",
-      "title": "【アズプロ】ファランタのおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593465",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T09:57:35.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "faridah"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "3076213f92bc",
       "title": "【アズプロ】カタルのおすすめ編成と装備・キボ【アズールプロミリア】",
       "url": "https://appmedia.jp/azurpromilia/80593507",
@@ -581,57 +875,6 @@
       "summary": "",
       "publishedAt": "2026-12-19T09:49:59.000Z",
       "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "dbd4d2a097b3",
-      "title": "【アズプロ】毎日やるべきことと週ごとの更新まとめ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80588653",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T09:09:09.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/164440_oun8q.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "5e5960799041",
-      "title": "【アズプロ】トランゴの出現場所とスキル【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80624788",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T08:41:07.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2020/01/home_image.png",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
-      "id": "efdb3e395963",
-      "title": "【アズプロ】スタミナの消費おすすめと回復方法【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80588386",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T08:23:57.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/191943_78tuc.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -655,7 +898,7 @@
       ],
       "charas": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4e894ce06bcc",
@@ -671,25 +914,6 @@
         "guide"
       ],
       "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "c1472e803ac2",
-      "title": "【アズプロ】テララのおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593501",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T08:21:27.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "terara"
-      ],
       "viaGoogle": false,
       "isNew": false
     },
@@ -728,40 +952,6 @@
       "isNew": false
     },
     {
-      "id": "b457d1d42992",
-      "title": "【アズプロ】ノノのおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593513",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T07:27:54.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "3d02bba2f692",
-      "title": "【アズプロ】シンフォーリアのおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593498",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T07:26:24.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "fb780e494a5b",
       "title": "【アズプロ】高速リセマラのやり方【アズールプロミリア】",
       "url": "https://appmedia.jp/azurpromilia/80596903",
@@ -780,11 +970,28 @@
       "isNew": false
     },
     {
+      "id": "8c669b35199a",
+      "title": "【画像】『アズールレーン びそくぜんしんっ！』と叡電がコラボ 八瀬比叡山口駅でコラボフェスタも【12／20】",
+      "url": "https://news.livedoor.com/article/image_detail/33102454/?img_id=58373033",
+      "host": "news.livedoor.com",
+      "source": "ライブドアニュース",
+      "summary": "",
+      "publishedAt": "2026-12-19T07:00:00.000Z",
+      "image": "https://image.news.livedoor.com/newsimage/stf/e/c/ecbcd_1460_191ba2d8_653bab6c.jpg",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "charas": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "0d7468c7a6e4",
-      "title": "『アズールレーン びそくぜんしんっ！』と叡電がコラボ 八瀬比叡山口駅でコラボフェスタも【12／20】",
+      "title": "『アズールレーン びそくぜんしんっ！』と叡電がコラボ 八瀬比叡山口駅でコラボフェスタも【12／20】(全文表示)",
       "url": "https://news.infoseek.co.jp/article/jtownnet_367657/",
       "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
+      "source": "Jタウンネット",
       "summary": "",
       "publishedAt": "2026-12-19T07:00:00.000Z",
       "image": "https://media.image.infoseek.co.jp/isnews/photos/jtownnet/jtownnet_367657_0-enlarge.jpg",
@@ -795,23 +1002,6 @@
       "charas": [],
       "viaGoogle": false,
       "isNew": false
-    },
-    {
-      "id": "65737d297fc2",
-      "title": "【アズプロ】撮影スポットの場所一覧【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80636557",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T06:40:45.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/12/190754_8mbc1.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": true
     },
     {
       "id": "3f1e74e2958b",
@@ -828,25 +1018,6 @@
         "campaign"
       ],
       "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "0254025baa29",
-      "title": "【アズプロ】ポンポンのおすすめ編成と装備・キボ【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80593492",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T06:20:36.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [
-        "pengpeng"
-      ],
       "viaGoogle": false,
       "isNew": false
     },
@@ -905,23 +1076,6 @@
       "isNew": false
     },
     {
-      "id": "51fd1eeef235",
-      "title": "【アズプロ】デイリーの更新時間と解放条件【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80600914",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-19T02:14:59.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/113704_03hm9.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "dc238c8fb814",
       "title": "変化するソシャゲの「ガチャ事情」 “天井すり抜け”を廃止した『白銀の城』や『アズプロ』の例から考える（リアルサウンド）",
       "url": "https://realsound.jp/tech/2026/12/post-2620266.html",
@@ -956,23 +1110,6 @@
       "isNew": false
     },
     {
-      "id": "a958f991ee77",
-      "title": "【アズプロ】異彩・星彩キボの捕まえ方と違い【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80635372",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-18T23:24:56.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/12/142326_pjvd7.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "67535f26b4b6",
       "title": "【アズプロ】アプデ1.1最新情報と改善内容まとめ【アズールプロミリア】",
       "url": "https://appmedia.jp/azurpromilia/80645725",
@@ -981,23 +1118,6 @@
       "summary": "",
       "publishedAt": "2026-12-18T22:07:04.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/12/181352_yojb6.webp",
-      "scope": "main",
-      "categories": [
-        "guide"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "03e3fd84eaac",
-      "title": "【アズプロ】モルフォーレの出現場所とスキル【アズールプロミリア】",
-      "url": "https://appmedia.jp/azurpromilia/80604331",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-18T21:50:04.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
       "scope": "main",
       "categories": [
         "guide"
@@ -1041,26 +1161,6 @@
       "isNew": false
     },
     {
-      "id": "7810c1b3356f",
-      "title": "「アズールプロミリア」★5キャラクター「源千代」がピックアップガチャに登場！ストーリーイベント「刃鳴散る！狩猟の祭典」も開催中",
-      "url": "https://www.gamer.ne.jp/news/202612170048/",
-      "host": "gamer.ne.jp",
-      "source": "Gamer",
-      "summary": "",
-      "publishedAt": "2026-12-17T09:07:22.000Z",
-      "image": "",
-      "scope": "main",
-      "categories": [
-        "gacha",
-        "event"
-      ],
-      "charas": [
-        "minamoto-chiyo"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "9ddc7b1f03bf",
       "title": "さすらいの武士少女、アズールプロミリア「源千代」が合流",
       "url": "https://www.gamemeca.com/ja/view.php?gid=1785839",
@@ -1072,6 +1172,26 @@
       "scope": "main",
       "categories": [
         "news"
+      ],
+      "charas": [
+        "minamoto-chiyo"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "7810c1b3356f",
+      "title": "「アズールプロミリア」★5キャラクター「源千代」がピックアップガチャに登場！ストーリーイベント「刃鳴散る！狩猟の祭典」も開催中",
+      "url": "https://www.gamer.ne.jp/news/202612170048/",
+      "host": "gamer.ne.jp",
+      "source": "Gamer",
+      "summary": "",
+      "publishedAt": "2026-12-17T07:11:00.000Z",
+      "image": "",
+      "scope": "main",
+      "categories": [
+        "gacha",
+        "event"
       ],
       "charas": [
         "minamoto-chiyo"
@@ -1147,40 +1267,6 @@
       "scope": "series",
       "categories": [
         "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "142f4bfc8768",
-      "title": "【コスプレ】スタイル抜群なピチテカ黒ストッキングで魅せる艶っぽい姿に見惚れる！『アズレン』近江は妖艶な表情もたまらない【写真8枚】",
-      "url": "https://news.infoseek.co.jp/article/inside_192690/",
-      "host": "news.infoseek.co.jp",
-      "source": "Excite エキサイト",
-      "summary": "",
-      "publishedAt": "2026-12-16T17:15:28.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_192690_0-enlarge.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "charas": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "8e654c53c190",
-      "title": "『アズールレーン』UR「ル・ファンタスク」を入手できる期間限定イベント「私の主人公へ」開催、バニー衣装7着も登場 - EnterJam？-エンタジャム",
-      "url": "https://enterjam.com/archives/374673",
-      "host": "enterjam.com",
-      "source": "EnterJam？-エンタジャム",
-      "summary": "",
-      "publishedAt": "2026-12-16T16:15:54.000Z",
-      "image": "https://enterjam.com/wp-content/uploads/2026/12/azl_1.jpg",
-      "scope": "series",
-      "categories": [
-        "event"
       ],
       "charas": [],
       "viaGoogle": false,
