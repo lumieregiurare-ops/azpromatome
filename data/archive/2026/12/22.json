@@ -527,7 +527,7 @@
  },
  {
   "id": "36391b335a27",
-  "title": "【画像】グッドスマイルアーツ上海『アズールプロミリア シャル 1/7スケール 完成品フィギュア』｜巨大な槍を携えた騎士少女と照れ顔パーツ 4/9 - ライブドアニュース",
+  "title": "【画像】グッドスマイルアーツ上海『アズールプロミリア シャル 1/7スケール 完成品フィギュア』｜巨大な槍を携えた騎士少女と照れ顔パーツ 1/9 - ライブドアニュース",
   "url": "https://news.livedoor.com/article/image_detail/33126727/?img_id=58443276",
   "host": "news.livedoor.com",
   "source": "ライブドアニュース",
@@ -566,6 +566,21 @@
   "summary": "",
   "publishedAt": "2026-12-22T09:00:10.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/142305_61j5m.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "86eb20a402f2",
+  "title": "【アズプロ】PS5版やPC版はある？対応機種まとめ【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80565607",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-22T08:54:08.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -668,6 +683,21 @@
   "charas": []
  },
  {
+  "id": "4e894ce06bcc",
+  "title": "【アズプロ】必要容量と推奨スペック【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80565070",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-22T08:24:52.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "d6418f4db21d",
   "title": "【アズプロ】水上キボのおすすめ｜水上最速【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80587459",
@@ -691,21 +721,6 @@
   "summary": "",
   "publishedAt": "2026-12-22T08:19:48.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/12/190754_8mbc1.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "86eb20a402f2",
-  "title": "【アズプロ】PS5版やPC版はある？対応機種まとめ【アズールプロミリア】",
-  "url": "https://appmedia.jp/azurpromilia/80565607",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-22T08:12:16.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/125341_2efc4.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -751,21 +766,6 @@
   "summary": "",
   "publishedAt": "2026-12-22T07:26:17.000Z",
   "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "4e894ce06bcc",
-  "title": "【アズプロ】必要容量と推奨スペック【アズールプロミリア】",
-  "url": "https://appmedia.jp/azurpromilia/80565070",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-22T07:24:11.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/123313_reh0y.webp",
   "scope": "main",
   "categories": [
    "guide"
