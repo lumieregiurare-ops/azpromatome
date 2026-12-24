@@ -189,6 +189,21 @@
   "charas": []
  },
  {
+  "id": "3b42a9bf0466",
+  "title": "【画像】「アズールレーン」より「エーギル」が交流宿舎衣装姿で1/3スケールフィギュア化 6/14",
+  "url": "https://news.livedoor.com/article/image_detail/33143255/?img_id=58494443",
+  "host": "news.livedoor.com",
+  "source": "ライブドアニュース",
+  "summary": "",
+  "publishedAt": "2026-12-24T11:52:23.000Z",
+  "image": "https://image.news.livedoor.com/newsimage/stf/0/e/0e6be_1839_8fac3555fd898988da3033964b638502.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
   "id": "67535f26b4b6",
   "title": "【アズプロ】アプデ1.1最新情報と改善内容まとめ【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80645725",
@@ -219,21 +234,6 @@
   "charas": [
    "lan-xiangzi"
   ]
- },
- {
-  "id": "3b42a9bf0466",
-  "title": "【画像】「アズールレーン」より「エーギル」が交流宿舎衣装姿で1/3スケールフィギュア化 5/14",
-  "url": "https://news.livedoor.com/article/image_detail/33143255/?img_id=58494443",
-  "host": "news.livedoor.com",
-  "source": "ライブドアニュース",
-  "summary": "",
-  "publishedAt": "2026-12-24T11:22:23.000Z",
-  "image": "https://image.news.livedoor.com/newsimage/stf/0/e/0e6be_1839_8fac3555fd898988da3033964b638502.jpg",
-  "scope": "series",
-  "categories": [
-   "news"
-  ],
-  "charas": []
  },
  {
   "id": "1b6fb241fe68",
@@ -926,6 +926,21 @@
   "charas": []
  },
  {
+  "id": "d426e8c4da33",
+  "title": "【アズプロ】マウントおすすめキボ｜移動最速キボ【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80587471",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-24T02:48:35.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "b348f8039b58",
   "title": "【アズプロ】アニマ一覧【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80604448",
@@ -1368,21 +1383,6 @@
   "charas": [
    "cathbelle"
   ]
- },
- {
-  "id": "d426e8c4da33",
-  "title": "【アズプロ】マウントおすすめキボ｜移動最速キボ【アズールプロミリア】",
-  "url": "https://appmedia.jp/azurpromilia/80587471",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-23T15:07:07.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/140954_lcpjf.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
  },
  {
   "id": "af746cadc210",
