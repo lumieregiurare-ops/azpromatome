@@ -159,21 +159,6 @@
   "charas": []
  },
  {
-  "id": "5865c3e76b7f",
-  "title": "「アズレン」ベルファストなどのSSR艦船を選んで入手できるキャンペーン「冬の祝いと願い」が開催！",
-  "url": "https://www.gamer.ne.jp/news/202612240097/image/16/",
-  "host": "gamer.ne.jp",
-  "source": "Gamer",
-  "summary": "",
-  "publishedAt": "2026-12-24T12:08:43.000Z",
-  "image": "",
-  "scope": "series",
-  "categories": [
-   "campaign"
-  ],
-  "charas": []
- },
- {
   "id": "4538e81441d4",
   "title": "【アズプロ】蘭香子のおすすめ編成と装備・キボ【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80593480",
@@ -185,6 +170,21 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "5865c3e76b7f",
+  "title": "「アズレン」ベルファストなどのSSR艦船を選んで入手できるキャンペーン「冬の祝いと願い」が開催！",
+  "url": "https://www.gamer.ne.jp/news/202612240097/image/16/",
+  "host": "gamer.ne.jp",
+  "source": "Gamer",
+  "summary": "",
+  "publishedAt": "2026-12-24T12:04:00.000Z",
+  "image": "",
+  "scope": "series",
+  "categories": [
+   "campaign"
   ],
   "charas": []
  },
@@ -805,7 +805,7 @@
  },
  {
   "id": "0b45696ae31d",
-  "title": "Azur Promilia × BOOKOFF Collaboration Merchandise Available Starting January 15! – Collabo Cafe",
+  "title": "Azur Promilia × BOOKOFF Collaboration Merchandise Available Starting January 15!",
   "url": "https://collabo-cafe.com/en/events/collabo/azurpromilia-minichara-bookoff-2027/",
   "host": "collabo-cafe.com",
   "source": "コラボカフェ",
