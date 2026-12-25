@@ -1,5 +1,22 @@
 [
  {
+  "id": "0254025baa29",
+  "title": "【アズプロ】ポンポンのおすすめ編成と装備・キボ【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80593492",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-25T14:47:21.000Z",
+  "image": "",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": [
+   "pengpeng"
+  ]
+ },
+ {
   "id": "1e121db055aa",
   "title": "【アズプロ】ルビーナのおすすめ編成と装備・キボ【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80593477",
@@ -100,6 +117,21 @@
   "summary": "",
   "publishedAt": "2026-12-25T13:42:51.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/114121_gbrlk.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "e8bd13e7f5ce",
+  "title": "【アズプロ】フログレーミの出現場所とスキル【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80604403",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-25T13:42:50.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/11/120110_k5gux.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -885,7 +917,7 @@
  },
  {
   "id": "3d2e16f25a71",
-  "title": "【コスプレ】ゲームから飛び出してる！？ コミケに降臨した『ブラウンダスト2』『アズールプロミリア』美女レイヤーが凄まじい 2枚目の写真・画像",
+  "title": "【コスプレ】ゲームから飛び出してる！？ コミケに降臨した『ブラウンダスト2』『アズールプロミリア』美女レイヤーが凄まじい",
   "url": "https://s.inside-games.jp/article/img/2026/12/25/193329/1768787.html",
   "host": "s.inside-games.jp",
   "source": "インサイド",
@@ -1022,6 +1054,21 @@
   "charas": []
  },
  {
+  "id": "3b42a9bf0466",
+  "title": "【画像】「アズールレーン」より「エーギル」が交流宿舎衣装姿で1/3スケールフィギュア化 11/14",
+  "url": "https://news.livedoor.com/article/image_detail/33143255/?img_id=58494443",
+  "host": "news.livedoor.com",
+  "source": "ライブドアニュース",
+  "summary": "",
+  "publishedAt": "2026-12-24T21:52:24.000Z",
+  "image": "https://image.news.livedoor.com/newsimage/stf/0/e/0e6be_1839_8fac3555fd898988da3033964b638502.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
   "id": "7c9d88d32493",
   "title": "【アズプロ】料理のおすすめと作り方【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80619340",
@@ -1075,38 +1122,6 @@
   "summary": "",
   "publishedAt": "2026-12-24T21:04:40.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/160155_qtdm7.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "0254025baa29",
-  "title": "【アズプロ】ポンポンのおすすめ編成と装備・キボ【アズールプロミリア】",
-  "url": "https://appmedia.jp/azurpromilia/80593492",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-24T21:04:13.000Z",
-  "image": "",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": [
-   "pengpeng"
-  ]
- },
- {
-  "id": "e8bd13e7f5ce",
-  "title": "【アズプロ】フログレーミの出現場所とスキル【アズールプロミリア】",
-  "url": "https://appmedia.jp/azurpromilia/80604403",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-24T20:35:39.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/11/120110_k5gux.webp",
   "scope": "main",
   "categories": [
    "guide"
@@ -1350,21 +1365,6 @@
   "scope": "main",
   "categories": [
    "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "3b42a9bf0466",
-  "title": "【画像】「アズールレーン」より「エーギル」が交流宿舎衣装姿で1/3スケールフィギュア化 7/14",
-  "url": "https://news.livedoor.com/article/image_detail/33143255/?img_id=58494443",
-  "host": "news.livedoor.com",
-  "source": "ライブドアニュース",
-  "summary": "",
-  "publishedAt": "2026-12-24T15:52:29.000Z",
-  "image": "https://image.news.livedoor.com/newsimage/stf/0/e/0e6be_1839_8fac3555fd898988da3033964b638502.jpg",
-  "scope": "series",
-  "categories": [
-   "news"
   ],
   "charas": []
  },
