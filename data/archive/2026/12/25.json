@@ -233,21 +233,6 @@
   "charas": []
  },
  {
-  "id": "d515d5e42305",
-  "title": "『アズールレーン』オンラインくじ「くじコレ」にて販売開始！",
-  "url": "https://edia.co.jp/news/pressrelease/2026/12/25/19576/",
-  "host": "edia.co.jp",
-  "source": "ニコニコニュース",
-  "summary": "",
-  "publishedAt": "2026-12-25T11:45:24.000Z",
-  "image": "https://edia.co.jp/wp-content/uploads/2026/12/top_banner_01-2.jpg",
-  "scope": "series",
-  "categories": [
-   "news"
-  ],
-  "charas": []
- },
- {
   "id": "6adbba9f3d53",
   "title": "【アズプロ】ファランタのおすすめ編成と装備・キボ【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80593465",
@@ -917,7 +902,7 @@
  },
  {
   "id": "3d2e16f25a71",
-  "title": "【コスプレ】ゲームから飛び出してる！？ コミケに降臨した『ブラウンダスト2』『アズールプロミリア』美女レイヤーが凄まじい",
+  "title": "【コスプレ】ゲームから飛び出してる！？ コミケに降臨した『ブラウンダスト2』『アズールプロミリア』美女レイヤーが凄まじい 2枚目の写真・画像",
   "url": "https://s.inside-games.jp/article/img/2026/12/25/193329/1768787.html",
   "host": "s.inside-games.jp",
   "source": "インサイド",
@@ -939,6 +924,21 @@
   "summary": "",
   "publishedAt": "2026-12-25T03:00:02.000Z",
   "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1858059_1.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
+  "id": "d515d5e42305",
+  "title": "『アズールレーン』オンラインくじ「くじコレ」にて販売開始！",
+  "url": "https://edia.co.jp/news/pressrelease/2026/12/25/19576/",
+  "host": "edia.co.jp",
+  "source": "朝日新聞",
+  "summary": "",
+  "publishedAt": "2026-12-25T03:00:00.000Z",
+  "image": "https://edia.co.jp/wp-content/uploads/2026/12/top_banner_01-2.jpg",
   "scope": "series",
   "categories": [
    "news"
