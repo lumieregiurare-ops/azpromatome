@@ -233,6 +233,21 @@
   "charas": []
  },
  {
+  "id": "d515d5e42305",
+  "title": "『アズールレーン』オンラインくじ「くじコレ」にて販売開始！",
+  "url": "https://edia.co.jp/news/pressrelease/2026/12/25/19576/",
+  "host": "edia.co.jp",
+  "source": "ニコニコニュース",
+  "summary": "",
+  "publishedAt": "2026-12-25T11:45:24.000Z",
+  "image": "https://edia.co.jp/wp-content/uploads/2026/12/top_banner_01-2.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
   "id": "6adbba9f3d53",
   "title": "【アズプロ】ファランタのおすすめ編成と装備・キボ【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80593465",
@@ -931,21 +946,6 @@
   "charas": []
  },
  {
-  "id": "d515d5e42305",
-  "title": "『アズールレーン』オンラインくじ「くじコレ」にて販売開始！",
-  "url": "https://edia.co.jp/news/pressrelease/2026/12/25/19576/",
-  "host": "edia.co.jp",
-  "source": "朝日新聞",
-  "summary": "",
-  "publishedAt": "2026-12-25T03:00:00.000Z",
-  "image": "https://edia.co.jp/wp-content/uploads/2026/12/top_banner_01-2.jpg",
-  "scope": "series",
-  "categories": [
-   "news"
-  ],
-  "charas": []
- },
- {
   "id": "cfa40ee52b4e",
   "title": "『アズールレーン』期間限定キャンペーン「冬の祝いと願い」が開催！SSR艦船を選んで入手可能",
   "url": "https://gamewith.jp/gamedb/2353/articles/67952",
@@ -1050,21 +1050,6 @@
   "scope": "main",
   "categories": [
    "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "3b42a9bf0466",
-  "title": "【画像】「アズールレーン」より「エーギル」が交流宿舎衣装姿で1/3スケールフィギュア化 11/14",
-  "url": "https://news.livedoor.com/article/image_detail/33143255/?img_id=58494443",
-  "host": "news.livedoor.com",
-  "source": "ライブドアニュース",
-  "summary": "",
-  "publishedAt": "2026-12-24T21:52:24.000Z",
-  "image": "https://image.news.livedoor.com/newsimage/stf/0/e/0e6be_1839_8fac3555fd898988da3033964b638502.jpg",
-  "scope": "series",
-  "categories": [
-   "news"
   ],
   "charas": []
  },
@@ -1365,6 +1350,21 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "3b42a9bf0466",
+  "title": "【画像】「アズールレーン」より「エーギル」が交流宿舎衣装姿で1/3スケールフィギュア化 7/14",
+  "url": "https://news.livedoor.com/article/image_detail/33143255/?img_id=58494443",
+  "host": "news.livedoor.com",
+  "source": "ライブドアニュース",
+  "summary": "",
+  "publishedAt": "2026-12-24T15:52:29.000Z",
+  "image": "https://image.news.livedoor.com/newsimage/stf/0/e/0e6be_1839_8fac3555fd898988da3033964b638502.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
   ],
   "charas": []
  },
