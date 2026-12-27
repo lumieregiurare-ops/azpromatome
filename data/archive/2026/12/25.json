@@ -1054,21 +1054,6 @@
   "charas": []
  },
  {
-  "id": "3b42a9bf0466",
-  "title": "【画像】「アズールレーン」より「エーギル」が交流宿舎衣装姿で1/3スケールフィギュア化 11/14",
-  "url": "https://news.livedoor.com/article/image_detail/33143255/?img_id=58494443",
-  "host": "news.livedoor.com",
-  "source": "ライブドアニュース",
-  "summary": "",
-  "publishedAt": "2026-12-24T21:52:24.000Z",
-  "image": "https://image.news.livedoor.com/newsimage/stf/0/e/0e6be_1839_8fac3555fd898988da3033964b638502.jpg",
-  "scope": "series",
-  "categories": [
-   "news"
-  ],
-  "charas": []
- },
- {
   "id": "7c9d88d32493",
   "title": "【アズプロ】料理のおすすめと作り方【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80619340",
@@ -1365,6 +1350,21 @@
   "scope": "main",
   "categories": [
    "guide"
+  ],
+  "charas": []
+ },
+ {
+  "id": "3b42a9bf0466",
+  "title": "【画像】「アズールレーン」より「エーギル」が交流宿舎衣装姿で1/3スケールフィギュア化 7/14",
+  "url": "https://news.livedoor.com/article/image_detail/33143255/?img_id=58494443",
+  "host": "news.livedoor.com",
+  "source": "ライブドアニュース",
+  "summary": "",
+  "publishedAt": "2026-12-24T15:52:29.000Z",
+  "image": "https://image.news.livedoor.com/newsimage/stf/0/e/0e6be_1839_8fac3555fd898988da3033964b638502.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
   ],
   "charas": []
  },
