@@ -233,6 +233,21 @@
   "charas": []
  },
  {
+  "id": "d515d5e42305",
+  "title": "『アズールレーン』オンラインくじ「くじコレ」にて販売開始！",
+  "url": "https://edia.co.jp/news/pressrelease/2026/12/25/19576/",
+  "host": "edia.co.jp",
+  "source": "ニコニコニュース",
+  "summary": "",
+  "publishedAt": "2026-12-25T11:45:24.000Z",
+  "image": "https://edia.co.jp/wp-content/uploads/2026/12/top_banner_01-2.jpg",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "charas": []
+ },
+ {
   "id": "6adbba9f3d53",
   "title": "【アズプロ】ファランタのおすすめ編成と装備・キボ【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80593465",
@@ -924,21 +939,6 @@
   "summary": "",
   "publishedAt": "2026-12-25T03:00:02.000Z",
   "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1858059_1.jpg",
-  "scope": "series",
-  "categories": [
-   "news"
-  ],
-  "charas": []
- },
- {
-  "id": "d515d5e42305",
-  "title": "『アズールレーン』オンラインくじ「くじコレ」にて販売開始！",
-  "url": "https://edia.co.jp/news/pressrelease/2026/12/25/19576/",
-  "host": "edia.co.jp",
-  "source": "朝日新聞",
-  "summary": "",
-  "publishedAt": "2026-12-25T03:00:00.000Z",
-  "image": "https://edia.co.jp/wp-content/uploads/2026/12/top_banner_01-2.jpg",
   "scope": "series",
   "categories": [
    "news"
