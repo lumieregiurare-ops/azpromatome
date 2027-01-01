@@ -30,6 +30,21 @@
   "charas": []
  },
  {
+  "id": "65737d297fc2",
+  "title": "【アズプロ】撮影スポットの場所一覧【アズールプロミリア】",
+  "url": "https://appmedia.jp/azurpromilia/80636557",
+  "host": "appmedia.jp",
+  "source": "AppMedia",
+  "summary": "",
+  "publishedAt": "2026-12-31T14:54:24.000Z",
+  "image": "https://appmedia.jp/wp-content/uploads/2026/12/190754_8mbc1.webp",
+  "scope": "main",
+  "categories": [
+   "guide"
+  ],
+  "charas": []
+ },
+ {
   "id": "e8bd13e7f5ce",
   "title": "【アズプロ】フログレーミの出現場所とスキル【アズールプロミリア】",
   "url": "https://appmedia.jp/azurpromilia/80604403",
@@ -466,21 +481,6 @@
   "summary": "",
   "publishedAt": "2026-12-31T10:16:59.000Z",
   "image": "https://appmedia.jp/wp-content/uploads/2026/11/133917_xdjag.webp",
-  "scope": "main",
-  "categories": [
-   "guide"
-  ],
-  "charas": []
- },
- {
-  "id": "65737d297fc2",
-  "title": "【アズプロ】撮影スポットの場所一覧【アズールプロミリア】",
-  "url": "https://appmedia.jp/azurpromilia/80636557",
-  "host": "appmedia.jp",
-  "source": "AppMedia",
-  "summary": "",
-  "publishedAt": "2026-12-31T09:29:30.000Z",
-  "image": "https://appmedia.jp/wp-content/uploads/2026/12/190754_8mbc1.webp",
   "scope": "main",
   "categories": [
    "guide"
